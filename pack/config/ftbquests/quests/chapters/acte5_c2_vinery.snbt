@@ -1,0 +1,408 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte5_c2_vinery"
+	group: "5500000000000010"
+	icon: "vinery:red_wine"
+	id: "5500000000000002"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§5Le Viticulteur.§r"
+				""
+				"La terre maîtrisée, place au raisin. Plante les vignes de Vinery et récolte tes premières grappes §fblanches§r et §crouges§r."
+			]
+			id: "5502000000000101"
+			rewards: [
+				{
+					id: "5502000000000401"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "5502000000000402"
+					item: "vinery:white_grape_seeds"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5502000000000403"
+					item: "vinery:red_grape_seeds"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Les premières grappes"
+			tasks: [
+				{
+					count: 12L
+					id: "5502000000000201"
+					item: "vinery:white_grape"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "5502000000000202"
+					item: "vinery:red_grape"
+					type: "item"
+				}
+			]
+			title: "Les Premières Vignes"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5502000000000101"]
+			description: ["Équipe ton chai : fabrique un §btonneau de fermentation§r, un §bpressoir§r et des §bbouteilles§r."]
+			id: "5502000000000102"
+			rewards: [
+				{
+					id: "5502000000000404"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5502000000000405"
+					item: "vinery:oak_wine_rack_small"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5502000000000203"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+				{
+					id: "5502000000000204"
+					item: "vinery:apple_press"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5502000000000205"
+					item: "vinery:wine_bottle"
+					type: "item"
+				}
+			]
+			title: "L'Atelier du Vigneron"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5502000000000102"]
+			description: ["Presse tes grappes en §bjus de raisin§r blanc et rouge."]
+			id: "5502000000000103"
+			rewards: [
+				{
+					id: "5502000000000406"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5502000000000407"
+					item: "vinery:storage_pot"
+					type: "item"
+				}
+				{
+					id: "5502000000000408"
+					item: "vinery:basket"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5502000000000206"
+					item: "vinery:white_grapejuice"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5502000000000207"
+					item: "vinery:red_grapejuice"
+					type: "item"
+				}
+			]
+			title: "Le Pressoir"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5502000000000103"]
+			description: ["Fais fermenter ton premier §cvin rouge§r et embouteille-le."]
+			id: "5502000000000104"
+			rewards: [
+				{
+					id: "5502000000000409"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "550200000000040A"
+					item: "vinery:oak_wine_rack_mid"
+					type: "item"
+				}
+				{
+					id: "550200000000040B"
+					item: "vinery:winemaker_apron"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 6L
+				id: "5502000000000208"
+				item: "vinery:red_wine"
+				type: "item"
+			}]
+			title: "Premier Cru Rouge"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5502000000000102"]
+			description: ["Le verger a aussi ses boissons : produis du §6cidre de pomme§r et de l'§6hydromel§r."]
+			id: "5502000000000105"
+			rewards: [
+				{
+					id: "550200000000040C"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "550200000000040D"
+					item: "vinery:winemaker_boots"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "550200000000040E"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "5502000000000209"
+					item: "vinery:apple_cider"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "550200000000020A"
+					item: "vinery:mead"
+					type: "item"
+				}
+			]
+			title: "Cidres & Douceurs"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5502000000000104"]
+			description: ["Élargis ta cave : produis des vins de caractère, §ccerise§r et §8noir§r."]
+			id: "5502000000000106"
+			rewards: [
+				{
+					id: "550200000000040F"
+					type: "xp"
+					xp: 550
+				}
+				{
+					id: "5502000000000410"
+					item: "vinery:winemaker_leggings"
+					type: "item"
+				}
+				{
+					id: "5502000000000411"
+					item: "vinery:wine_box"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "550200000000020B"
+					item: "vinery:cherry_wine"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "550200000000020C"
+					item: "vinery:noir_wine"
+					type: "item"
+				}
+			]
+			title: "Vins de Caractère"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5502000000000101"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Pars en expédition : récolte les §draisins de biome§r (savane, taïga, jungle)."
+			]
+			id: "5502000000000107"
+			rewards: [
+				{
+					id: "5502000000000412"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "5502000000000413"
+					item: "vinery:white_grape_bag"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "550200000000020D"
+					item: "vinery:savanna_grapes_red"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550200000000020E"
+					item: "vinery:taiga_grapes_white"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550200000000020F"
+					item: "vinery:jungle_grapes_red"
+					type: "item"
+				}
+			]
+			title: "Grands Crus de Biome"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5502000000000105"]
+			description: ["Le graal du vigneron : le §bVin de Glace§r (Eiswein), récolté et fermenté dans le froid."]
+			id: "5502000000000108"
+			rewards: [
+				{
+					id: "5502000000000414"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5502000000000415"
+					item: "vinery:straw_hat"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5502000000000416"
+					item: "minecraft:blue_ice"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "5502000000000210"
+				item: "vinery:eiswein"
+				type: "item"
+			}]
+			title: "Le Vin de Glace"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5502000000000106"
+				"5502000000000107"
+				"5502000000000108"
+			]
+			description: [
+				"§4L'épreuve du Maître Vigneron.§r"
+				""
+				"Constitue une §5cave d'exception§r : une collection de tes plus beaux crus, exposée sur des étagères à vin."
+				""
+				"Le sommet de la viticulture de Moroland."
+			]
+			id: "5502000000000109"
+			rewards: [
+				{
+					id: "5502000000000417"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte V] \",\"color\":\"green\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" est devenu Maître Vigneron — Chapitre II terminé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "5502000000000418"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "5502000000000419"
+					item: "vinery:oak_wine_rack_big"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "550200000000041A"
+					item: "vinery:wine_box"
+					type: "item"
+				}
+				{
+					id: "550200000000041B"
+					item: "vinery:winemaker_apron"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le seigneur de la vigne"
+			tasks: [
+				{
+					count: 5L
+					id: "5502000000000211"
+					item: "vinery:red_wine"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5502000000000212"
+					item: "vinery:cherry_wine"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5502000000000213"
+					item: "vinery:noir_wine"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "5502000000000214"
+					item: "vinery:eiswein"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5502000000000215"
+					item: "vinery:oak_wine_rack_big"
+					type: "item"
+				}
+			]
+			title: "Le Maître Vigneron"
+			x: 10.0d
+			y: 0.5d
+		}
+	]
+	title: "Chapitre II — Vinery : Le Viticulteur Suprême"
+}

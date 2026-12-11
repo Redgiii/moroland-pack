@@ -1,0 +1,292 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte1_c3_twilight"
+	group: "7D40CCA85F0F54F3"
+	icon: "twilightforest:naga_scale"
+	id: "7EA5171FC4B6BED2"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Franchis le cercle de fleurs empli d'eau et plonge dans la §2Forêt Crépusculaire§r. Cette quête se valide dès ton arrivée."]
+			id: "2967E0BB661A8301"
+			rewards: [
+				{
+					id: "64A85C6BADAD19F7"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 8
+					id: "423338141B5E8FBD"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "L'entrée dans le Crépuscule"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "4ED15DC661949CF1"
+				type: "dimension"
+			}]
+			title: "La Forêt Crépusculaire"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2967E0BB661A8301"]
+			description: ["Explore un §blabyrinthe§r ou un §bdonjon§r du Twilight pour y dénicher ses secrets."]
+			id: "513D9271CE2C6685"
+			rewards: [
+				{
+					id: "58D5590DBFFFE905"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "213D2C554DF64D7B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6939DDF33BB8A52B"
+				title: "Explorer un labyrinthe ou un donjon du Twilight"
+				type: "checkmark"
+			}]
+			title: "Dédale du Crépuscule"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2967E0BB661A8301"]
+			description: ["Forge du §bBois de Fer§r (Ironwood), l'un des premiers métaux du Twilight."]
+			id: "4869CD2D129FBC23"
+			rewards: [
+				{
+					id: "32DEC748B560DC70"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "1602F55135780CAC"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E112E4789769FE7"
+				item: "twilightforest:ironwood_ingot"
+				type: "item"
+			}]
+			title: "Bois de Fer"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4869CD2D129FBC23"]
+			description: ["Récupère du §bSteeleaf§r sur les Chevaliers du Twilight : un métal végétal étonnamment résistant."]
+			id: "5ACF74D12A2B6A51"
+			rewards: [
+				{
+					id: "24589F34B8760AFA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "702ABA08EBA3B53F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26741BF54CDE455E"
+				item: "twilightforest:steeleaf_ingot"
+				type: "item"
+			}]
+			title: "La Feuille d'Acier"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2967E0BB661A8301"]
+			description: ["Le §aNaga§r garde les ruines. Abats-le pour récolter ses §bécailles§r, matière d'une armure légère et solide."]
+			id: "2E878BD873358666"
+			rewards: [
+				{
+					id: "212AC16FF430AE90"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "5A8DFC39A8B1A9FB"
+					item: "twilightforest:naga_scale"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "5E9D3169C4977E0F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Le Serpent Émeraude"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E878BD873358666"]
+			description: ["Récolte les §bécailles du Naga§r pour te forger une armure d'écailles."]
+			id: "6E3FEF450A2E2CFD"
+			rewards: [{
+				id: "78445899F4A9E12D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 6L
+				id: "343D10CCDDDEEAB5"
+				item: "twilightforest:naga_scale"
+				type: "item"
+			}]
+			title: "Écailles du Serpent"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2967E0BB661A8301"]
+			description: ["Les §bKobolds§r pullulent sous les arbres. Fais le ménage parmi ces petites créatures."]
+			id: "675063C94FD1CDA2"
+			rewards: [
+				{
+					id: "76119D5386822DAF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "7EA9D69475FA02E2"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:kobold"
+				id: "78C7DEFE7088CDCD"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Les Petits Kobolds"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2967E0BB661A8301"]
+			description: ["Fais le ménage parmi les morts-vivants qui rôdent sous les arbres."]
+			id: "1C8B2DDBB192036C"
+			rewards: [
+				{
+					id: "4802F065BA06A390"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 24
+					id: "7A8D231AF4B25332"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "501BE204EF808DE6"
+				type: "kill"
+				value: 100L
+			}]
+			title: "La Meute"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1C8B2DDBB192036C"]
+			description: ["Repousse une nouvelle vague de créatures pour sécuriser les environs."]
+			id: "4AA1FF8F74ABFEA1"
+			rewards: [
+				{
+					id: "3960853DDF9CC633"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "6BA2A1927E47D614"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "4342171DD6EA5BDB"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Grande Battue"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6E3FEF450A2E2CFD"
+				"5ACF74D12A2B6A51"
+				"4AA1FF8F74ABFEA1"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Traque l'§cHydre§r à trois têtes dans son marais brûlant. Feu, morsures et régénération : un combat qui te demandera préparation et sang-froid."
+				""
+				"Le véritable test de l'Acte I."
+			]
+			id: "28E501595234AC08"
+			rewards: [
+				{
+					id: "6B08F2197CD72B52"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 4
+					id: "49E58D31D07C6831"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "34D713EE87A3F275"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Le grand test de l'aventurier"
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "7266CA17F93EAB43"
+				type: "kill"
+				value: 1L
+			}]
+			title: "L'Hydre des Marais"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre III — La Forêt Crépusculaire"
+}

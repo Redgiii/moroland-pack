@@ -1,0 +1,1045 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte7_c3_maitres_du_vide"
+	group: "7700000000000010"
+	icon: "endermanoverhaul:enderman_tooth"
+	id: "7700000000000003"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§5Le Vide t'appelle à nouveau.§r"
+				""
+				"Retourne dans l'§5End§r : cette fois, il faut le dompter."
+			]
+			id: "7703000000000101"
+			rewards: [
+				{
+					id: "7703000000000401"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 16
+					id: "7703000000000402"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7703000000000403"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "7703000000000201"
+					type: "dimension"
+				}
+			]
+			title: "Retour au Vide"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7703000000000101"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Les §bEndermen de l'End§r sont plus dangereux."
+				"Ramène leurs dents."
+			]
+			id: "7703000000000102"
+			rewards: [
+				{
+					id: "7703000000000404"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 16
+					id: "7703000000000405"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7703000000000406"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:enderman"
+					id: "7703000000000202"
+					type: "kill"
+					value: 20L
+				}
+				{
+					entity: "endermanoverhaul:end_enderman"
+					id: "7703000000000203"
+					type: "kill"
+					value: 6L
+				}
+				{
+					count: 8L
+					id: "7703000000000204"
+					item: "endermanoverhaul:enderman_tooth"
+					type: "item"
+				}
+			]
+			title: "Les Dents du Vide"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7703000000000102"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les Endermen se sont adaptés à chaque biome."
+				"Chasse les variantes du désert, de la savane, des badlands et de la neige."
+			]
+			id: "7703000000000103"
+			rewards: [
+				{
+					id: "7703000000000407"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 8
+					id: "7703000000000408"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7703000000000409"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "endermanoverhaul:desert_enderman"
+					id: "7703000000000205"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "endermanoverhaul:savanna_enderman"
+					id: "7703000000000206"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "endermanoverhaul:badlands_enderman"
+					id: "7703000000000207"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "endermanoverhaul:snowy_enderman"
+					id: "7703000000000208"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Variantes de Surface"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7703000000000102"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Marais, coraux, glace et champignons."
+			]
+			id: "7703000000000104"
+			rewards: [
+				{
+					id: "770300000000040A"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 8
+					id: "770300000000040B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "770300000000040C"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "endermanoverhaul:swamp_enderman"
+					id: "7703000000000209"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "endermanoverhaul:coral_enderman"
+					id: "770300000000020A"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "endermanoverhaul:ice_spikes_enderman"
+					id: "770300000000020B"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "endermanoverhaul:mushroom_fields_enderman"
+					id: "770300000000020C"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "endermanoverhaul:flower_fields_enderman"
+					id: "770300000000020D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "Variantes Humides"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7703000000000102"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les cavernes et les forêts sombres cachent des variantes."
+			]
+			id: "7703000000000105"
+			rewards: [
+				{
+					id: "770300000000040D"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 4
+					id: "770300000000040E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "770300000000040F"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "endermanoverhaul:cave_enderman"
+					id: "770300000000020E"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "endermanoverhaul:dark_oak_enderman"
+					id: "770300000000020F"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "endermanoverhaul:windswept_hills_enderman"
+					id: "7703000000000210"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Variantes Sombres"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7703000000000103"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Chaque variante laisse une perle unique."
+			]
+			id: "7703000000000106"
+			rewards: [
+				{
+					id: "7703000000000410"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 16
+					id: "7703000000000411"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000412"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7703000000000211"
+					item: "endermanoverhaul:icy_pearl"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7703000000000212"
+					item: "endermanoverhaul:bubble_pearl"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7703000000000213"
+					item: "endermanoverhaul:summoner_pearl"
+					type: "item"
+				}
+			]
+			title: "Les Perles de Glace et de Corail"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7703000000000104"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Dans le Nether, les Endermen portent d'autres perles."
+			]
+			id: "7703000000000107"
+			rewards: [
+				{
+					id: "7703000000000413"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 16
+					id: "7703000000000414"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000415"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7703000000000214"
+					item: "endermanoverhaul:crimson_pearl"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7703000000000215"
+					item: "endermanoverhaul:warped_pearl"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7703000000000216"
+					item: "endermanoverhaul:soul_pearl"
+					type: "item"
+				}
+			]
+			title: "Les Perles du Nether"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7703000000000105"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Les perles les plus rares viennent de l'End."
+			]
+			id: "7703000000000108"
+			rewards: [
+				{
+					id: "7703000000000416"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 2
+					id: "7703000000000417"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000418"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "7703000000000217"
+					item: "endermanoverhaul:ancient_pearl"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "7703000000000218"
+					item: "endermanoverhaul:corrupted_pearl"
+					type: "item"
+				}
+			]
+			title: "Les Perles Anciennes"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7703000000000106" "7703000000000107"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Des tours isolées surgissent dans le Vide."
+			]
+			id: "7703000000000109"
+			rewards: [
+				{
+					id: "7703000000000419"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 6
+					id: "770300000000041A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770300000000041B"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7703000000000219"
+					structure: "mes:enderwatch_tower"
+					type: "structure"
+				}
+				{
+					id: "770300000000021A"
+					structure: "mes:ruined_pillar"
+					type: "structure"
+				}
+				{
+					id: "770300000000021B"
+					structure: "outer_end:end_tower"
+					type: "structure"
+				}
+			]
+			title: "Les Tours du Guetteur"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7703000000000108" "7703000000000107"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Des catacombes froides sous l'End."
+			]
+			id: "770300000000010A"
+			rewards: [
+				{
+					id: "770300000000041C"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 6
+					id: "770300000000041D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770300000000041E"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770300000000021C"
+					structure: "outer_end:catacombs"
+					type: "structure"
+				}
+				{
+					entity: "outer_end:stalker"
+					id: "770300000000021D"
+					type: "kill"
+					value: 6L
+				}
+				{
+					count: 8L
+					id: "770300000000021E"
+					item: "outer_end:stalker_meat"
+					type: "item"
+				}
+			]
+			title: "Les Catacombes"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7703000000000109"]
+			description: [
+				"Des sanctuaires oubliés flottent au-dessus du vide."
+			]
+			id: "770300000000010B"
+			rewards: [
+				{
+					id: "770300000000041F"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 16
+					id: "7703000000000420"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7703000000000421"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770300000000021F"
+					structure: "mes:enderkeep_courtyard"
+					type: "structure"
+				}
+				{
+					id: "7703000000000220"
+					structure: "mes:manuscript_shrine"
+					type: "structure"
+				}
+				{
+					id: "7703000000000221"
+					structure: "mes:monolith"
+					type: "structure"
+				}
+			]
+			title: "Le Sanctuaire du Vide"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7703000000000109" "770300000000010A"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Récolte de quoi bâtir ton avant-poste : §bchorus§r, §bbâtons de l'End§r et §bpurpur§r."
+			]
+			id: "770300000000010C"
+			rewards: [
+				{
+					id: "7703000000000422"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 6
+					id: "7703000000000423"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7703000000000424"
+					item: "minecraft:ender_eye"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "7703000000000222"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "7703000000000223"
+					item: "minecraft:popped_chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7703000000000224"
+					item: "minecraft:end_rod"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7703000000000225"
+					item: "minecraft:purpur_block"
+					type: "item"
+				}
+			]
+			title: "Les Récoltes du Vide"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770300000000010A"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Des cristaux rares scintillent dans les îles lointaines."
+			]
+			id: "770300000000010D"
+			rewards: [
+				{
+					id: "7703000000000425"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					id: "7703000000000426"
+					item: "outer_end:cobalt_upgrade_template"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000427"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "7703000000000226"
+					item: "outer_end:cobalt_crystal_shard"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7703000000000227"
+					item: "outer_end:violite"
+					type: "item"
+				}
+			]
+			title: "Le Cristal Cobalt"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["770300000000010B"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les créatures du Vide infestent les îles."
+			]
+			id: "770300000000010E"
+			rewards: [
+				{
+					id: "7703000000000428"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 6
+					id: "7703000000000429"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770300000000042A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "outer_end:chorus_squid"
+					id: "7703000000000228"
+					type: "kill"
+					value: 6L
+				}
+				{
+					entity: "outer_end:purpur_golem"
+					id: "7703000000000229"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "outer_end:sinker"
+					id: "770300000000022A"
+					type: "kill"
+					value: 4L
+				}
+			]
+			title: "Le Nid du Vide"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["770300000000010C"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Les shulkers gardent les cités. Fais le ménage."
+			]
+			id: "770300000000010F"
+			rewards: [
+				{
+					id: "770300000000042B"
+					type: "xp"
+					xp: 1400
+				}
+				{
+					id: "770300000000042C"
+					item: "minecraft:shulker_box"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "770300000000042D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:shulker"
+					id: "770300000000022B"
+					type: "kill"
+					value: 20L
+				}
+				{
+					count: 16L
+					id: "770300000000022C"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+			]
+			title: "Les Gardiens Violets"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770300000000010D"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Un vaisseau échoué et une citadelle fantôme."
+				"Trouve-les et pille-les."
+			]
+			id: "7703000000000110"
+			rewards: [
+				{
+					id: "770300000000042E"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 8
+					id: "770300000000042F"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000430"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770300000000022D"
+					structure: "mes:phantom_citadel"
+					type: "structure"
+				}
+				{
+					id: "770300000000022E"
+					structure: "mes:mega_ship"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:enderman"
+					id: "770300000000022F"
+					type: "kill"
+					value: 30L
+				}
+			]
+			title: "Les Épaves du Vide"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["770300000000010E" "770300000000010F"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Forge un équipement digne du Vide."
+			]
+			id: "7703000000000111"
+			rewards: [
+				{
+					id: "7703000000000431"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					id: "7703000000000432"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7703000000000433"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7703000000000230"
+					item: "outer_end:cobalt_crystal_helmet"
+					type: "item"
+				}
+				{
+					id: "7703000000000231"
+					item: "outer_end:cobalt_crystal_chestplate"
+					type: "item"
+				}
+				{
+					id: "7703000000000232"
+					item: "outer_end:cobalt_crystal_leggings"
+					type: "item"
+				}
+				{
+					id: "7703000000000233"
+					item: "outer_end:cobalt_crystal_boots"
+					type: "item"
+				}
+			]
+			title: "Les Armes de l'End"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["770300000000010F" "7703000000000110"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Tu voleras au-dessus du Vide."
+				"Trouve des ailes et assez de fusées."
+			]
+			id: "7703000000000112"
+			rewards: [
+				{
+					id: "7703000000000434"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					count: 64
+					id: "7703000000000435"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7703000000000436"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7703000000000234"
+					item: "minecraft:elytra"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7703000000000235"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+			]
+			title: "Les Ailes du Vide"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7703000000000111" "7703000000000112"]
+			description: [
+				"§4Un défi final.§r"
+				""
+				"Affronte un dernier flot de créatures du Vide."
+				"Montre que tu domines l'End."
+			]
+			id: "7703000000000113"
+			rewards: [
+				{
+					id: "7703000000000437"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					id: "7703000000000438"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7703000000000439"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:enderman"
+					id: "7703000000000236"
+					type: "kill"
+					value: 50L
+				}
+				{
+					entity: "endermanoverhaul:end_islands_enderman"
+					id: "7703000000000237"
+					type: "kill"
+					value: 10L
+				}
+				{
+					entity: "minecraft:shulker"
+					id: "7703000000000238"
+					type: "kill"
+					value: 20L
+				}
+			]
+			title: "L'Ultime Épreuve du Vide"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7703000000000113"]
+			description: [
+				"§4L'ultime accomplissement de l'Acte VII.§r"
+				""
+				"Rapporte les preuves de ta maîtrise des mondes du Vide."
+				""
+				"Réussis, et tu seras reconnu comme §6Maître du Vide§r."
+			]
+			id: "7703000000000114"
+			rewards: [
+				{
+					id: "770300000000043A"
+					type: "xp"
+					xp: 6000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VII] \",\"color\":\"dark_purple\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" est devenu Maître du Vide — les Terres Sauvages sont conquises !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "770300000000043B"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "770300000000043C"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "770300000000043D"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770300000000043E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "770300000000043F"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 6L
+					id: "7703000000000239"
+					item: "endermanoverhaul:ancient_pearl"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "770300000000023A"
+					item: "endermanoverhaul:corrupted_pearl"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "770300000000023B"
+					item: "outer_end:cobalt_crystal_shard"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "770300000000023C"
+					item: "outer_end:violite"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "770300000000023D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "Le Maître du Vide"
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre III — Les Maîtres du Vide"
+}

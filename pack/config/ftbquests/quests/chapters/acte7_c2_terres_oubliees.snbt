@@ -1,0 +1,1008 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte7_c2_terres_oubliees"
+	group: "7700000000000010"
+	icon: "naturescompass:naturescompass"
+	id: "7700000000000002"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6Au-delà du spawn, le monde est vaste et oublié.§r"
+				""
+				"Fabrique la §bboussole de la nature§r : elle trouve biomes et structures."
+			]
+			id: "7702000000000101"
+			rewards: [
+				{
+					id: "7702000000000401"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 4
+					id: "7702000000000402"
+					item: "minecraft:map"
+					type: "item"
+				}
+				{
+					id: "7702000000000403"
+					item: "minecraft:spyglass"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000201"
+					item: "naturescompass:naturescompass"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7702000000000202"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7702000000000203"
+					item: "minecraft:map"
+					type: "item"
+				}
+			]
+			title: "La Boussole"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7702000000000101"]
+			description: [
+				"Explore les donjons du monde."
+				""
+				"Trouve un §bdonjon de squelettes§r, de zombies et d'araignées."
+			]
+			id: "7702000000000102"
+			rewards: [
+				{
+					id: "7702000000000404"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 2
+					id: "7702000000000405"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7702000000000406"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000204"
+					structure: "betterdungeons:skeleton_dungeon"
+					type: "structure"
+				}
+				{
+					id: "7702000000000205"
+					structure: "betterdungeons:zombie_dungeon"
+					type: "structure"
+				}
+				{
+					id: "7702000000000206"
+					structure: "betterdungeons:spider_dungeon"
+					type: "structure"
+				}
+			]
+			title: "Les Premiers Donjons"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7702000000000101"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Descends dans trois types de §bmines abandonnées§r."
+			]
+			id: "7702000000000103"
+			rewards: [
+				{
+					id: "7702000000000407"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 3
+					id: "7702000000000408"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7702000000000409"
+					item: "minecraft:raw_gold_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000207"
+					structure: "bettermineshafts:mineshaft_oak"
+					type: "structure"
+				}
+				{
+					id: "7702000000000208"
+					structure: "bettermineshafts:mineshaft_ice"
+					type: "structure"
+				}
+				{
+					id: "7702000000000209"
+					structure: "bettermineshafts:mineshaft_desert"
+					type: "structure"
+				}
+				{
+					id: "770200000000020A"
+					structure: "bettermineshafts:mineshaft_jungle"
+					type: "structure"
+				}
+			]
+			title: "Les Mines Anciennes"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7702000000000102"]
+			description: [
+				"Le désert garde un temple oublié."
+				""
+				"Trouve-le et ouvre ses coffres."
+			]
+			id: "7702000000000104"
+			rewards: [
+				{
+					id: "770200000000040A"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 6
+					id: "770200000000040B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "770200000000040C"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000020B"
+					structure: "betterdeserttemples:desert_temple"
+					type: "structure"
+				}
+				{
+					count: 8L
+					id: "770200000000020C"
+					item: "minecraft:tnt"
+					type: "item"
+				}
+			]
+			title: "Le Temple du Sable"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7702000000000103"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Explore trois biomes rares de §bBiomes O' Plenty§r."
+			]
+			id: "7702000000000105"
+			rewards: [
+				{
+					id: "770200000000040D"
+					type: "xp"
+					xp: 800
+				}
+				{
+					count: 3
+					id: "770200000000040E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "770200000000040F"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					biome: "biomesoplenty:lavender_field"
+					id: "770200000000020D"
+					type: "biome"
+				}
+				{
+					biome: "biomesoplenty:mystic_grove"
+					id: "770200000000020E"
+					type: "biome"
+				}
+				{
+					biome: "biomesoplenty:redwood_forest"
+					id: "770200000000020F"
+					type: "biome"
+				}
+			]
+			title: "Les Biomes Oubliés I"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7702000000000105"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Trois biomes plus hostiles encore."
+			]
+			id: "7702000000000106"
+			rewards: [
+				{
+					id: "7702000000000410"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 4
+					id: "7702000000000411"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7702000000000412"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					biome: "biomesoplenty:volcano"
+					id: "7702000000000210"
+					type: "biome"
+				}
+				{
+					biome: "biomesoplenty:crag"
+					id: "7702000000000211"
+					type: "biome"
+				}
+				{
+					biome: "biomesoplenty:wasteland"
+					id: "7702000000000212"
+					type: "biome"
+				}
+			]
+			title: "Les Biomes Oubliés II"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7702000000000103"]
+			description: [
+				"Des villages étranges parsèment le monde."
+				""
+				"Trouve trois villages de §bTowns and Towers§r."
+			]
+			id: "7702000000000107"
+			rewards: [
+				{
+					id: "7702000000000413"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 12
+					id: "7702000000000414"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7702000000000415"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000213"
+					structure: "towns_and_towers:village_badlands"
+					type: "structure"
+				}
+				{
+					id: "7702000000000214"
+					structure: "towns_and_towers:village_snowy_taiga"
+					type: "structure"
+				}
+				{
+					id: "7702000000000215"
+					structure: "towns_and_towers:village_jungle"
+					type: "structure"
+				}
+			]
+			title: "Le Village Pillé"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7702000000000107"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les pillards ont installé des avant-postes partout."
+				"Trouve-en trois, dans des biomes différents."
+			]
+			id: "7702000000000108"
+			rewards: [
+				{
+					id: "7702000000000416"
+					type: "xp"
+					xp: 900
+				}
+				{
+					id: "7702000000000417"
+					item: "minecraft:crossbow"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7702000000000418"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000216"
+					structure: "towns_and_towers:pillager_outpost_savanna"
+					type: "structure"
+				}
+				{
+					id: "7702000000000217"
+					structure: "towns_and_towers:pillager_outpost_jungle"
+					type: "structure"
+				}
+				{
+					id: "7702000000000218"
+					structure: "towns_and_towers:pillager_outpost_snowy_taiga"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:pillager"
+					id: "7702000000000219"
+					type: "kill"
+					value: 20L
+				}
+			]
+			title: "Les Avant-postes"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7702000000000104"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Un grand fort illager se dresse quelque part."
+				"Tue ses défenseurs."
+			]
+			id: "7702000000000109"
+			rewards: [
+				{
+					id: "7702000000000419"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "770200000000041A"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "770200000000041B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000021A"
+					structure: "dungeons_arise:illager_fort"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:vindicator"
+					id: "770200000000021B"
+					type: "kill"
+					value: 12L
+				}
+				{
+					entity: "minecraft:evoker"
+					id: "770200000000021C"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "La Forteresse des Illagers"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7702000000000106" "7702000000000109"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Un donjon massif et ses coffres."
+				"Trouve-le puis le palais de Shiraz."
+			]
+			id: "770200000000010A"
+			rewards: [
+				{
+					id: "770200000000041C"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 6
+					id: "770200000000041D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770200000000041E"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000021D"
+					structure: "dungeons_arise:keep_kayra"
+					type: "structure"
+				}
+				{
+					id: "770200000000021E"
+					structure: "dungeons_arise:shiraz_palace"
+					type: "structure"
+				}
+			]
+			title: "Le Donjon de Kayra"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7702000000000108"]
+			description: [
+				"Des bandits ont bâti leurs tours."
+				""
+				"Trouve-les."
+			]
+			id: "770200000000010B"
+			rewards: [
+				{
+					id: "770200000000041F"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 16
+					id: "7702000000000420"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7702000000000421"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000021F"
+					structure: "dungeons_arise:bandit_towers"
+					type: "structure"
+				}
+				{
+					id: "7702000000000220"
+					structure: "dungeons_arise:bandit_village"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:vindicator"
+					id: "7702000000000221"
+					type: "kill"
+					value: 16L
+				}
+			]
+			title: "Les Tours des Bandits"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["770200000000010A"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Des tours hérissées d'épines gardent un trésor."
+			]
+			id: "770200000000010C"
+			rewards: [
+				{
+					id: "7702000000000422"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 6
+					id: "7702000000000423"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7702000000000424"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000222"
+					structure: "dungeons_arise:thornborn_towers"
+					type: "structure"
+				}
+				{
+					id: "7702000000000223"
+					structure: "dungeons_arise:jungle_tree_house"
+					type: "structure"
+				}
+				{
+					id: "7702000000000224"
+					structure: "dungeons_arise:giant_mushroom"
+					type: "structure"
+				}
+			]
+			title: "Les Tours Épineuses"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["770200000000010A" "770200000000010B"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Au-dessus des nuages, des structures flottent."
+				"Trouve les trois."
+			]
+			id: "770200000000010D"
+			rewards: [
+				{
+					id: "7702000000000425"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					id: "7702000000000426"
+					item: "minecraft:elytra"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "7702000000000427"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000225"
+					structure: "dungeons_arise:heavenly_challenger"
+					type: "structure"
+				}
+				{
+					id: "7702000000000226"
+					structure: "dungeons_arise:heavenly_conqueror"
+					type: "structure"
+				}
+				{
+					id: "7702000000000227"
+					structure: "dungeons_arise:heavenly_rider"
+					type: "structure"
+				}
+			]
+			title: "Les Cieux Perdus"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["770200000000010C"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Sous les montagnes, des mines folles."
+			]
+			id: "770200000000010E"
+			rewards: [
+				{
+					id: "7702000000000428"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 6
+					id: "7702000000000429"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "770200000000042A"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000228"
+					structure: "dungeons_arise:mushroom_mines"
+					type: "structure"
+				}
+				{
+					id: "7702000000000229"
+					structure: "dungeons_arise:scorched_mines"
+					type: "structure"
+				}
+				{
+					id: "770200000000022A"
+					structure: "dungeons_arise:mining_system"
+					type: "structure"
+				}
+			]
+			title: "Les Profondeurs"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["770200000000010D"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Des navires échoués, des phares isolés."
+			]
+			id: "770200000000010F"
+			rewards: [
+				{
+					id: "770200000000042B"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 2
+					id: "770200000000042C"
+					item: "minecraft:nautilus_shell"
+					type: "item"
+				}
+				{
+					id: "770200000000042D"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000022B"
+					structure: "dungeons_arise:undead_pirate_ship"
+					type: "structure"
+				}
+				{
+					id: "770200000000022C"
+					structure: "dungeons_arise:illager_galley"
+					type: "structure"
+				}
+				{
+					id: "770200000000022D"
+					structure: "dungeons_arise:lighthouse"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:drowned"
+					id: "770200000000022E"
+					type: "kill"
+					value: 30L
+				}
+			]
+			title: "Les Mers Dangereuses"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770200000000010D"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Un colisée, un asile, un monastère."
+			]
+			id: "7702000000000110"
+			rewards: [
+				{
+					id: "770200000000042E"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					id: "770200000000042F"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7702000000000430"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "770200000000022F"
+					structure: "dungeons_arise:coliseum"
+					type: "structure"
+				}
+				{
+					id: "7702000000000230"
+					structure: "dungeons_arise:plague_asylum"
+					type: "structure"
+				}
+				{
+					id: "7702000000000231"
+					structure: "dungeons_arise:monastery"
+					type: "structure"
+				}
+			]
+			title: "Le Colisée Oublié"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["770200000000010E" "770200000000010F" "7702000000000110"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Un colosse de métal, une forge, un nid mécanique."
+			]
+			id: "7702000000000111"
+			rewards: [
+				{
+					id: "7702000000000431"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					id: "7702000000000432"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7702000000000433"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000232"
+					structure: "dungeons_arise:typhon"
+					type: "structure"
+				}
+				{
+					id: "7702000000000233"
+					structure: "dungeons_arise:mechanical_nest"
+					type: "structure"
+				}
+				{
+					id: "7702000000000234"
+					structure: "dungeons_arise:foundry"
+					type: "structure"
+				}
+			]
+			title: "Le Cœur Mécanique"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770200000000010E"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Une citadelle oubliée, des cabanes de sorciers."
+			]
+			id: "7702000000000112"
+			rewards: [
+				{
+					id: "7702000000000434"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					count: 32
+					id: "7702000000000435"
+					item: "minecraft:blue_ice"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7702000000000436"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000235"
+					structure: "friendsandfoes:citadel"
+					type: "structure"
+				}
+				{
+					id: "7702000000000236"
+					structure: "friendsandfoes:iceologer_cabin"
+					type: "structure"
+				}
+			]
+			title: "La Citadelle de Givre"
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7702000000000110"]
+			description: [
+				"Des ruines et des temples oubliés dorment encore."
+			]
+			id: "7702000000000113"
+			rewards: [
+				{
+					id: "7702000000000437"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 6
+					id: "7702000000000438"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "7702000000000439"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7702000000000237"
+					structure: "dungeons_arise:abandoned_temple"
+					type: "structure"
+				}
+				{
+					id: "7702000000000238"
+					structure: "dungeons_arise:infested_temple"
+					type: "structure"
+				}
+				{
+					id: "7702000000000239"
+					structure: "dungeons_arise:ceryneian_hind"
+					type: "structure"
+				}
+				{
+					id: "770200000000023A"
+					structure: "dungeons_arise:aviary"
+					type: "structure"
+				}
+			]
+			title: "Les Ruines du Pays"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7702000000000111" "7702000000000112" "7702000000000113"]
+			description: [
+				"§4L'ultime exploration.§r"
+				""
+				"Prouve que tu as sillonné toutes les terres oubliées :"
+				"rapporte les trophées de ton voyage."
+				""
+				"Réussis, et tu seras reconnu comme §6Grand Explorateur§r."
+			]
+			id: "7702000000000114"
+			rewards: [
+				{
+					id: "770200000000043A"
+					type: "xp"
+					xp: 5500
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VII] \",\"color\":\"dark_green\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" est devenu Grand Explorateur — les Terres Oubliées sont parcourues !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "770200000000043B"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 3
+					id: "770200000000043C"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "770200000000043D"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "770200000000043E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 32L
+					id: "770200000000023B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "770200000000023C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "770200000000023D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "770200000000023E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			title: "Le Grand Explorateur"
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre II — Les Terres Oubliées"
+}

@@ -1,0 +1,1097 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte7_c1_bestiaire"
+	group: "7700000000000010"
+	icon: "alexsmobs:animal_dictionary"
+	id: "7700000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6L'Acte VII s'ouvre sur les terres sauvages.§r"
+				""
+				"Fabrique le §bdictionnaire des animaux§r : il t'accompagnera tout au long de ce chapitre."
+			]
+			id: "7701000000000101"
+			rewards: [
+				{
+					id: "7701000000000401"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 16
+					id: "7701000000000402"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7701000000000403"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7701000000000201"
+					item: "alexsmobs:animal_dictionary"
+					type: "item"
+				}
+			]
+			title: "Le Dictionnaire"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7701000000000101"]
+			description: [
+				"Pour étudier la petite faune, il faut un §bfilet§r."
+				""
+				"Capture des §bpapillons§r et des §bchenilles§r."
+			]
+			id: "7701000000000102"
+			rewards: [
+				{
+					id: "7701000000000404"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 16
+					id: "7701000000000405"
+					item: "minecraft:honeycomb"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7701000000000202"
+					item: "naturalist:bug_net"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7701000000000203"
+					item: "naturalist:butterfly"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "7701000000000204"
+					item: "naturalist:caterpillar"
+					type: "item"
+				}
+			]
+			title: "Le Filet du Naturaliste"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7701000000000102"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Les forêts regorgent de gibier : §bcerfs§r et §bsangliers§r."
+				"Ramène aussi de la venaison."
+			]
+			id: "7701000000000103"
+			rewards: [
+				{
+					id: "7701000000000406"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 32
+					id: "7701000000000407"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7701000000000408"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "naturalist:deer"
+					id: "7701000000000205"
+					type: "kill"
+					value: 12L
+				}
+				{
+					entity: "naturalist:boar"
+					id: "7701000000000206"
+					type: "kill"
+					value: 12L
+				}
+				{
+					count: 16L
+					id: "7701000000000207"
+					item: "naturalist:venison"
+					type: "item"
+				}
+			]
+			title: "Les Gibiers des Forêts"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7701000000000103"]
+			description: [
+				"Les marais cachent des prédateurs silencieux."
+				""
+				"Affronte §balligators§r et §bserpents§r."
+			]
+			id: "7701000000000104"
+			rewards: [
+				{
+					id: "7701000000000409"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 16
+					id: "770100000000040A"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770100000000040B"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "naturalist:alligator"
+					id: "7701000000000208"
+					type: "kill"
+					value: 4L
+				}
+				{
+					entity: "naturalist:snake"
+					id: "7701000000000209"
+					type: "kill"
+					value: 8L
+				}
+				{
+					entity: "naturalist:coral_snake"
+					id: "770100000000020A"
+					type: "kill"
+					value: 4L
+				}
+			]
+			title: "La Brume des Marais"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7701000000000103"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"La savane est le royaume des grands fauves."
+				"§bLions§r, §bzèbres§r et §brhinocéros§r t'attendent."
+			]
+			id: "7701000000000105"
+			rewards: [
+				{
+					id: "770100000000040C"
+					type: "xp"
+					xp: 800
+				}
+				{
+					count: 8
+					id: "770100000000040D"
+					item: "naturalist:fur"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "770100000000040E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "naturalist:lion"
+					id: "770100000000020B"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "naturalist:zebra"
+					id: "770100000000020C"
+					type: "kill"
+					value: 8L
+				}
+				{
+					entity: "naturalist:rhino"
+					id: "770100000000020D"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "La Terre des Lions"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7701000000000105"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Chasse les géants de la savane : §béléphants§r et §bhippopotames§r."
+			]
+			id: "7701000000000106"
+			rewards: [
+				{
+					id: "770100000000040F"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 4
+					id: "7701000000000410"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7701000000000411"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "naturalist:elephant"
+					id: "770100000000020E"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "naturalist:hippo"
+					id: "770100000000020F"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 16L
+					id: "7701000000000210"
+					item: "naturalist:bushmeat"
+					type: "item"
+				}
+			]
+			title: "Le Barrissement"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7701000000000102"]
+			description: [
+				"Les grizzlis sont les maîtres des forêts froides."
+				""
+				"Rapporte leur §bfourrure§r et leur §bpoussière§r."
+			]
+			id: "7701000000000107"
+			rewards: [
+				{
+					id: "7701000000000412"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 4
+					id: "7701000000000413"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7701000000000414"
+					item: "minecraft:cooked_salmon"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:grizzly_bear"
+					id: "7701000000000211"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 8L
+					id: "7701000000000212"
+					item: "alexsmobs:bear_fur"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7701000000000213"
+					item: "alexsmobs:bear_dust"
+					type: "item"
+				}
+			]
+			title: "Les Crocs de l'Ours"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7701000000000107"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Les rivières tropicales abritent des reptiles géants."
+				"Récolte leurs §bécailles§r."
+			]
+			id: "7701000000000108"
+			rewards: [
+				{
+					id: "7701000000000415"
+					type: "xp"
+					xp: 800
+				}
+				{
+					id: "7701000000000416"
+					item: "minecraft:turtle_helmet"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7701000000000417"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:crocodile"
+					id: "7701000000000214"
+					type: "kill"
+					value: 5L
+				}
+				{
+					count: 8L
+					id: "7701000000000215"
+					item: "alexsmobs:crocodile_scute"
+					type: "item"
+				}
+				{
+					entity: "alexsmobs:komodo_dragon"
+					id: "7701000000000216"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "Écailles et Crocodiles"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7701000000000108"]
+			description: [
+				"Les félins chassent seuls et frappent vite."
+				""
+				"Tigres et léopards des neiges."
+			]
+			id: "7701000000000109"
+			rewards: [
+				{
+					id: "7701000000000418"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 32
+					id: "7701000000000419"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "770100000000041A"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:tiger"
+					id: "7701000000000217"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "alexsmobs:snow_leopard"
+					id: "7701000000000218"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "alexsmobs:gorilla"
+					id: "7701000000000219"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "Les Félins"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7701000000000104"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Serpents à sonnette, guêpes tarentules : un venin qui ne pardonne pas."
+			]
+			id: "770100000000010A"
+			rewards: [
+				{
+					id: "770100000000041B"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 4
+					id: "770100000000041C"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770100000000041D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:rattlesnake"
+					id: "770100000000021A"
+					type: "kill"
+					value: 6L
+				}
+				{
+					count: 6L
+					id: "770100000000021B"
+					item: "alexsmobs:rattlesnake_rattle"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "770100000000021C"
+					item: "alexsmobs:tarantula_hawk_wing_fragment"
+					type: "item"
+				}
+			]
+			title: "Les Venimeux"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7701000000000109"]
+			description: [
+				"Les élans dominent les plaines boisées."
+				""
+				"Rapporte leurs §bcôtes§r."
+			]
+			id: "770100000000010B"
+			rewards: [
+				{
+					id: "770100000000041E"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 32
+					id: "770100000000041F"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7701000000000420"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:moose"
+					id: "770100000000021D"
+					type: "kill"
+					value: 4L
+				}
+				{
+					count: 6L
+					id: "770100000000021E"
+					item: "alexsmobs:moose_ribs"
+					type: "item"
+				}
+				{
+					entity: "alexsmobs:dropbear"
+					id: "770100000000021F"
+					type: "kill"
+					value: 6L
+				}
+			]
+			title: "Le Roi des Bois"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7701000000000106" "770100000000010B"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Sous terre, des créatures étranges veillent."
+				"Cubes mimiques et vautours des âmes."
+			]
+			id: "770100000000010C"
+			rewards: [
+				{
+					id: "7701000000000421"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 8
+					id: "7701000000000422"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7701000000000423"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:mimicube"
+					id: "7701000000000220"
+					type: "kill"
+					value: 6L
+				}
+				{
+					count: 8L
+					id: "7701000000000221"
+					item: "alexsmobs:mimicream"
+					type: "item"
+				}
+				{
+					entity: "alexsmobs:soul_vulture"
+					id: "7701000000000222"
+					type: "kill"
+					value: 3L
+				}
+			]
+			title: "Les Cavernes Vivantes"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770100000000010C"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les §bWildfires§r du Nether portent des couronnes de flamme."
+				"Ramène des fragments."
+			]
+			id: "770100000000010D"
+			rewards: [
+				{
+					id: "7701000000000424"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 16
+					id: "7701000000000425"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "7701000000000426"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "friendsandfoes:wildfire"
+					id: "7701000000000223"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 3L
+					id: "7701000000000224"
+					item: "friendsandfoes:wildfire_crown_fragment"
+					type: "item"
+				}
+			]
+			title: "Les Braises"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["770100000000010C"]
+			description: [
+				"Les §bIcéologues§r gèlent leurs proies."
+				""
+				"Prends leur totem."
+			]
+			id: "770100000000010E"
+			rewards: [
+				{
+					id: "7701000000000427"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 32
+					id: "7701000000000428"
+					item: "minecraft:blue_ice"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7701000000000429"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "friendsandfoes:iceologer"
+					id: "7701000000000225"
+					type: "kill"
+					value: 3L
+				}
+				{
+					id: "7701000000000226"
+					item: "friendsandfoes:totem_of_freezing"
+					type: "item"
+				}
+			]
+			title: "Le Givre"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770100000000010C"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les illusionnistes sont rares et redoutables."
+				"Trouve leur cabane et affronte-les."
+			]
+			id: "770100000000010F"
+			rewards: [
+				{
+					id: "770100000000042A"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "770100000000042B"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "770100000000042C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7701000000000227"
+					structure: "friendsandfoes:illusioner_shack"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:illusioner"
+					id: "7701000000000228"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "L'Illusionniste"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["770100000000010D" "770100000000010E" "770100000000010F"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Les rivages grouillent de §bcrabes§r."
+				"Ramène leurs pinces et chasse les §bmaulers§r."
+			]
+			id: "7701000000000110"
+			rewards: [
+				{
+					id: "770100000000042D"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					count: 32
+					id: "770100000000042E"
+					item: "minecraft:cooked_cod"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770100000000042F"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "friendsandfoes:crab"
+					id: "7701000000000229"
+					type: "kill"
+					value: 16L
+				}
+				{
+					count: 16L
+					id: "770100000000022A"
+					item: "friendsandfoes:crab_claw"
+					type: "item"
+				}
+				{
+					entity: "friendsandfoes:mauler"
+					id: "770100000000022B"
+					type: "kill"
+					value: 8L
+				}
+			]
+			title: "Les Pinces"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770100000000010D"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Le Nether abrite sa propre faune."
+				"Serpents d'os, moustiques cramoisis et straddlers."
+			]
+			id: "7701000000000111"
+			rewards: [
+				{
+					id: "7701000000000430"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					count: 2
+					id: "7701000000000431"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7701000000000432"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "770100000000022C"
+					item: "alexsmobs:bone_serpent_tooth"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "770100000000022D"
+					item: "alexsmobs:mosquito_proboscis"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "770100000000022E"
+					item: "alexsmobs:straddlite"
+					type: "item"
+				}
+			]
+			title: "Les Bêtes du Nether"
+			x: 14.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7701000000000110"]
+			description: [
+				"§4Quête très difficile.§r"
+				""
+				"Les océans cachent le plus grand des géants."
+				"Trouve et tue un §bcachalot§r."
+			]
+			id: "7701000000000112"
+			rewards: [
+				{
+					id: "7701000000000433"
+					type: "xp"
+					xp: 1300
+				}
+				{
+					id: "7701000000000434"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7701000000000435"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:cachalot_whale"
+					id: "770100000000022F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "alexsmobs:orca"
+					id: "7701000000000230"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Légende des Abysses"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7701000000000111" "7701000000000112"]
+			description: [
+				"§cQuête difficile.§r"
+				""
+				"Les créatures les plus étranges de la faune."
+				"Farseers, murmurs et skelewags."
+			]
+			id: "7701000000000113"
+			rewards: [
+				{
+					id: "7701000000000436"
+					type: "xp"
+					xp: 1400
+				}
+				{
+					id: "7701000000000437"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7701000000000438"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "alexsmobs:farseer"
+					id: "7701000000000231"
+					type: "kill"
+					value: 2L
+				}
+				{
+					count: 2L
+					id: "7701000000000232"
+					item: "alexsmobs:farseer_arm"
+					type: "item"
+				}
+				{
+					entity: "alexsmobs:murmur"
+					id: "7701000000000233"
+					type: "kill"
+					value: 2L
+				}
+				{
+					count: 2L
+					id: "7701000000000234"
+					item: "alexsmobs:elastic_tendon"
+					type: "item"
+				}
+				{
+					entity: "alexsmobs:skelewag"
+					id: "7701000000000235"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "Les Terreurs du Fond"
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7701000000000110"]
+			description: [
+				"Une vraie ménagerie demande des provisions."
+				""
+				"Rassemble de quoi nourrir tout ton bestiaire."
+			]
+			id: "7701000000000114"
+			rewards: [
+				{
+					id: "7701000000000439"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 2
+					id: "770100000000043A"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770100000000043B"
+					item: "minecraft:name_tag"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "770100000000043C"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "7701000000000236"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7701000000000237"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7701000000000238"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7701000000000239"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			title: "La Ménagerie"
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7701000000000113" "7701000000000114"]
+			description: [
+				"§4L'ultime épreuve du bestiaire.§r"
+				""
+				"Réunis les trophées de toutes les terres :"
+				"fourrure, écailles, côtes et fragments de couronne."
+				""
+				"Réussis, et tu seras reconnu comme §6Maître Naturaliste§r."
+			]
+			id: "7701000000000115"
+			rewards: [
+				{
+					id: "770100000000043D"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VII] \",\"color\":\"dark_green\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" est devenu Maître Naturaliste — le Bestiaire est complété !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "770100000000043E"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "770100000000043F"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7701000000000440"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7701000000000441"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 16L
+					id: "770100000000023A"
+					item: "alexsmobs:bear_fur"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "770100000000023B"
+					item: "alexsmobs:crocodile_scute"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "770100000000023C"
+					item: "alexsmobs:moose_ribs"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "770100000000023D"
+					item: "friendsandfoes:crab_claw"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "770100000000023E"
+					item: "friendsandfoes:wildfire_crown_fragment"
+					type: "item"
+				}
+			]
+			title: "Le Maître Naturaliste"
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre I — Le Bestiaire"
+}

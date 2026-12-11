@@ -1,0 +1,432 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte2_c2_botania"
+	group: "2A17C33E5B0149F2"
+	icon: "botania:mana_pool"
+	id: "2202B6D8F44A1E52"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Bienvenue dans la magie florale de §aBotania§r."
+				""
+				"Fabrique une §aMana Pool§r et un §aMana Spreader§r."
+			]
+			id: "44A95767E7FC2E71"
+			rewards: [
+				{
+					id: "3164A35145DBF36D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7D028B90CA5F7F1A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "La magie des fleurs"
+			tasks: [
+				{
+					id: "60F515CD0A2A8C58"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+				{
+					id: "7F994AFAC793398C"
+					item: "botania:mana_spreader"
+					type: "item"
+				}
+			]
+			title: "La Source de Mana"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44A95767E7FC2E71"]
+			description: ["Débloque le §aLexica Botania§r, le guide indispensable de l'apprenti botaniste."]
+			id: "5144F68F86BF9B4F"
+			rewards: [
+				{
+					id: "11D4C60E61BC1D47"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7034B71B4D70DEE1"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7562063FE5C8A59C"
+				title: "Débloquer le Lexica Botania"
+				type: "checkmark"
+			}]
+			title: "Le Lexica Botania"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["44A95767E7FC2E71"]
+			description: ["Fabrique un §aBâton des Bois§r (Wand of the Forest) pour lier tes fleurs et tes spreaders."]
+			id: "71A0975427757DAB"
+			rewards: [
+				{
+					id: "3876816A51711248"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "63796716740E854E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F260FC5982E5C0C"
+				item: "botania:twig_wand"
+				type: "item"
+			}]
+			title: "Le Bâton des Bois"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44A95767E7FC2E71"]
+			description: ["Embellis ta base : décore-la avec les §afleurs§r de Botania."]
+			id: "1C1BF3EB05CDB3DA"
+			rewards: [
+				{
+					id: "16812ADAA53F4890"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 4
+					id: "24950E64D3E6FCC6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E4E9336D5058D8A"
+				title: "J'ai décoré ma base avec des fleurs"
+				type: "checkmark"
+			}]
+			title: "Jardin Fleuri"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["71A0975427757DAB"]
+			description: ["Plante une §aHydroangeas§r qui produit passivement du mana à proximité de l'eau."]
+			id: "6305BE2818D2037B"
+			rewards: [
+				{
+					id: "5719A3F05CF86297"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "155D58BB56A09B10"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1D3B605ED2DAFB99"
+				item: "botania:hydroangeas"
+				type: "item"
+			}]
+			title: "Génération Passive"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["71A0975427757DAB"]
+			description: ["Plante une §aEndoflame§r : elle dévore le charbon pour produire du mana."]
+			id: "4AFA09BACEFA2ADA"
+			rewards: [
+				{
+					id: "19CD6D9C2B391943"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "4C1EED759ED6C31D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6947E08D0E8DF1B1"
+				item: "botania:endoflame"
+				type: "item"
+			}]
+			title: "Flamme de Mana"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4AFA09BACEFA2ADA"]
+			description: ["Infuse ton premier §aManasteel§r (acier de mana) dans la Mana Pool."]
+			id: "3DC9950DFD9597BE"
+			rewards: [
+				{
+					id: "1DCC35DE1EAED3FA"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "6BBC345C035F399B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3EAC94E1A92A7354"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			title: "Acier de Mana"
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4AFA09BACEFA2ADA"]
+			description: ["Fabrique un §aMana Tablet§r pour transporter ton mana."]
+			id: "4CDCF921F24FBF69"
+			rewards: [
+				{
+					id: "16151725E9ACD09A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7C7378F368027E94"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A8165CB680FD631"
+				item: "botania:mana_tablet"
+				type: "item"
+			}]
+			title: "Mana de Poche"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4AFA09BACEFA2ADA"]
+			description: ["Nourris une §aGourmaryllis§r : elle transforme la nourriture en mana."]
+			id: "208539A5DE6F5865"
+			rewards: [
+				{
+					id: "6BCDDC4E03091B48"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "6EE8B0D52C5D4FB7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A88C317D1A17E91"
+				item: "botania:gourmaryllis"
+				type: "item"
+			}]
+			title: "La Gourmaryllis"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4AFA09BACEFA2ADA"]
+			description: ["Mets en place une §aproduction de mana automatisée§r et stable."]
+			id: "35F116FD55545EF2"
+			rewards: [
+				{
+					id: "582FA3326701F75B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "5BE4ADC86C1192D4"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "32D590904452CCDA"
+				title: "Automatiser une génération de mana"
+				type: "checkmark"
+			}]
+			title: "Industrie du Mana"
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"4CDCF921F24FBF69"
+				"3DC9950DFD9597BE"
+			]
+			description: ["Construis un §aRunic Altar§r (autel des runes) — la porte vers les recettes magiques."]
+			id: "3E01F291B5EFB549"
+			rewards: [
+				{
+					id: "56098880739DEA05"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "46C808DCB0B26CD6"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B5A56E9A170F645"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			title: "L'Autel des Runes"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E01F291B5EFB549"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Forge les quatre §arunes élémentaires§r : Terre, Eau, Feu et Air."
+			]
+			id: "7E2C8E7227FC595C"
+			rewards: [
+				{
+					id: "17282D1A27842D1B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7042192F19EA056F"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B87559D962AB473"
+					item: "botania:rune_earth"
+					type: "item"
+				}
+				{
+					id: "36DE31788C1AD78C"
+					item: "botania:rune_water"
+					type: "item"
+				}
+				{
+					id: "2631047EEF54FB18"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "67F989D8487A60C2"
+					item: "botania:rune_air"
+					type: "item"
+				}
+			]
+			title: "Les Quatre Runes"
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3E01F291B5EFB549"]
+			description: ["Fabrique une §aPerle de Mana§r (Mana Pearl), composant magique clé."]
+			id: "4C550E639555F779"
+			rewards: [
+				{
+					id: "7E5B7CF37E760F42"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "3A5EFAA18B492033"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1A57A8016A9B33FC"
+				item: "botania:mana_pearl"
+				type: "item"
+			}]
+			title: "Perle de Mana"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"7E2C8E7227FC595C"
+				"4C550E639555F779"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Accomplis le rituel d'§5Agglomération Terrestre§r et forge du §5Terrasteel§r, puis un outil ou une armure."
+				""
+				"Gros jalon — mais le portail d'Alfheim, l'Elementium, le Terra Shatterer et le Gardien de Gaïa restent à débloquer plus tard."
+			]
+			id: "61AE5C77DEEA750B"
+			rewards: [
+				{
+					id: "5F2A70E1AEDB4F3F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "381729B7A882CC76"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CB75415625982D9"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Un gros jalon, pas la fin de Botania"
+			tasks: [{
+				id: "142E3CFE940B94E1"
+				item: "botania:terrasteel_ingot"
+				type: "item"
+			}]
+			title: "Le Terrasteel"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre II — Botania"
+}

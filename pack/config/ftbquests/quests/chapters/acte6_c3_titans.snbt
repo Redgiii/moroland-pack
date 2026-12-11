@@ -1,0 +1,724 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte6_c3_titans"
+	group: "6600000000000010"
+	icon: "cataclysm:ignitium_ingot"
+	id: "6600000000000003"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6Les forges et les trains ont réveillé quelque chose.§r"
+				""
+				"Sous les Cités Anciennes, le Warden garde un §5Cœur des Profondeurs§r. Il ouvre un portail vers l'§5Autre Côté§r."
+				""
+				"Rapporte le cœur et des §béclats d'écho§r."
+			]
+			id: "6603000000000101"
+			rewards: [
+				{
+					id: "6603000000000401"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 4
+					id: "6603000000000402"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6603000000000403"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ce qui dort sous le monde"
+			tasks: [
+				{
+					id: "6603000000000201"
+					item: "deeperdarker:heart_of_the_deep"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6603000000000202"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			title: "L'Écho des Profondeurs"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6603000000000101"]
+			description: [
+				"Construis un cadre de §bDeepslate renforcée§r (comme le portail des Cités Anciennes), active-le avec le §5Cœur des Profondeurs§r et passe de l'§5Autre Côté§r."
+				""
+				"Pas de lumière, pas de bruit. Bonne chance."
+			]
+			id: "6603000000000102"
+			rewards: [
+				{
+					id: "6603000000000404"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 16
+					id: "6603000000000405"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6603000000000406"
+					item: "minecraft:glow_berries"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					id: "6603000000000203"
+					type: "dimension"
+				}
+			]
+			title: "L'Autre Côté"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6603000000000102"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"L'Autre Côté grouille de vie. Fais le ménage : §bSnappers§r, §bShattered§r et §bSangsues de sculk§r."
+			]
+			id: "6603000000000103"
+			rewards: [
+				{
+					id: "6603000000000407"
+					type: "xp"
+					xp: 550
+				}
+				{
+					count: 4
+					id: "6603000000000408"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6603000000000409"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "deeperdarker:sculk_snapper"
+					id: "6603000000000204"
+					type: "kill"
+					value: 16L
+				}
+				{
+					entity: "deeperdarker:shattered"
+					id: "6603000000000205"
+					type: "kill"
+					value: 24L
+				}
+				{
+					entity: "deeperdarker:sculk_leech"
+					id: "6603000000000206"
+					type: "kill"
+					value: 32L
+				}
+			]
+			title: "Les Ombres du Sculk"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6603000000000103"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Le §5Stalker§r chasse au son. Abats-en plusieurs et rapporte des §béclats d'écho renforcés§r."
+			]
+			id: "6603000000000104"
+			rewards: [
+				{
+					id: "660300000000040A"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 2
+					id: "660300000000040B"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "660300000000040C"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "deeperdarker:stalker"
+					id: "6603000000000207"
+					type: "kill"
+					value: 4L
+				}
+				{
+					count: 8L
+					id: "6603000000000208"
+					item: "deeperdarker:reinforced_echo_shard"
+					type: "item"
+				}
+			]
+			title: "Le Traqueur"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6603000000000103"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Le §bRésonarium§r est le métal de l'Autre Côté. Extrais-en une belle réserve et forge son §bbâton sonore§r."
+			]
+			id: "6603000000000105"
+			rewards: [
+				{
+					id: "660300000000040D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 2
+					id: "660300000000040E"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6603000000000209"
+					item: "deeperdarker:resonarium"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "660300000000020A"
+					item: "deeperdarker:resonarium_plate"
+					type: "item"
+				}
+				{
+					id: "660300000000020B"
+					item: "deeperdarker:sonorous_staff"
+					type: "item"
+				}
+			]
+			title: "Le Résonarium"
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6603000000000104"
+				"6603000000000105"
+			]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Forge l'§5armure du Warden§r complète. Elle te rend sourd aux vibrations… presque."
+				""
+				"Puis fabrique les §bÉlytres d'âme§r."
+			]
+			id: "6603000000000106"
+			rewards: [
+				{
+					id: "660300000000040F"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "6603000000000410"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6603000000000411"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "660300000000020C"
+					item: "deeperdarker:warden_helmet"
+					type: "item"
+				}
+				{
+					id: "660300000000020D"
+					item: "deeperdarker:warden_chestplate"
+					type: "item"
+				}
+				{
+					id: "660300000000020E"
+					item: "deeperdarker:warden_leggings"
+					type: "item"
+				}
+				{
+					id: "660300000000020F"
+					item: "deeperdarker:warden_boots"
+					type: "item"
+				}
+				{
+					id: "6603000000000210"
+					item: "deeperdarker:soul_elytra"
+					type: "item"
+				}
+			]
+			title: "L'Armure du Gardien"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6603000000000101"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Au cœur de la §5Citadelle en ruine§r de l'End, l'§5Ender Guardian§r veille. Viens à plusieurs."
+			]
+			id: "6603000000000107"
+			rewards: [
+				{
+					id: "6603000000000412"
+					type: "xp"
+					xp: 900
+				}
+				{
+					id: "6603000000000413"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6603000000000414"
+					item: "minecraft:end_crystal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ender_guardian"
+					id: "6603000000000211"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Gardien de l'End"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6603000000000101"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Dans la §5Forge des âmes§r du Nether, la §5Netherite Monstrosity§r fait trembler la lave. Prépare de la résistance au feu."
+			]
+			id: "6603000000000108"
+			rewards: [
+				{
+					id: "6603000000000415"
+					type: "xp"
+					xp: 900
+				}
+				{
+					count: 4
+					id: "6603000000000416"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6603000000000417"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "6603000000000212"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "La Monstruosité"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6603000000000108"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Dans l'§5Arène ardente§r, §5Ignis§r ne s'éteint jamais. Terrasse-le et forge l'§6ignitium§r."
+			]
+			id: "6603000000000109"
+			rewards: [
+				{
+					id: "6603000000000418"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "6603000000000419"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "660300000000041A"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "6603000000000213"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "6603000000000214"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+			]
+			title: "Ignis, la Flamme Éternelle"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6603000000000107"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Le §5Harbinger§r, machine de guerre du Wither, attend dans son usine oubliée. Rapporte de la §8witherite§r."
+			]
+			id: "660300000000010A"
+			rewards: [
+				{
+					id: "660300000000041B"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "660300000000041C"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "660300000000041D"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "6603000000000215"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "6603000000000216"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+			]
+			title: "Le Héraut"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["660300000000010A"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Au fond de la §5Cité engloutie§r, le §5Léviathan§r domine les abysses. Respiration aquatique obligatoire."
+			]
+			id: "660300000000010B"
+			rewards: [
+				{
+					id: "660300000000041E"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "660300000000041F"
+					item: "minecraft:heart_of_the_sea"
+					type: "item"
+				}
+				{
+					id: "6603000000000420"
+					item: "minecraft:conduit"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "6603000000000217"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Le Léviathan des Abysses"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6603000000000109"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Sous la §5Pyramide maudite§r du désert dort l'§5Ancient Remnant§r. Réveille-le, survis, et rapporte son §6métal ancien§r."
+			]
+			id: "660300000000010C"
+			rewards: [
+				{
+					id: "6603000000000421"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "6603000000000422"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6603000000000423"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "6603000000000218"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 8L
+					id: "6603000000000219"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+			]
+			title: "Le Vestige Antique"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"660300000000010B"
+				"660300000000010C"
+			]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Dans la §5Prison gelée§r, l'esprit maudit §5Maledictus§r attend son geôlier. Rapporte du §5cursium§r."
+			]
+			id: "660300000000010D"
+			rewards: [
+				{
+					id: "6603000000000424"
+					type: "xp"
+					xp: 1100
+				}
+				{
+					id: "6603000000000425"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6603000000000426"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:maledictus"
+					id: "660300000000021A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "660300000000021B"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+			]
+			title: "Maledictus"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["660300000000010D"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Le dernier titan : §5Scylla§r, maîtresse des tempêtes. Le combat le plus dur de Moroland."
+			]
+			id: "660300000000010E"
+			rewards: [
+				{
+					id: "6603000000000427"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "6603000000000428"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "6603000000000429"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "cataclysm:scylla"
+					id: "660300000000021C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Scylla, l'Orage des Mers"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6603000000000106"
+				"660300000000010E"
+			]
+			description: [
+				"§4§lQuête ultime — fin de l'Acte VI.§r"
+				""
+				"Tous les titans sont tombés. Dépose leurs reliques au §6Panthéon§r : ignitium, witherite, cursium et métal ancien."
+				""
+				"§6Récompense : bloc de Netherite, 2 étoiles du Nether, 2 totems d'immortalité, 8 pommes dorées enchantées et une balise.§r"
+			]
+			id: "660300000000010F"
+			rewards: [
+				{
+					id: "660300000000042A"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VI] \",\"color\":\"dark_red\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" a vaincu tous les Titans — l'Acte VI, L'Ère des Titans, est maîtrisé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "660300000000042B"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					id: "660300000000042C"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "660300000000042D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "660300000000042E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "660300000000042F"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "6603000000000430"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le tombeur de titans"
+			tasks: [
+				{
+					count: 8L
+					id: "660300000000021D"
+					item: "cataclysm:ignitium_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "660300000000021E"
+					item: "cataclysm:witherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "660300000000021F"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6603000000000220"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6603000000000221"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			title: "Le Panthéon des Titans"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre III — Le Réveil des Titans"
+}

@@ -1,0 +1,754 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte6_c2_grandes_lignes"
+	group: "6600000000000010"
+	icon: "create:controls"
+	id: "6600000000000002"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6Les roues à eau ont fait leur temps.§r"
+				""
+				"Bâtis une §bchaudière§r : réservoirs de fluide, brûleurs à blaze et §bmoteurs à vapeur§r. Vise une chaudière de niveau élevé."
+			]
+			id: "6602000000000101"
+			rewards: [
+				{
+					id: "6602000000000401"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 4
+					id: "6602000000000402"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6602000000000403"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "La pression monte"
+			tasks: [
+				{
+					count: 4L
+					id: "6602000000000201"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "6602000000000202"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000203"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "La Révolution Vapeur"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6602000000000101"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Un train sans rails, c'est un canapé. Fabrique des §brails§r en masse et des §bboîtiers ferroviaires§r."
+			]
+			id: "6602000000000102"
+			rewards: [
+				{
+					id: "6602000000000404"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 64
+					id: "6602000000000405"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6602000000000406"
+					item: "create:railway_casing"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 256L
+					id: "6602000000000204"
+					item: "create:track"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6602000000000205"
+					item: "create:railway_casing"
+					type: "item"
+				}
+			]
+			title: "Poser les Rails"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6602000000000102"]
+			description: [
+				"Construis ta première §bgare§r : stations, signaux, un poste de conduite et des §bhoraires§r pour automatiser les trajets."
+			]
+			id: "6602000000000103"
+			rewards: [
+				{
+					id: "6602000000000407"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 4
+					id: "6602000000000408"
+					item: "create:train_door"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6602000000000409"
+					item: "create:train_trapdoor"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6602000000000206"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6602000000000207"
+					item: "create:track_signal"
+					type: "item"
+				}
+				{
+					id: "6602000000000208"
+					item: "create:controls"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6602000000000209"
+					item: "create:schedule"
+					type: "item"
+				}
+			]
+			title: "La Gare de Moroland"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6602000000000103"]
+			description: [
+				"Donne du style à tes locomotives avec §bSteam 'n' Rails§r : chaudières en §7locométal§r, cheminées, sémaphores, réservoir à carburant et sifflet du conducteur."
+			]
+			id: "6602000000000104"
+			rewards: [
+				{
+					id: "660200000000040A"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "660200000000040B"
+					item: "railways:handcar"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "660200000000040C"
+					item: "railways:plated_locometal"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "660200000000020A"
+					item: "railways:locometal_boiler"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "660200000000020B"
+					item: "railways:riveted_locometal"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660200000000020C"
+					item: "railways:smokestack_coalburner"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660200000000020D"
+					item: "railways:semaphore"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660200000000020E"
+					item: "railways:fuel_tank"
+					type: "item"
+				}
+				{
+					id: "660200000000020F"
+					item: "railways:conductor_whistle"
+					type: "item"
+				}
+			]
+			title: "Steam 'n' Rails"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6602000000000104"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Relie les bases de Moroland. Aiguillages, détecteurs de train, panneaux d'affichage en gare… et des kilomètres de voie."
+				""
+				"Coche quand un train relie §6deux bases de joueurs différents§r."
+			]
+			id: "6602000000000105"
+			rewards: [
+				{
+					id: "660200000000040D"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 16
+					id: "660200000000040E"
+					item: "create:display_board"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "660200000000040F"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 512L
+					id: "6602000000000210"
+					item: "create:track"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000211"
+					item: "railways:track_switch_brass"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000212"
+					item: "create:track_observer"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6602000000000213"
+					item: "create:display_board"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000214"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					id: "6602000000000215"
+					type: "checkmark"
+				}
+			]
+			title: "Le Réseau Ferré"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6602000000000101"]
+			description: [
+				"Les usines de haut niveau demandent de la précision : §bmécanismes de précision§r, §bbras mécaniques§r, contrôleur de vitesse et §bassembleurs mécaniques§r."
+			]
+			id: "6602000000000106"
+			rewards: [
+				{
+					id: "6602000000000410"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 4
+					id: "6602000000000411"
+					item: "create:brass_block"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6602000000000412"
+					item: "create:electron_tube"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6602000000000216"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6602000000000217"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6602000000000218"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6602000000000219"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "Le Mécanicien"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6602000000000106"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Le stockage du futur : §bempaqueteurs§r, §bgrenouilles-portes§r et convoyeurs à chaîne. Commande tes ressources depuis un §bterminal de stock§r et automatise la production avec des §bjauges d'usine§r."
+			]
+			id: "6602000000000107"
+			rewards: [
+				{
+					id: "6602000000000413"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 8
+					id: "6602000000000414"
+					item: "create:cardboard_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6602000000000415"
+					item: "create:item_vault"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "660200000000021A"
+					item: "create:packager"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660200000000021B"
+					item: "create:package_frogport"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "660200000000021C"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660200000000021D"
+					item: "create:stock_link"
+					type: "item"
+				}
+				{
+					id: "660200000000021E"
+					item: "create:stock_ticker"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660200000000021F"
+					item: "create:redstone_requester"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6602000000000220"
+					item: "create:factory_gauge"
+					type: "item"
+				}
+			]
+			title: "Logistique Moderne"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6602000000000106"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Le secret le mieux gardé de Create : le §dcomposé chromatique§r. Expose-le à la lumière pour obtenir le §eRayonnement raffiné§r, plonge-le dans le néant pour l'§8Acier d'ombre§r."
+			]
+			id: "6602000000000108"
+			rewards: [
+				{
+					id: "6602000000000416"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 8
+					id: "6602000000000417"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6602000000000418"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6602000000000221"
+					item: "create:chromatic_compound"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6602000000000222"
+					item: "create:refined_radiance"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6602000000000223"
+					item: "create:shadow_steel"
+					type: "item"
+				}
+			]
+			title: "Lumière et Ombre"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6602000000000107"]
+			description: [
+				"Avec §bEnchantment Industry§r, l'expérience devient un fluide. Extrais-la des objets enchantés avec le §bDésenchanteur§r."
+				""
+				"Applique un §bGuide d'enchantement§r sur un brûleur à blaze pour obtenir l'§bEnchanteur à Blaze§r, et pousse-le jusqu'à l'§dexpérience hyper§r."
+				""
+				"Duplique aussi tes livres avec l'§bImprimante§r et de l'§bencre§r."
+			]
+			id: "6602000000000109"
+			rewards: [
+				{
+					id: "6602000000000419"
+					type: "xp"
+					xp: 650
+				}
+				{
+					count: 32
+					id: "660200000000041A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "660200000000041B"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6602000000000224"
+					item: "create_enchantment_industry:disenchanter"
+					type: "item"
+				}
+				{
+					id: "6602000000000225"
+					item: "create_enchantment_industry:enchanting_guide"
+					type: "item"
+				}
+				{
+					id: "6602000000000226"
+					item: "create_enchantment_industry:printer"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6602000000000227"
+					item: "create_enchantment_industry:ink_bucket"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000228"
+					item: "create_enchantment_industry:hyper_experience_bottle"
+					type: "item"
+				}
+			]
+			title: "L'Industrie Enchantée"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6602000000000106"]
+			description: [
+				"§bCreate Crafts & Additions§r fait le pont entre rotation et électricité : §balternateurs§r, §bmoteurs électriques§r, accumulateurs et §bbobine Tesla§r."
+			]
+			id: "660200000000010A"
+			rewards: [
+				{
+					id: "660200000000041C"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 16
+					id: "660200000000041D"
+					item: "createaddition:electrum_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "660200000000041E"
+					item: "createaddition:electrum_spool"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6602000000000229"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660200000000022A"
+					item: "createaddition:electric_motor"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660200000000022B"
+					item: "createaddition:modular_accumulator"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "660200000000022C"
+					item: "createaddition:copper_spool"
+					type: "item"
+				}
+				{
+					id: "660200000000022D"
+					item: "createaddition:tesla_coil"
+					type: "item"
+				}
+			]
+			title: "Électricité Mécanique"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6602000000000108"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"L'équipement de l'ingénieur d'élite : §bréservoir dorsal§r et §bcasque de plongée§r en Netherite, §bgrappin extensible§r et le redoutable §bcanon à patates§r."
+			]
+			id: "660200000000010B"
+			rewards: [
+				{
+					id: "660200000000041F"
+					type: "xp"
+					xp: 750
+				}
+				{
+					count: 4
+					id: "6602000000000420"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6602000000000421"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "660200000000022E"
+					item: "create:netherite_backtank"
+					type: "item"
+				}
+				{
+					id: "660200000000022F"
+					item: "create:netherite_diving_helmet"
+					type: "item"
+				}
+				{
+					id: "6602000000000230"
+					item: "create:extendo_grip"
+					type: "item"
+				}
+				{
+					id: "6602000000000231"
+					item: "create:potato_cannon"
+					type: "item"
+				}
+			]
+			title: "Le Scaphandrier de Netherite"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6602000000000105"
+				"6602000000000109"
+				"660200000000010A"
+				"660200000000010B"
+			]
+			description: [
+				"§4§lQuête ultime.§r"
+				""
+				"Lance le §6Grand Express§r : un train de marchandises automatisé, ravitaillé par ton usine, qui dessert plusieurs gares avec un horaire."
+				""
+				"Coche quand ton express tourne seul sur au moins §6trois gares§r."
+				""
+				"§6Récompense : 2 lingots de Netherite, 16 blocs de laiton, 4 blocs de diamant.§r"
+			]
+			id: "660200000000010C"
+			rewards: [
+				{
+					id: "6602000000000422"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VI] \",\"color\":\"dark_red\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" a lancé le Grand Express de Moroland — Chapitre II terminé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "6602000000000423"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "6602000000000424"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6602000000000425"
+					item: "create:brass_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6602000000000426"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le maître des lignes"
+			tasks: [
+				{
+					count: 4L
+					id: "6602000000000232"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6602000000000233"
+					item: "create:controls"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6602000000000234"
+					item: "railways:locometal_boiler"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "6602000000000235"
+					item: "create:item_vault"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6602000000000236"
+					item: "create:sturdy_sheet"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6602000000000237"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					id: "6602000000000238"
+					type: "checkmark"
+				}
+			]
+			title: "Le Grand Express de Moroland"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre II — Les Grandes Lignes"
+}

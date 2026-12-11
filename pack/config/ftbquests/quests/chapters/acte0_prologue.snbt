@@ -1,0 +1,331 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte0_prologue"
+	group: "688F4E133C06C31B"
+	icon: "waystones:waystone"
+	id: "380F09E708603AEF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6Bienvenue sur Moroland !§r"
+				""
+				"Tu poses le pied sur une terre d'aventure taillée pour le jeu en groupe. Ce chapitre te présente les §bconforts§r et les §boutils§r qui rendront ta survie plus douce."
+				""
+				"Prends une §bWaystone§r en récompense pour démarrer, puis suis l'arbre des quêtes pour découvrir Moroland pas à pas."
+			]
+			icon: "minecraft:grass_block"
+			id: "52B9BB5A460FAEA0"
+			rewards: [{
+				auto: "enabled"
+				id: "2069EE838624130F"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ton aventure commence ici"
+			title: "Bienvenue sur Moroland"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52B9BB5A460FAEA0"]
+			description: ["Pose ta première §bWaystone§r et active-la d'un clic droit. Elle devient un point de téléportation permanent — fini les allers-retours interminables."]
+			id: "184704550CAA35BD"
+			rewards: [
+				{
+					id: "6A2ACBD934EA5977"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "6104D8B0D51C2C70"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4458AA32AB767AFD"
+				title: "Poser et activer une Waystone"
+				type: "checkmark"
+			}]
+			title: "Point de Départ"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52B9BB5A460FAEA0"]
+			description: [
+				"Ouvre la carte (touche §bM§r) et §brevendique ton territoire§r avec FTB Chunks."
+				""
+				"Les chunks revendiqués sont protégés, et ceux marqués en §bforce-load§r restent chargés même quand tu es absent."
+			]
+			id: "41509663D68351A6"
+			rewards: [
+				{
+					id: "223762C8042F3452"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 8
+					id: "7233FCCAD274B6C2"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6E0E012C1B6C6A7C"
+				title: "Revendiquer un chunk sur la carte (FTB Chunks)"
+				type: "checkmark"
+			}]
+			title: "Revendique ton Territoire"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52B9BB5A460FAEA0"]
+			description: [
+				"Moroland est fait pour jouer ensemble."
+				""
+				"Ouvre le menu des équipes et §brejoins ou crée une équipe§r (FTB Teams) pour partager tes claims et ta progression de quêtes avec tes amis."
+			]
+			id: "344827999DA06BC0"
+			rewards: [{
+				id: "27BBA9927C3A6089"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "251D60252F8DC3FE"
+				title: "Rejoindre ou créer une équipe (FTB Teams)"
+				type: "checkmark"
+			}]
+			title: "L'Union fait la Force"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["184704550CAA35BD"]
+			description: ["Active le §bchat vocal de proximité§r : entends les joueurs proches de toi et parle-leur directement. Vérifie ta touche dans les paramètres du mod."]
+			id: "65A183F849A2E39B"
+			rewards: [{
+				id: "59F7F2DC06C97FCF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "68A17B36D9D0FDA4"
+				title: "Activer le chat vocal de proximité"
+				type: "checkmark"
+			}]
+			title: "Donne de la Voix"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["184704550CAA35BD"]
+			description: ["Fabrique et utilise un §bsac de couchage§r : passe la nuit sans fixer ton point de réapparition, pratique en expédition de groupe."]
+			id: "769526493F9714CD"
+			rewards: [
+				{
+					id: "18AD4E91B4D9E155"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 6
+					id: "17B9BD094F0162DF"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7AD1BFB9E39B7723"
+				title: "Fabriquer et utiliser un sac de couchage"
+				type: "checkmark"
+			}]
+			title: "Une Nuit à la Belle Étoile"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["344827999DA06BC0"]
+			description: ["À ta mort, une §btombe§r protège tout ton inventaire à l'endroit du décès. Apprends à la récupérer — plus de panique quand tu tombes au combat."]
+			id: "3382628788877DFE"
+			rewards: [{
+				id: "2762F6EE54A29467"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "509C36819CBB150D"
+				title: "Comprendre le système de tombes"
+				type: "checkmark"
+			}]
+			title: "La Mort n'est pas une Fin"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65A183F849A2E39B"]
+			description: ["Fabrique ton premier §bsac à dos§r (Sophisticated Backpacks) pour multiplier ton espace de rangement et partir plus longtemps à l'aventure."]
+			id: "32B3CB5F4FE0F43F"
+			rewards: [
+				{
+					id: "5212334A6185DF64"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "5C3529F2AD2EF486"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "123F9DFBD3E4285F"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Ton Premier Sac à Dos"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41509663D68351A6"]
+			description: ["Deux conforts de Moroland : abats un §barbre entier§r d'un coup (TreeChop) et §brécolte les cultures au clic droit§r sans détruire les plants."]
+			id: "3FC7DFA4CBB2C865"
+			rewards: [{
+				id: "3ADCA26783B72874"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3A268DA380497B09"
+				title: "Abattre un arbre entier et récolter au clic droit"
+				type: "checkmark"
+			}]
+			title: "Récolte Maligne"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3382628788877DFE"]
+			description: ["Cuisine de vrais plats avec la §bMarmite§r de Farmer's Delight. Une bonne nourriture donne des bonus — indispensable pour tenir en expédition."]
+			id: "4A610D35899B5440"
+			rewards: [
+				{
+					id: "38C3EA99507FC606"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 8
+					id: "4F0798D22487F85D"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40ECA8FD786138DF"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "Aux Fourneaux"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32B3CB5F4FE0F43F"]
+			description: ["Utilise le §bPing Wheel§r pour signaler un lieu, un minerai ou un danger à tes coéquipiers — pratique en exploration de groupe."]
+			id: "50145B3CC83A4C83"
+			rewards: [{
+				id: "1599A03BC80D1B84"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "61D32DD59E1A4B6C"
+				title: "Signaler un point avec le Ping Wheel"
+				type: "checkmark"
+			}]
+			title: "Marque le Terrain"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["32B3CB5F4FE0F43F"]
+			description: ["Le strict minimum pour survivre : forge-toi une §barmure de fer complète§r avant de quitter le nid."]
+			id: "275341C38740821C"
+			rewards: [
+				{
+					id: "797530D378962E66"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "25A282EC7ED4D050"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1223F7260536BBDD"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C40CB82D0F3C1B0"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "33D31F225C561A07"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EA57E3F82784503"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "L'Équipement de Base"
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+	title: "Chapitre I — Premiers Pas"
+}

@@ -1,0 +1,454 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte2_c3_iron"
+	group: "2A17C33E5B0149F2"
+	icon: "irons_spellbooks:iron_spell_book"
+	id: "2303C7E90551F263"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Ouvre la voie de la sorcellerie : fabrique ton premier grimoire, le §bFlimsy Journal§r (Copper Spell Book) d'Iron's Spellbooks."]
+			id: "1F4F32CB7C27AE38"
+			rewards: [
+				{
+					id: "11E3BB51953F85EB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "46D49E6831603BB9"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "La voie du sorcier"
+			tasks: [{
+				id: "6D5F592033406BEA"
+				item: "irons_spellbooks:copper_spell_book"
+				type: "item"
+			}]
+			title: "Le Grimoire de Sorts"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F4F32CB7C27AE38"]
+			description: ["Récupère ton premier §bparchemin de sort§r (Scroll)."]
+			id: "7E9169C4D89BF468"
+			rewards: [
+				{
+					id: "1CEBC0B605A5CF30"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7EBBE910CCC76AF0"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E3E75DA9D935875"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Le Premier Parchemin"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E9169C4D89BF468"]
+			description: ["Étoffe ton répertoire : rassemble §d3 parchemins§r de sorts."]
+			id: "17242C56F1B9B583"
+			rewards: [
+				{
+					id: "4B08C24B19C6B951"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "58706BD3494BFC2F"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "60048AB53321A154"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Collection de Sorts"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["17242C56F1B9B583"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Élargis ton répertoire : rassemble §d5 parchemins§r de sorts."
+			]
+			id: "29325A513DB1E77E"
+			rewards: [
+				{
+					id: "30AD3C1FBCA35C88"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "6B8AB7C8C82BCEA2"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 5L
+				id: "12AED46812810D5B"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Adepte"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1F4F32CB7C27AE38"]
+			description: ["Inscris et §blance un sort§r depuis ton grimoire."]
+			id: "69026953E2225229"
+			rewards: [
+				{
+					id: "1F2F1A2FCFE2DBE6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "5458BA03683A914E"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "74EEBA2EE631F691"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Premier Sort"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69026953E2225229"]
+			description: ["Spécialise-toi : apprends plusieurs sorts d'une même §bécole de magie§r."]
+			id: "6219BC0910A85CD2"
+			rewards: [
+				{
+					id: "3C18D290466D644E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "1596E2EA6AFE9FB9"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "68DD040D1BF04596"
+				title: "Apprendre les sorts d'une école"
+				type: "checkmark"
+			}]
+			title: "Maîtrise d'une École"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F4F32CB7C27AE38"]
+			description: ["Obtiens un §bOrbe d'Amélioration§r (Upgrade Orb), clé du renforcement magique."]
+			id: "4C5BDEA780799CDA"
+			rewards: [
+				{
+					id: "6AF82DAF999C9EF4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "567F54E7357C4585"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "53DB826C3B8A8298"
+				item: "irons_spellbooks:upgrade_orb"
+				type: "item"
+			}]
+			title: "L'Orbe Brut"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4C5BDEA780799CDA"]
+			description: ["Applique un §bOrbe d'Amélioration§r sur ton équipement à l'Arcane Anvil."]
+			id: "1ABEA5AB6B5F9394"
+			rewards: [
+				{
+					id: "6F20BA87BB253C94"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "1F794269018DF602"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "30DC90F7D36352EE"
+				item: "irons_spellbooks:upgrade_orb"
+				type: "item"
+			}]
+			title: "Orbe d'Amélioration"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F4F32CB7C27AE38"]
+			description: ["Forge la première pièce du set magique : le §bcasque du Pyromancien§r."]
+			id: "5D41129DDDF705A2"
+			rewards: [
+				{
+					id: "66A19B468B13995C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "72608E1BE9D59B5D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "73FF35310C0D5122"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:pyromancer_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Le Casque du Pyromancien"
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5D41129DDDF705A2"]
+			description: ["Complète le haut du set : le §bplastron§r et les §bjambières du Pyromancien§r."]
+			id: "20FF6E36084DD9D6"
+			rewards: [
+				{
+					id: "1AB3A9E6FE66B5C3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "5BCAB30DC5A3C3C5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "16DE62563EF0E9C8"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7704720156464024"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Le Corps du Pyromancien"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1F4F32CB7C27AE38"]
+			description: ["Prépare une potion de sorcier : un §bÉlixir d'Écorce§r (Oakskin Elixir)."]
+			id: "4950F951D53810D6"
+			rewards: [
+				{
+					id: "1C750FC02A0F4711"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "77DBAC82EEC9D344"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58769A0A9F2514F1"
+				item: "irons_spellbooks:oakskin_elixir"
+				type: "item"
+			}]
+			title: "Élixir d'Écorce"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4950F951D53810D6"]
+			description: [
+				"Lance un sort de rang §dRare§r."
+				""
+				"(Case à cocher — la rareté d'un sort n'est pas détectable par objet.)"
+			]
+			id: "2EC9B6C90C22ED59"
+			rewards: [
+				{
+					id: "2231A715E8A006AB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "280A1F650E3094F7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5F67FDC9C62816F7"
+				title: "Lancer un sort de rareté Rare"
+				type: "checkmark"
+			}]
+			title: "Sort Rare"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"29325A513DB1E77E"
+				"1ABEA5AB6B5F9394"
+				"20FF6E36084DD9D6"
+				"2EC9B6C90C22ED59"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Réunis le §5set Pyromancien complet (casque, plastron, jambières, bottes)§r et un §5Upgrade Orb§r."
+				""
+				"Palier costaud — mais les sorts Légendaires, les écoles avancées et l'équipement ultime restent à conquérir plus tard."
+			]
+			id: "795CBA9CCFE99B19"
+			rewards: [
+				{
+					id: "37AD4EC6C3CA9FE2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "1ABEAC714BFD7DBE"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4B07A470B1788C7D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Un palier costaud, pas la fin"
+			tasks: [
+				{
+					id: "62E856B8E28899AE"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36E2DD56957249DB"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2FB56F92FBFF9843"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "26A5ED8A9176C0FD"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:pyromancer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "32524CA505E70CC9"
+					item: "irons_spellbooks:upgrade_orb"
+					type: "item"
+				}
+			]
+			title: "Maître Sorcier"
+			x: 7.0d
+			y: 0.5d
+		}
+	]
+	title: "Chapitre III — Iron's Spellbooks"
+}

@@ -1,0 +1,327 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte1_c2_create"
+	group: "7D40CCA85F0F54F3"
+	icon: "create:cogwheel"
+	id: "764E1026440EF9D0"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Le premier pas de l'ingénieur : produis ton premier §bAlliage d'Andésite§r, la base de toute machine Create."]
+			id: "7539F4911A52D1C6"
+			rewards: [
+				{
+					id: "561F0DCF92B2C5E0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "6093E1A99D54F44D"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2EB7BE5D17BFC4F6"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Premiers Rouages"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7539F4911A52D1C6"]
+			description: ["Capte la force de l'eau : pose une §bRoue Hydraulique§r pour générer ta première rotation."]
+			id: "4746AC360D6EEEEC"
+			rewards: [
+				{
+					id: "475BCC05BF159A7E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "7D6853668B0AEA41"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F5CEAA5674B1114"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "La Roue Motrice"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4746AC360D6EEEEC"]
+			description: ["Un §bMillstone§r transforme minerais et graines. Branche-le sur ta roue et automatise ton premier procédé."]
+			id: "2AB0A2D6A5397F59"
+			rewards: [
+				{
+					id: "3414D8CAF8CB6E81"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "4350A4BC457CBB47"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7B8473F88BDE5383"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Moudre et Broyer"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AB0A2D6A5397F59"]
+			description: ["La §bPresse Mécanique§r fabrique les tôles indispensables au laiton. Presse ton premier §bIron Sheet§r."]
+			id: "2B9386C3F00A6B04"
+			rewards: [
+				{
+					id: "15C456A9920597EC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "4E5127EC1A099205"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "274AD60CA8308F3A"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "72D5B79D4930E918"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+			]
+			title: "Sous Pression"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AB0A2D6A5397F59"]
+			description: ["Le §bDeployer§r agit sur le monde à ta place. C'est la clé de l'automatisation avancée."]
+			id: "4E029675FE9D8E5A"
+			rewards: [
+				{
+					id: "6AA18EF38D56D69F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "7F64084C99E01EE8"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5CEFE06785DF9B92"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Mains Mécaniques"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E029675FE9D8E5A"]
+			description: [
+				"§6Objectif long terme.§r"
+				""
+				"Conçois une §bchaîne entièrement automatisée§r qui produit et stocke §b64 objets§r sans intervention. Le cœur d'une usine Moroland."
+			]
+			id: "78FB0D54602BB8D7"
+			rewards: [
+				{
+					id: "2437F3D08A74A6AA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "5BD1A338FE97F8B9"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "48DEA2EE5503674E"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					id: "2931753791D26907"
+					title: "Automatiser la production et le stockage de 64 objets"
+					type: "checkmark"
+				}
+			]
+			title: "La Chaîne Parfaite"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4746AC360D6EEEEC"]
+			description: ["Fabrique une §bBande Transporteuse§r (Belt) pour déplacer tes objets automatiquement d'un point à un autre."]
+			id: "4925F47FAE3463AB"
+			rewards: [
+				{
+					id: "54D9451CCD1DBA70"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "21AE33AAFF711271"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5961E13E801D340A"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "Le Convoyeur"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4746AC360D6EEEEC"]
+			description: ["Assemble tes premiers §bengrenages§r : un rouage et un grand rouage pour transmettre la force."]
+			id: "3DE06EBCFD7A4DDD"
+			rewards: [
+				{
+					id: "7CC2F0BE207CF56C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "234BE16B3DD1AA05"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "370944FE964C2716"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "5DF752F8F68C0188"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "Engrenages"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B9386C3F00A6B04"]
+			description: ["Le §bMechanical Crafter§r assemble des recettes complexes en série. Indispensable pour l'automatisation avancée."]
+			id: "169B08C0947DACB0"
+			rewards: [
+				{
+					id: "516F0B0C32DCF501"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "4B2B1D52A40D459D"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "182FB9479041AE95"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			title: "L'Atelier Mécanique"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2B9386C3F00A6B04"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"L'usine d'alliage : monte une §bPresse§r et un §bMixeur§r chauffé par un §bBlaze Burner§r, et automatise à 100% la production d'Alliage d'Andésite."
+			]
+			id: "38EB017C9212AB18"
+			rewards: [
+				{
+					id: "38DE867F5721089D"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 8
+					id: "4A25505AFA7352F2"
+					item: "create:brass_casing"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1C28368A24B8B858"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7C6BF05B1ECD86EC"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "25DA34E62DFDCE6D"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "34920BED4277EDA4"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "5E10E35A7765BCA9"
+					title: "Automatiser 100% de la production d'Alliage d'Andésite (Mixer + Presse en continu)"
+					type: "checkmark"
+				}
+			]
+			title: "L'Usine d'Alliage"
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+	title: "Chapitre II — La Roue Motrice"
+}

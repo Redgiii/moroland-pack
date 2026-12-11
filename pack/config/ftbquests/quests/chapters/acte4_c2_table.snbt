@@ -1,0 +1,271 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte4_c2_table"
+	group: "4400000000000010"
+	icon: "minecraft:cake"
+	id: "4400000000000002"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"La Table de Moroland commence par la base : le riz."
+				""
+				"Cuisine une belle réserve de §briz cuit§r."
+			]
+			id: "4402000000000101"
+			rewards: [
+				{
+					id: "4402000000000401"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "4402000000000402"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "4402000000000201"
+				item: "farmersdelight:cooked_rice"
+				type: "item"
+			}]
+			title: "Les Fondations du Festin"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4402000000000101"]
+			description: ["Le comptoir rapide tourne à plein régime : monte une pile de §bhamburgers§r."]
+			id: "4402000000000102"
+			rewards: [
+				{
+					id: "4402000000000403"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 32
+					id: "4402000000000404"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 48L
+				id: "4402000000000202"
+				item: "farmersdelight:hamburger"
+				type: "item"
+			}]
+			title: "Le Comptoir Rapide"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4402000000000102"]
+			description: ["Réconforte les aventuriers : prépare de la §bsoupe de légumes§r et des §bœufs au plat§r."]
+			id: "4402000000000103"
+			rewards: [
+				{
+					id: "4402000000000405"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "4402000000000406"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "4402000000000203"
+					item: "farmersdelight:vegetable_soup"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4402000000000204"
+					item: "farmersdelight:fried_egg"
+					type: "item"
+				}
+			]
+			title: "Soupes & Œufs"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4402000000000103"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Le stand sucré déborde : enfourne une fournée interminable de §btartes aux pommes§r."
+			]
+			id: "4402000000000104"
+			rewards: [
+				{
+					id: "4402000000000407"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "4402000000000408"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "4402000000000205"
+				item: "farmersdelight:apple_pie"
+				type: "item"
+			}]
+			title: "Le Four à Tartes"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4402000000000104"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"La haute gastronomie : dresse des §bpoulets rôtis§r et des §btourtes du berger§r en série. Chaque plat est long à monter."
+			]
+			id: "4402000000000105"
+			rewards: [
+				{
+					id: "4402000000000409"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 2
+					id: "440200000000040A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "4402000000000206"
+					item: "farmersdelight:roast_chicken_block"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4402000000000207"
+					item: "farmersdelight:shepherds_pie_block"
+					type: "item"
+				}
+			]
+			title: "Les Grands Plats"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4402000000000104"
+				"4402000000000105"
+			]
+			description: [
+				"§4§lLe Grand Banquet.§r"
+				""
+				"Dresse la table ultime de Moroland : rassemble tous les mets d'honneur en même temps pour le festin final."
+				""
+				"§6Récompense : 4 blocs de diamant, 32 pommes dorées, 2 totems d'immortalité et 2 lingots de Netherite."
+			]
+			id: "4402000000000106"
+			rewards: [
+				{
+					id: "440200000000040B"
+					type: "xp"
+					xp: 500
+				}
+				{
+					auto: "enabled"
+					command: "trigger moroPrize set 8"
+					id: "440200000000040F"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 4
+					id: "440200000000040C"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "440200000000040D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4402000000000410"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4402000000000411"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Le festin final de Moroland"
+			tasks: [
+				{
+					count: 16L
+					id: "4402000000000208"
+					item: "farmersdelight:shepherds_pie_block"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4402000000000209"
+					item: "farmersdelight:roast_chicken_block"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "440200000000020A"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "440200000000020B"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "440200000000020C"
+					item: "farmersdelight:stuffed_pumpkin_block"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "440200000000020D"
+					item: "farmersdelight:cooked_rice"
+					type: "item"
+				}
+			]
+			title: "Le Grand Banquet de Moroland"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre II — La Table de Moroland"
+}

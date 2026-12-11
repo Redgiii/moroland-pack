@@ -1,0 +1,745 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte6_c1_fonderie"
+	group: "6600000000000010"
+	icon: "immersiveengineering:ingot_steel"
+	id: "6600000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6L'Acte VI s'ouvre dans la fumée des forges.§r"
+				""
+				"Le bois et la pierre ne suffisent plus : Moroland entre dans l'§7ère industrielle§r."
+				""
+				"Fabrique le §bmanuel de l'ingénieur§r et son §bmarteau§r — lis le manuel, tout y est."
+			]
+			id: "6601000000000101"
+			rewards: [
+				{
+					id: "6601000000000401"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 32
+					id: "6601000000000402"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6601000000000403"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "L'ingénieur s'éveille"
+			tasks: [
+				{
+					id: "6601000000000201"
+					item: "immersiveengineering:manual"
+					type: "item"
+				}
+				{
+					id: "6601000000000202"
+					item: "immersiveengineering:hammer"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6601000000000203"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+			]
+			title: "Le Manuel de l'Ingénieur"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6601000000000101"]
+			description: [
+				"Monte un §bfour à coke§r (multibloc 3×3×3 de briques de four à coke, active-le au marteau)."
+				""
+				"Produis du §bcoke§r et récupère la §bcréosote§r qui en coule."
+			]
+			id: "6601000000000102"
+			rewards: [
+				{
+					id: "6601000000000404"
+					type: "xp"
+					xp: 350
+				}
+				{
+					count: 8
+					id: "6601000000000405"
+					item: "immersiveengineering:coke"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "6601000000000204"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6601000000000205"
+					item: "immersiveengineering:coal_coke"
+					type: "item"
+				}
+				{
+					id: "6601000000000206"
+					item: "immersiveengineering:creosote_bucket"
+					type: "item"
+				}
+			]
+			title: "Le Four à Coke"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6601000000000102"]
+			description: [
+				"Le §bhaut fourneau rudimentaire§r transforme le fer et le coke en §7acier§r."
+				""
+				"C'est lent. C'est normal. Lance-le et va faire autre chose."
+			]
+			id: "6601000000000103"
+			rewards: [
+				{
+					id: "6601000000000406"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 2
+					id: "6601000000000407"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "6601000000000207"
+					item: "immersiveengineering:blastbrick"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6601000000000208"
+					item: "immersiveengineering:ingot_steel"
+					type: "item"
+				}
+			]
+			title: "L'Acier Primitif"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6601000000000103"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Renforce tes briques et bâtis le §bhaut fourneau amélioré§r. Avec des réchauffeurs, il crache l'acier bien plus vite."
+				""
+				"Prouve-le : un stock de §7blocs d'acier§r."
+			]
+			id: "6601000000000104"
+			rewards: [
+				{
+					id: "6601000000000408"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 8
+					id: "6601000000000409"
+					item: "immersiveengineering:component_steel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "660100000000040A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "6601000000000209"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660100000000020A"
+					item: "immersiveengineering:furnace_heater"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "660100000000020B"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+			]
+			title: "Le Haut Fourneau Amélioré"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6601000000000102"]
+			description: [
+				"L'acier ne sert à rien sans énergie."
+				""
+				"Installe une §broue à eau§r et une §béolienne§r, stocke le courant dans des §bcondensateurs BT§r et tire tes premiers §bcâbles de cuivre§r."
+			]
+			id: "6601000000000105"
+			rewards: [
+				{
+					id: "660100000000040B"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "660100000000040C"
+					item: "immersiveengineering:capacitor_lv"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "660100000000040D"
+					item: "immersiveengineering:wirecoil_copper"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "660100000000020C"
+					item: "immersiveengineering:watermill"
+					type: "item"
+				}
+				{
+					id: "660100000000020D"
+					item: "immersiveengineering:windmill"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660100000000020E"
+					item: "immersiveengineering:capacitor_lv"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "660100000000020F"
+					item: "immersiveengineering:wirecoil_copper"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6601000000000210"
+					item: "immersiveengineering:connector_lv"
+					type: "item"
+				}
+			]
+			title: "Les Premiers Watts"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6601000000000105"]
+			description: [
+				"Passe à la §bmoyenne tension§r : fils d'§eélectrum§r, condensateurs MT et transformateur."
+				""
+				"§cAttention :§r un câble MT non isolé, ça pique."
+			]
+			id: "6601000000000106"
+			rewards: [
+				{
+					id: "660100000000040E"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 16
+					id: "660100000000040F"
+					item: "immersiveengineering:ingot_constantan"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6601000000000410"
+					item: "immersiveengineering:ingot_electrum"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6601000000000211"
+					item: "immersiveengineering:ingot_electrum"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6601000000000212"
+					item: "immersiveengineering:wirecoil_electrum"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6601000000000213"
+					item: "immersiveengineering:capacitor_mv"
+					type: "item"
+				}
+				{
+					id: "6601000000000214"
+					item: "immersiveengineering:transformer"
+					type: "item"
+				}
+			]
+			title: "La Moyenne Tension"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6601000000000103"
+				"6601000000000106"
+			]
+			description: [
+				"Toutes les grandes machines d'IE reposent sur deux choses : les §bcomposants§r et les §bblocs d'ingénierie§r."
+				""
+				"Fabrique-en une vraie réserve, tu vas en consommer beaucoup."
+			]
+			id: "6601000000000107"
+			rewards: [
+				{
+					id: "6601000000000411"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "6601000000000412"
+					item: "immersiveengineering:toolbox"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6601000000000413"
+					item: "immersiveengineering:component_iron"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "6601000000000215"
+					item: "immersiveengineering:component_iron"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6601000000000216"
+					item: "immersiveengineering:component_steel"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6601000000000217"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6601000000000218"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+			]
+			title: "Les Composants"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6601000000000107"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Bâtis le §bConcasseur§r (multibloc) : il double tes minerais en poudre."
+				""
+				"Broie une montagne de fer, puis coche la quête quand ta machine tourne."
+			]
+			id: "6601000000000108"
+			rewards: [
+				{
+					id: "6601000000000414"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 8
+					id: "6601000000000415"
+					item: "minecraft:raw_iron_block"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6601000000000416"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 128L
+					id: "6601000000000219"
+					item: "immersiveengineering:dust_iron"
+					type: "item"
+				}
+				{
+					id: "660100000000021A"
+					type: "checkmark"
+				}
+			]
+			title: "Le Concasseur"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6601000000000107"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Le réseau HT alimente les machines lourdes. Câbles d'§7acier§r, condensateurs HT, §bdynamos§r et §bgénérateurs thermoélectriques§r."
+			]
+			id: "6601000000000109"
+			rewards: [
+				{
+					id: "6601000000000417"
+					type: "xp"
+					xp: 650
+				}
+				{
+					count: 16
+					id: "6601000000000418"
+					item: "minecraft:redstone_block"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6601000000000419"
+					item: "immersiveengineering:capacitor_mv"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "660100000000021B"
+					item: "immersiveengineering:capacitor_hv"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "660100000000021C"
+					item: "immersiveengineering:wirecoil_steel"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "660100000000021D"
+					item: "immersiveengineering:connector_hv"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660100000000021E"
+					item: "immersiveengineering:dynamo"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "660100000000021F"
+					item: "immersiveengineering:thermoelectric_generator"
+					type: "item"
+				}
+			]
+			title: "La Haute Tension"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6601000000000108"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Presse (§bSqueezer§r) des graines pour l'§ehuile végétale§r, fermente (§bFermenter§r) pour l'§eéthanol§r, puis raffine (§bRefinery§r) le tout en §6biodiesel§r."
+				""
+				"Il alimentera ton générateur diesel."
+			]
+			id: "660100000000010A"
+			rewards: [
+				{
+					id: "660100000000041A"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 4
+					id: "660100000000041B"
+					item: "immersiveengineering:biodiesel_bucket"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "660100000000041C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6601000000000220"
+					item: "immersiveengineering:plantoil_bucket"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6601000000000221"
+					item: "immersiveengineering:ethanol_bucket"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6601000000000222"
+					item: "immersiveengineering:biodiesel_bucket"
+					type: "item"
+				}
+			]
+			title: "Le Carburant de l'Avenir"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6601000000000109"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Un ingénieur se défend avec ce qu'il fabrique : §brevolver§r, §bforeuse§r à tête d'acier et §barmure d'acier§r complète."
+			]
+			id: "660100000000010B"
+			rewards: [
+				{
+					id: "660100000000041D"
+					type: "xp"
+					xp: 700
+				}
+				{
+					count: 8
+					id: "660100000000041E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "660100000000041F"
+					item: "immersiveengineering:empty_casing"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6601000000000223"
+					item: "immersiveengineering:revolver"
+					type: "item"
+				}
+				{
+					id: "6601000000000224"
+					item: "immersiveengineering:drill"
+					type: "item"
+				}
+				{
+					id: "6601000000000225"
+					item: "immersiveengineering:drillhead_steel"
+					type: "item"
+				}
+				{
+					id: "6601000000000226"
+					item: "immersiveengineering:armor_steel_helmet"
+					type: "item"
+				}
+				{
+					id: "6601000000000227"
+					item: "immersiveengineering:armor_steel_chestplate"
+					type: "item"
+				}
+				{
+					id: "6601000000000228"
+					item: "immersiveengineering:armor_steel_leggings"
+					type: "item"
+				}
+				{
+					id: "6601000000000229"
+					item: "immersiveengineering:armor_steel_boots"
+					type: "item"
+				}
+			]
+			title: "L'Arsenal de l'Ingénieur"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6601000000000104"
+				"6601000000000109"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Le §bfour à arc§r est la machine la plus exigeante d'IE : il réclame des §7électrodes de graphite§r et un réseau HT solide."
+				""
+				"Fabrique tes électrodes, construis le four, et coche quand il fond son premier lingot."
+			]
+			id: "660100000000010C"
+			rewards: [
+				{
+					id: "6601000000000420"
+					type: "xp"
+					xp: 800
+				}
+				{
+					count: 8
+					id: "6601000000000421"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6601000000000422"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "660100000000022A"
+					item: "immersiveengineering:ingot_hop_graphite"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "660100000000022B"
+					item: "immersiveengineering:graphite_electrode"
+					type: "item"
+				}
+				{
+					id: "660100000000022C"
+					type: "checkmark"
+				}
+			]
+			title: "Le Four à Arc"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"660100000000010A"
+				"660100000000010B"
+				"660100000000010C"
+			]
+			description: [
+				"§4§lQuête ultime.§r"
+				""
+				"Ta fonderie doit devenir une §6cathédrale d'acier§r : un réseau HT complet, un générateur diesel qui tourne et le §bRailgun§r, l'arme ultime de l'ingénieur."
+				""
+				"§6Récompense : 2 lingots de Netherite, 4 blocs de diamant, 4 condensateurs HT.§r"
+			]
+			id: "660100000000010D"
+			rewards: [
+				{
+					id: "6601000000000423"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte VI] \",\"color\":\"dark_red\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" a bâti la Cathédrale d'Acier — Chapitre I terminé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "6601000000000424"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 2
+					id: "6601000000000425"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6601000000000426"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6601000000000427"
+					item: "immersiveengineering:capacitor_hv"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le maître de l'acier"
+			tasks: [
+				{
+					id: "660100000000022D"
+					item: "immersiveengineering:railgun"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "660100000000022E"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "660100000000022F"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6601000000000230"
+					item: "immersiveengineering:capacitor_hv"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6601000000000231"
+					item: "immersiveengineering:biodiesel_bucket"
+					type: "item"
+				}
+			]
+			title: "La Cathédrale d'Acier"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre I — La Fonderie"
+}

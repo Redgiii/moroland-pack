@@ -1,0 +1,691 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte5_c1_croptopia"
+	group: "5500000000000010"
+	icon: "croptopia:food_press"
+	id: "5500000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6L'Acte V s'ouvre sur la terre.§r"
+				""
+				"Loin des donjons et des dragons, Moroland cache un autre art : celui du §afermier§r."
+				""
+				"Commence par les cultures de base de Croptopia : §btomate§r, §bmaïs§r et §bsoja§r."
+			]
+			id: "5501000000000101"
+			rewards: [
+				{
+					id: "5501000000000401"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 3
+					id: "5501000000000402"
+					item: "croptopia:corn_seed"
+					type: "item"
+				}
+				{
+					id: "5501000000000403"
+					item: "croptopia:frying_pan"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Le fermier s'éveille"
+			tasks: [
+				{
+					count: 10L
+					id: "5501000000000201"
+					item: "croptopia:tomato"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "5501000000000202"
+					item: "croptopia:corn"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000203"
+					item: "croptopia:soybean"
+					type: "item"
+				}
+			]
+			title: "Les Premiers Sillons"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5501000000000101"]
+			description: ["Cultive les §alégumes verts§r : laitue, épinard et chou."]
+			id: "5501000000000102"
+			rewards: [
+				{
+					id: "5501000000000404"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5501000000000405"
+					item: "croptopia:leafy_salad"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5501000000000406"
+					item: "croptopia:cabbage_seed"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "5501000000000204"
+					item: "croptopia:lettuce"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "5501000000000205"
+					item: "croptopia:spinach"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000206"
+					item: "croptopia:cabbage"
+					type: "item"
+				}
+			]
+			title: "Les Légumes Verts"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5501000000000101"]
+			description: ["Cultive les §aracines§r : carottes, radis et betteraves."]
+			id: "5501000000000103"
+			rewards: [
+				{
+					id: "5501000000000407"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "5501000000000408"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "5501000000000207"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000208"
+					item: "croptopia:radish"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000209"
+					item: "minecraft:beetroot"
+					type: "item"
+				}
+			]
+			title: "Racines Souterraines"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5501000000000101"]
+			description: ["Cultive les §aaromatiques§r : ail et oignon, base de toute bonne cuisine."]
+			id: "5501000000000104"
+			rewards: [
+				{
+					id: "5501000000000409"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "550100000000040A"
+					item: "croptopia:garlic_seed"
+					type: "item"
+				}
+				{
+					id: "550100000000040B"
+					item: "croptopia:knife"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 12L
+					id: "550100000000020A"
+					item: "croptopia:garlic"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "550100000000020B"
+					item: "croptopia:onion"
+					type: "item"
+				}
+			]
+			title: "Aromatiques Puissants"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5501000000000103"]
+			description: ["§9Chaleur croissante.§r Cultive les piments : chile et poivron."]
+			id: "5501000000000105"
+			rewards: [
+				{
+					id: "550100000000040C"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "550100000000040D"
+					item: "croptopia:salsa"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "550100000000040E"
+					item: "croptopia:bellpepper_seed"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "550100000000020C"
+					item: "croptopia:chile_pepper"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "550100000000020D"
+					item: "croptopia:bellpepper"
+					type: "item"
+				}
+			]
+			title: "Chaleur Croissante"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5501000000000103"]
+			description: ["Cultive les légumes fins : concombre, aubergine, artichaut, brocoli et chou-fleur."]
+			id: "5501000000000106"
+			rewards: [
+				{
+					id: "550100000000040F"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5501000000000410"
+					item: "croptopia:veggie_salad"
+					type: "item"
+				}
+				{
+					id: "5501000000000411"
+					item: "croptopia:mortar_and_pestle"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "550100000000020E"
+					item: "croptopia:cucumber"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550100000000020F"
+					item: "croptopia:eggplant"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5501000000000210"
+					item: "croptopia:artichoke"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000211"
+					item: "croptopia:broccoli"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000212"
+					item: "croptopia:cauliflower"
+					type: "item"
+				}
+			]
+			title: "Jardins Raffinés"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5501000000000104"]
+			description: ["Cultive les §bfruits tropicaux§r : ananas, fruit du dragon et carambole."]
+			id: "5501000000000107"
+			rewards: [
+				{
+					id: "5501000000000412"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5501000000000413"
+					item: "croptopia:fruit_smoothie"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5501000000000414"
+					item: "croptopia:pineapple_juice"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "5501000000000213"
+					item: "croptopia:pineapple"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5501000000000214"
+					item: "croptopia:dragonfruit"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5501000000000215"
+					item: "croptopia:starfruit"
+					type: "item"
+				}
+			]
+			title: "Fruits Tropicaux"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5501000000000105"]
+			description: ["Cultive les §dépices§r précieuses : gingembre, curcuma et vanille."]
+			id: "5501000000000108"
+			rewards: [
+				{
+					id: "5501000000000415"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 4
+					id: "5501000000000416"
+					item: "croptopia:cheese"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "5501000000000216"
+					item: "croptopia:ginger"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000217"
+					item: "croptopia:turmeric"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5501000000000218"
+					item: "croptopia:vanilla"
+					type: "item"
+				}
+			]
+			title: "Épices Mondiales"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5501000000000106"]
+			description: ["§9Récoltes de grain.§r Cultive riz, avoine et orge."]
+			id: "5501000000000109"
+			rewards: [
+				{
+					id: "5501000000000417"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 3
+					id: "5501000000000418"
+					item: "croptopia:corn_bread"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5501000000000419"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 15L
+					id: "5501000000000219"
+					item: "croptopia:rice"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "550100000000021A"
+					item: "croptopia:oat"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "550100000000021B"
+					item: "croptopia:barley"
+					type: "item"
+				}
+			]
+			title: "Récoltes de Grain"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5501000000000106"]
+			description: ["Cultive les §alégumineuses§r : haricots noirs et haricots verts."]
+			id: "550100000000010A"
+			rewards: [
+				{
+					id: "550100000000041A"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 4
+					id: "550100000000041B"
+					item: "croptopia:baked_beans"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 15L
+					id: "550100000000021C"
+					item: "croptopia:blackbean"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "550100000000021D"
+					item: "croptopia:greenbean"
+					type: "item"
+				}
+			]
+			title: "Récoltes de Légumineuses"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5501000000000107"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Plante et récolte les §2arbres fruitiers tempérés§r : poirier, cerisier, abricotier, pêcher et prunier."
+			]
+			id: "550100000000010B"
+			rewards: [
+				{
+					id: "550100000000041C"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "550100000000041D"
+					item: "croptopia:cherry_sapling"
+					type: "item"
+				}
+				{
+					id: "550100000000041E"
+					item: "croptopia:peach_sapling"
+					type: "item"
+				}
+				{
+					id: "550100000000041F"
+					item: "croptopia:fruit_cake"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "550100000000021E"
+					item: "croptopia:pear"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "550100000000021F"
+					item: "croptopia:cherry"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000220"
+					item: "croptopia:apricot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000221"
+					item: "croptopia:peach"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000222"
+					item: "croptopia:plum"
+					type: "item"
+				}
+			]
+			title: "Verger Tempéré"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5501000000000107"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Plante les §2arbres tropicaux et à noix§r : bananier, cocotier, manguier, avocatier, amandier, noyer, pacanier."
+			]
+			id: "550100000000010C"
+			rewards: [
+				{
+					id: "5501000000000420"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5501000000000421"
+					item: "croptopia:banana_sapling"
+					type: "item"
+				}
+				{
+					id: "5501000000000422"
+					item: "croptopia:mango_sapling"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5501000000000423"
+					item: "croptopia:trail_mix"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "5501000000000223"
+					item: "croptopia:banana"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000224"
+					item: "croptopia:coconut"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000225"
+					item: "croptopia:mango"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000226"
+					item: "croptopia:avocado"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000227"
+					item: "croptopia:almond"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000228"
+					item: "croptopia:walnut"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5501000000000229"
+					item: "croptopia:pecan"
+					type: "item"
+				}
+			]
+			title: "Verger Tropical & Noix"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5501000000000108"
+				"5501000000000109"
+				"550100000000010A"
+				"550100000000010B"
+				"550100000000010C"
+			]
+			description: [
+				"§4L'épreuve du Maître Agriculteur.§r"
+				""
+				"Prouve que tu domines la terre de Moroland : une §6moisson monumentale§r de tous les grands produits de Croptopia."
+				""
+				"Le sommet de l'agriculture — mais le vin et la bière t'attendent encore."
+			]
+			id: "550100000000010D"
+			rewards: [
+				{
+					id: "5501000000000424"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte V] \",\"color\":\"green\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" est devenu Maître Agriculteur — Chapitre I terminé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "5501000000000425"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					id: "5501000000000426"
+					item: "croptopia:food_press"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5501000000000427"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					id: "5501000000000428"
+					item: "minecraft:composter"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le maître de la terre"
+			tasks: [
+				{
+					count: 20L
+					id: "550100000000022A"
+					item: "croptopia:tomato"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "550100000000022B"
+					item: "croptopia:corn"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "550100000000022C"
+					item: "croptopia:rice"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "550100000000022D"
+					item: "croptopia:grape"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "550100000000022E"
+					item: "croptopia:strawberry"
+					type: "item"
+				}
+			]
+			title: "Le Maître Agriculteur"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre I — Croptopia : L'Agriculteur Maître"
+}

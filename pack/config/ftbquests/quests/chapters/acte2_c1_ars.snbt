@@ -1,0 +1,422 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte2_c1_ars"
+	group: "2A17C33E5B0149F2"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "2101A5C7E3390D41"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Bienvenue dans les Arcanes de Moroland."
+				""
+				"Fabrique un §bLivre de Sorts§r (Spellbook) : ton premier outil de magie."
+			]
+			id: "723E2803608D4669"
+			rewards: [
+				{
+					id: "132A3B24BE666EF0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "5E53E9E57F66F12C"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Les premiers pas de l'enchanteur"
+			tasks: [{
+				id: "17589DD4FE9155F0"
+				item: "ars_nouveau:novice_spell_book"
+				type: "item"
+			}]
+			title: "Le Grimoire"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["723E2803608D4669"]
+			description: ["Construis une §bScribes Table§r et débloque tes premiers glyphes de sorts."]
+			id: "315E08D5238CCCEA"
+			rewards: [
+				{
+					id: "7D2127711BAB6D82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "1C94AFFAA42ABAA7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E77B604EC8BDB79"
+				item: "ars_nouveau:scribes_table"
+				type: "item"
+			}]
+			title: "La Table de Scribe"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["315E08D5238CCCEA"]
+			description: ["Inscris tes glyphes et §blance ton premier sort§r avec ton grimoire."]
+			id: "529413A566F2BA2A"
+			rewards: [
+				{
+					id: "305E30BC47E114A4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "573DE8044322239D"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2820C93D34D7F1D6"
+				title: "Lancer mon premier sort"
+				type: "checkmark"
+			}]
+			title: "Premier Sort"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["315E08D5238CCCEA"]
+			description: ["Inscris un §bParchemin de Sort§r (Spell Parchment) pour transporter tes sorts."]
+			id: "171EDACA07E9635B"
+			rewards: [
+				{
+					id: "433653CDCDBFC6BB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "1E25C99C6764F28B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "306201813AFA7A04"
+				item: "ars_nouveau:spell_parchment"
+				type: "item"
+			}]
+			title: "Parchemin de Sort"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["723E2803608D4669"]
+			description: ["Assemble un §bArcane Apparatus§r (Enchanting Apparatus) pour les recettes magiques."]
+			id: "54606944D6CE3FA0"
+			rewards: [
+				{
+					id: "6A3F9FCDFAA1DAF6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "2BE59DF6E523EFA9"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7AE68ECF9EBA4A00"
+				item: "ars_nouveau:enchanting_apparatus"
+				type: "item"
+			}]
+			title: "L'Appareil Arcanique"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["54606944D6CE3FA0"]
+			description: ["Imbibe une §bGemme de Source§r (Source Gem), matériau de base de l'enchanteur."]
+			id: "441748F2490A8FFF"
+			rewards: [
+				{
+					id: "352770CB8FA320E3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 4
+					id: "7A23D585962AEBC5"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "144C95E0C97511DB"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			title: "Gemme de Source"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["54606944D6CE3FA0"]
+			description: ["Fabrique un §bSource Jar§r pour stocker ta Source, le carburant de ta magie."]
+			id: "6ABC9E38B4217C15"
+			rewards: [
+				{
+					id: "195C1644BE2D8947"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "2B26FD62D0B2E69B"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B9E213D6A8EAF1B"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			title: "Réservoir de Source"
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6ABC9E38B4217C15"]
+			description: ["Alimente ta magie : installe un §bVolcanic Sourcelink§r qui génère de la Source à partir du feu."]
+			id: "46A1B783E824D475"
+			rewards: [
+				{
+					id: "57AF4C6523509680"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "46FCEBEE77E9BDBF"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "700BA001A028F14B"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			title: "Puits de Source Volcanique"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6ABC9E38B4217C15"]
+			description: ["Fabrique une §bImbuement Chamber§r et produis tes premières §bSource Gems§r."]
+			id: "5AE2033DD6D9ECF2"
+			rewards: [
+				{
+					id: "61D615D498F56E09"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "642664532DC96E65"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "781A7A465896BFE7"
+				item: "ars_nouveau:imbuement_chamber"
+				type: "item"
+			}]
+			title: "Chambre d'Imbuement"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6ABC9E38B4217C15"]
+			description: ["Automatise ta défense : pose une §bBasic Spell Turret§r qui lance tes sorts toute seule."]
+			id: "72B43D37AA43704D"
+			rewards: [
+				{
+					id: "3BCD8553EF9E9616"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "2BFCECA8E8918881"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B3B46241E315AE7"
+				item: "ars_nouveau:basic_spell_turret"
+				type: "item"
+			}]
+			title: "Tourelle à Sorts"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6ABC9E38B4217C15"]
+			description: ["Pose un §bRitual Brazier§r et accomplis un premier rituel simple (lumière, croissance...)."]
+			id: "2C715F4FF0902B42"
+			rewards: [
+				{
+					id: "415E9D67DC53FBFD"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 4
+					id: "39FC25CF6A9F7FEF"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4EFE3D276FC16FA0"
+				item: "ars_nouveau:ritual_brazier"
+				type: "item"
+			}]
+			title: "Le Rituel"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5AE2033DD6D9ECF2"]
+			description: ["Forge une §bEpée de l'Enchanteur§r (Enchanter's Sword)."]
+			id: "414CBF187DCFD002"
+			rewards: [
+				{
+					id: "3DCF43C06906E5A6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "3237B7B3C6892AAD"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58943548C9962F6F"
+				item: {
+					Count: 1
+					id: "ars_nouveau:enchanters_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Lame Enchantée"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"414CBF187DCFD002"
+				"5AE2033DD6D9ECF2"
+				"46A1B783E824D475"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Revêts l'§5armure complète du Sorcier§r : capuche, robe, jambières et bottes."
+			]
+			id: "316BBDB196AA0B52"
+			rewards: [
+				{
+					id: "433C074E4708B441"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "2ABF198B10D120D3"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2FA90471978CA478"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Le maître enchanteur"
+			tasks: [
+				{
+					id: "1ED10D12F59E0CFE"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_hood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5BF9E4B29BC23B47"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_robes"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E1C32C7AB9E6307"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1A92C45EB9A25F27"
+					item: {
+						Count: 1
+						id: "ars_nouveau:sorcerer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "La Robe du Sorcier"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre I — Ars Nouveau"
+}

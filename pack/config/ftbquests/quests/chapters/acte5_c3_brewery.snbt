@@ -1,0 +1,431 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte5_c3_brewery"
+	group: "5500000000000010"
+	icon: "brewery:beer_barley"
+	id: "5500000000000003"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§6Le Maître Brasseur.§r"
+				""
+				"Dernier art de Moroland : la §ebrasserie§r. Tout commence au champ — cultive l'§eorge§r, le §ehoublon§r et le §emaïs§r."
+			]
+			id: "5503000000000101"
+			rewards: [
+				{
+					id: "5503000000000401"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5503000000000402"
+					item: "brewery:wooden_brewingstation"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Les ingrédients de base"
+			tasks: [
+				{
+					count: 25L
+					id: "5503000000000201"
+					item: "brewery:barley"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "5503000000000202"
+					item: "brewery:hops"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "5503000000000203"
+					item: "brewery:corn"
+					type: "item"
+				}
+			]
+			title: "Les Ingrédients du Brasseur"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5503000000000101"]
+			description: ["Monte ton atelier : une §estation de brassage en cuivre§r, un §etonneau§r et des §echopes§r."]
+			id: "5503000000000102"
+			rewards: [
+				{
+					id: "5503000000000403"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5503000000000404"
+					item: "brewery:silo_wood"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5503000000000204"
+					item: "brewery:copper_brewingstation"
+					type: "item"
+				}
+				{
+					id: "5503000000000205"
+					item: "brewery:barrel_main"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5503000000000206"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+			]
+			title: "L'Atelier de Brassage"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5503000000000102"]
+			description: ["Brasse et sers ta §epremière bière§r."]
+			id: "5503000000000103"
+			rewards: [
+				{
+					id: "5503000000000405"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 4
+					id: "5503000000000406"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5503000000000407"
+					item: "brewery:pretzel"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 1L
+				id: "5503000000000207"
+				item: "brewery:beer_standard"
+				type: "item"
+			}]
+			title: "Première Bière"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5503000000000103"]
+			description: ["Maîtrise le §ehoublon§r : brasse une série de bières houblonnées."]
+			id: "5503000000000104"
+			rewards: [
+				{
+					id: "5503000000000408"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "5503000000000409"
+					item: "brewery:brewfest_hat"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "550300000000040A"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "5503000000000208"
+				item: "brewery:beer_hops"
+				type: "item"
+			}]
+			title: "Houblon Intense"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5503000000000103"]
+			description: ["Explore les grains : brasse des bières d'§eorge§r et de §eblé§r."]
+			id: "5503000000000105"
+			rewards: [
+				{
+					id: "550300000000040B"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "550300000000040C"
+					item: "brewery:brewfest_blouse"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5503000000000209"
+					item: "brewery:beer_barley"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550300000000020A"
+					item: "brewery:beer_wheat"
+					type: "item"
+				}
+			]
+			title: "Bières de Grain"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5503000000000104"]
+			description: ["Passe à l'alambic : distille tes premiers §6whiskeys§r vieillis en fût."]
+			id: "5503000000000106"
+			rewards: [
+				{
+					id: "550300000000040D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "550300000000040E"
+					item: "brewery:netherite_brewingstation"
+					type: "item"
+				}
+				{
+					id: "550300000000040F"
+					item: "brewery:brewfest_trousers"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "550300000000020B"
+					item: "brewery:whiskey_jojannik"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "550300000000020C"
+					item: "brewery:whiskey_cristelwalker"
+					type: "item"
+				}
+			]
+			title: "Le Distillateur"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5503000000000105"]
+			description: ["Une bonne bière se déguste à table : cuisine les §6plats de brasserie§r de base."]
+			id: "5503000000000107"
+			rewards: [
+				{
+					id: "5503000000000410"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "5503000000000411"
+					item: "brewery:bar_counter"
+					type: "item"
+				}
+				{
+					id: "5503000000000412"
+					item: "brewery:table"
+					type: "item"
+				}
+				{
+					id: "5503000000000413"
+					item: "brewery:brewfest_boots"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "550300000000020D"
+					item: "brewery:pretzel"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550300000000020E"
+					item: "brewery:sausage"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "550300000000020F"
+					item: "brewery:dumplings"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5503000000000210"
+					item: "brewery:fried_chicken"
+					type: "item"
+				}
+			]
+			title: "La Table du Brasseur"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5503000000000107"]
+			description: ["Prépare un §6festin§r complet digne d'une taverne de Moroland."]
+			id: "5503000000000108"
+			rewards: [
+				{
+					id: "5503000000000414"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 2
+					id: "5503000000000415"
+					item: "brewery:bench"
+					type: "item"
+				}
+				{
+					id: "5503000000000416"
+					item: "brewery:sideboard"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5503000000000211"
+					item: "brewery:pork_knuckle"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5503000000000212"
+					item: "brewery:gingerbread"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5503000000000213"
+					item: "brewery:half_chicken"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5503000000000214"
+					item: "brewery:potato_salad"
+					type: "item"
+				}
+			]
+			title: "Festin de Brasserie"
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5503000000000106"
+				"5503000000000108"
+			]
+			description: [
+				"§4L'ultime épreuve de Moroland.§r"
+				""
+				"Ouvre ta §6taverne§r : une réserve de tes meilleures bières et whiskeys, un comptoir et des tables pour accueillir les aventuriers."
+				""
+				"Réussis, et l'§6Acte V — Le Terroir de Moroland§r sera pleinement maîtrisé."
+			]
+			id: "5503000000000109"
+			rewards: [
+				{
+					id: "5503000000000417"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					auto: "enabled"
+					command: "tellraw @a [\"\",{\"text\":\"⬥ [Acte V] \",\"color\":\"green\",\"bold\":true},{\"selector\":\"@p\",\"color\":\"aqua\"},{\"text\":\" a ouvert sa Taverne — l'Acte V, Le Terroir de Moroland, est maîtrisé !\",\"color\":\"gold\"}]"
+					elevated: true
+					id: "5503000000000418"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					id: "5503000000000419"
+					item: "brewery:netherite_brewingstation"
+					type: "item"
+				}
+				{
+					id: "550300000000041A"
+					item: "brewery:brewfest_regalia"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "550300000000041B"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Le seigneur de la taverne"
+			tasks: [
+				{
+					count: 5L
+					id: "5503000000000215"
+					item: "brewery:beer_barley"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5503000000000216"
+					item: "brewery:beer_hops"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5503000000000217"
+					item: "brewery:beer_wheat"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5503000000000218"
+					item: "brewery:whiskey_jojannik"
+					type: "item"
+				}
+				{
+					id: "5503000000000219"
+					item: "brewery:bar_counter"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "550300000000021A"
+					item: "brewery:table"
+					type: "item"
+				}
+			]
+			title: "L'Ultime Taverne"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre III — Brewery : Le Maître Brasseur"
+}

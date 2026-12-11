@@ -1,0 +1,440 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte1_c1_forge"
+	group: "7D40CCA85F0F54F3"
+	icon: "minecraft:netherite_ingot"
+	id: "177ECEDA213F8F53"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Moroland ne récompense que les âmes déjà aguerries."
+				""
+				"Équipe-toi d'une §barmure de diamant complète§r pour prouver que tu es prêt à affronter les véritables dangers de ce monde. Ta légende commence ici."
+			]
+			id: "1445A3577E18A0A5"
+			rewards: [
+				{
+					id: "20AF0DC481EE214E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "29886DD9078D3FE0"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "L'aventure commence en armure de diamant"
+			tasks: [
+				{
+					id: "30887BEE1AFBFA45"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6289E0082C358452"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7358902FF3177E7E"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "78C92637E64B6BA0"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Le Seuil du Héros"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1445A3577E18A0A5"]
+			description: [
+				"Au plus profond du Nether se cachent les §5débris antiques§r, plus durs que tout métal connu."
+				""
+				"Fouille la lave à hauteur Y=15 pour en extraire §b4§r."
+			]
+			id: "5ABCCA95BF8E2F85"
+			rewards: [
+				{
+					id: "5865EF5AA370E2E3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "1BDB0E7AB8D7E349"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4FFADE2925FD81B3"
+				item: "minecraft:ancient_debris"
+				type: "item"
+			}]
+			title: "Les Débris du Passé"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5ABCCA95BF8E2F85"]
+			description: ["Fonds tes débris en ferraille, puis forge un §5lingot de Netherite§r avec de l'or."]
+			id: "559F823CDEF7F73E"
+			rewards: [
+				{
+					id: "2BF7E8DF33809CD8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "69BF6E31C021F6B7"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2D2715BD8A28F7D1"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Le Métal des Rois"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["559F823CDEF7F73E"]
+			description: ["Améliore une pièce d'armure au §5Netherite§r sur un pupitre de forgeron. Résistance au feu et au recul : le début de la vraie survie."]
+			id: "4D77B6C29163D00D"
+			rewards: [
+				{
+					id: "634BB8831B5BD5A0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "1D76E82F142F51D1"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5C30EA83859DAFC1"
+				item: "minecraft:netherite_chestplate"
+				type: "item"
+			}]
+			title: "Forgé pour Durer"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1445A3577E18A0A5"]
+			description: [
+				"Un aventurier sans inventaire est un aventurier mort."
+				""
+				"Fabrique un §bSophisticated Backpack§r pour transporter ton butin."
+			]
+			id: "568DF6DB75D0C3F7"
+			rewards: [
+				{
+					id: "6EB03300183873DE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "273ECAD06B0974AF"
+					item: "minecraft:ender_chest"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7A74193304885EE9"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Le Sac du Baroudeur"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1445A3577E18A0A5"]
+			description: ["Pose ta première §bWaystone§r et active-la. Fini les longues marches : le monde se rétrécit."]
+			id: "4B9340051E467AB4"
+			rewards: [
+				{
+					id: "614F149F83B5AE08"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "49DF0B3F13052BA1"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "11525FA27A6ABDE3"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Point de Ralliement"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["559F823CDEF7F73E"]
+			description: ["Entoure une table d'enchantement de §b15 étagères§r. Le vrai pouvoir se cache dans les livres."]
+			id: "336EE0987B354424"
+			rewards: [
+				{
+					id: "311A95891FCA76A9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "5E28BECDCB820372"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 15L
+				id: "4310F04040699F0C"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
+			title: "La Table Sacrée"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4D77B6C29163D00D"]
+			description: ["Termine ton armure : §5casque, jambières et bottes en Netherite§r. Protection maximale, de la tête aux pieds."]
+			id: "1B30E58D656EC4F3"
+			rewards: [
+				{
+					id: "20D9DF89AF707B1D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "474F1F7144A6262A"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6997702652F2B23A"
+					item: "minecraft:netherite_helmet"
+					type: "item"
+				}
+				{
+					id: "115DA2219027C30D"
+					item: "minecraft:netherite_leggings"
+					type: "item"
+				}
+				{
+					id: "75C984B859A94E7B"
+					item: "minecraft:netherite_boots"
+					type: "item"
+				}
+			]
+			title: "L'Arsenal Complet"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D77B6C29163D00D"]
+			description: ["Forge tes premiers outils de guerre : une §5épée§r et une §5pioche en Netherite§r."]
+			id: "7378C19CD5840F1A"
+			rewards: [
+				{
+					id: "3E96CC3E2ECFF461"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "55441050C5BF8736"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52DF09A5D7347A5A"
+					item: "minecraft:netherite_sword"
+					type: "item"
+				}
+				{
+					id: "275C17BAB6A01898"
+					item: "minecraft:netherite_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Lames de Légende"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1445A3577E18A0A5"]
+			description: ["Le Nether regorge de richesses. Récupère de l'§bor du Nether§r pour financer tes forges."]
+			id: "4C544AD77BF39768"
+			rewards: [
+				{
+					id: "497AC27A8EBFFF1C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "703BB48EA359A444"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "2038D18288AE22CE"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			title: "L'Or du Nether"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"1B30E58D656EC4F3"
+				"7378C19CD5840F1A"
+			]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Possède §5l'intégralité de ton équipement en Netherite en même temps§r : casque, plastron, jambières, bottes, épée, pioche, hache, pelle et houe."
+				""
+				"Le grind ultime du forgeron. Preuve que tu maîtrises le Nether."
+			]
+			id: "6915E2ED4A224377"
+			rewards: [
+				{
+					id: "77CACB013B22D5F6"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 2
+					id: "188268ACB850C813"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "5FD521DD77CDCF02"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Le grand œuvre du forgeron"
+			tasks: [
+				{
+					id: "7347C1F59FF47904"
+					item: "minecraft:netherite_helmet"
+					type: "item"
+				}
+				{
+					id: "65DC1CA731E44DD7"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "703DB3280E59F722"
+					item: "minecraft:netherite_leggings"
+					type: "item"
+				}
+				{
+					id: "6493741E69EC5CF4"
+					item: "minecraft:netherite_boots"
+					type: "item"
+				}
+				{
+					id: "496CDC308EAD908D"
+					item: "minecraft:netherite_sword"
+					type: "item"
+				}
+				{
+					id: "7C5C7D5DF063396F"
+					item: "minecraft:netherite_pickaxe"
+					type: "item"
+				}
+				{
+					id: "13E06356741A5BFD"
+					item: "minecraft:netherite_axe"
+					type: "item"
+				}
+				{
+					id: "76D448E34E6FF404"
+					item: "minecraft:netherite_shovel"
+					type: "item"
+				}
+				{
+					id: "4A55431A692AB5C0"
+					item: "minecraft:netherite_hoe"
+					type: "item"
+				}
+			]
+			title: "L'Œuvre du Maître-Forgeron"
+			x: 10.0d
+			y: 1.0d
+		}
+	]
+	title: "Chapitre I — La Forge"
+}

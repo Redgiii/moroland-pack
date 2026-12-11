@@ -1,0 +1,14 @@
+{
+  "patches": {
+    "applyPatches [default: true]": true,
+    "repairBiomesOnLoad [default: false]": false
+  },
+  "infos": {
+    "verbose [default: true]": true
+  },
+  "wooden_content": {
+    "wooden_furniture [default: true]": true,
+    "wooden_utility_blocks [default: true]": true,
+    "vanilla_wooden_utility_blocks [default: true]": true
+  }
+}

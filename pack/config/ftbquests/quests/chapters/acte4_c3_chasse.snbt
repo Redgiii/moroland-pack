@@ -1,0 +1,231 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte4_c3_chasse"
+	group: "4400000000000010"
+	id: "4400000000000003"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§9Quête longue.§r"
+				""
+				"La traque commence. Fais le ménage : abats une horde de §bzombies§r."
+			]
+			id: "4403000000000101"
+			rewards: [
+				{
+					id: "4403000000000401"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "4403000000000402"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "4403000000000201"
+				type: "kill"
+				value: 128L
+			}]
+			title: "L'Appel de la Traque"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4403000000000101"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Plonge dans les forteresses du Nether et éteins une multitude de §bBlazes§r."
+			]
+			id: "4403000000000102"
+			rewards: [
+				{
+					id: "4403000000000403"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "4403000000000404"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:blaze"
+				id: "4403000000000202"
+				type: "kill"
+				value: 64L
+			}]
+			title: "Les Braises"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4403000000000102"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Récolte les crânes : massacre les §bSquelettes Wither§r dans les forteresses."
+			]
+			id: "4403000000000103"
+			rewards: [
+				{
+					id: "4403000000000405"
+					type: "xp"
+					xp: 350
+				}
+				{
+					count: 3
+					id: "4403000000000406"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				id: "4403000000000203"
+				type: "kill"
+				value: 64L
+			}]
+			title: "Os & Ténèbres"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4403000000000103"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Le fléau des villages : terrasse des §bRavageurs§r."
+			]
+			id: "4403000000000104"
+			rewards: [
+				{
+					id: "4403000000000407"
+					type: "xp"
+					xp: 450
+				}
+				{
+					count: 6
+					id: "4403000000000408"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ravager"
+				id: "4403000000000204"
+				type: "kill"
+				value: 16L
+			}]
+			title: "La Bête Cornue"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4403000000000104"]
+			description: [
+				"§4§lQuête très difficile.§r"
+				""
+				"Descends dans les Cités Anciennes et affronte le §5Warden§r. Ne fais pas de bruit."
+			]
+			id: "4403000000000105"
+			rewards: [
+				{
+					id: "4403000000000409"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 3
+					id: "440300000000040A"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "4403000000000205"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Le Gardien des Profondeurs"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4403000000000105"]
+			description: [
+				"§4§lQuête ultime.§r"
+				""
+				"Le §5Triple Fléau§r : invoque et terrasse §c3 Withers§r. C'est l'épreuve finale de Moroland - ne viens pas seul."
+				""
+				"§6Récompense : bloc de Netherite, 3 étoiles du Nether, 3 totems d'immortalité, 6 pommes dorées enchantées et une balise."
+			]
+			id: "4403000000000106"
+			rewards: [
+				{
+					id: "440300000000040B"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					auto: "enabled"
+					command: "trigger moroPrize set 9"
+					id: "440300000000040F"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					id: "440300000000040C"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "440300000000040D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "440300000000040E"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4403000000000410"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "4403000000000411"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "L'épreuve finale de Moroland"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "4403000000000206"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Le Triple Fléau"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre III — La Chasse"
+}

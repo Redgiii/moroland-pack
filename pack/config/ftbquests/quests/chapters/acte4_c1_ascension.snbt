@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte4_c1_ascension"
+	group: "4400000000000010"
+	id: "4400000000000001"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Le ciel t'appelle. Dresse un cadre de §bglowstone§r (comme un portail du Nether) et verse un §bseau d'eau§r à l'intérieur pour ouvrir le passage vers l'§5Aether§r."
+				""
+				"Cette quête se valide dès que tu poses le pied dans les Cieux."
+			]
+			id: "4401000000000101"
+			rewards: [
+				{
+					id: "4401000000000401"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "4401000000000402"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "4401000000000201"
+				type: "dimension"
+			}]
+			title: "La Porte des Nuages"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4401000000000101"]
+			description: [
+				"Les cristaux de l'Aether luisent dans la roche céleste."
+				""
+				"Récolte une belle réserve d'§bÉclats d'Ambrosium§r."
+			]
+			id: "4401000000000102"
+			rewards: [
+				{
+					id: "4401000000000403"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "4401000000000404"
+					item: "aether:zanite_gemstone"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "4401000000000202"
+				item: "aether:ambrosium_shard"
+				type: "item"
+			}]
+			title: "Le Cristal Céleste"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4401000000000102"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Abats les grands arbres célestes : rassemble une réserve massive de §brondins de Skyroot§r."
+			]
+			id: "4401000000000103"
+			rewards: [
+				{
+					id: "4401000000000405"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 16
+					id: "4401000000000406"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 128L
+				id: "4401000000000203"
+				item: "aether:skyroot_log"
+				type: "item"
+			}]
+			title: "La Forêt Céleste"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4401000000000102"]
+			description: [
+				"§9Quête longue.§r"
+				""
+				"Le ciel n'est pas paisible. Chasse les §bZephyrs§r et les §bCockatrices§r qui hantent l'Aether."
+			]
+			id: "4401000000000104"
+			rewards: [
+				{
+					id: "4401000000000407"
+					type: "xp"
+					xp: 350
+				}
+				{
+					count: 4
+					id: "4401000000000408"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "aether:zephyr"
+					id: "4401000000000204"
+					type: "kill"
+					value: 32L
+				}
+				{
+					entity: "aether:cockatrice"
+					id: "4401000000000205"
+					type: "kill"
+					value: 16L
+				}
+			]
+			title: "Les Gardiens du Ciel"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4401000000000103"]
+			description: [
+				"§4Quête difficile.§r"
+				""
+				"Les trésors de l'Aether ne se donnent pas : extrais des §bGemmes de Zanite§r et de la précieuse §5Gravitite enchantée§r."
+			]
+			id: "4401000000000105"
+			rewards: [
+				{
+					id: "4401000000000409"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 2
+					id: "440100000000040A"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 48L
+					id: "4401000000000206"
+					item: "aether:zanite_gemstone"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4401000000000207"
+					item: "aether:enchanted_gravitite"
+					type: "item"
+				}
+			]
+			title: "Trésors de l'Aether"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4401000000000104"
+				"4401000000000105"
+			]
+			description: [
+				"§4§lQuête ultime.§r"
+				""
+				"Les maîtres des Cieux t'attendent. Terrasse le §5Slider§r dans son donjon de bronze, puis affronte la §5Reine Valkyrie§r elle-même."
+				""
+				"§6Récompense finale : 8 blocs de diamant, 4 lingots de Netherite, 6 pommes dorées enchantées et une balise."
+			]
+			id: "4401000000000106"
+			rewards: [
+				{
+					id: "440100000000040B"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					auto: "enabled"
+					command: "trigger moroPrize set 7"
+					id: "440100000000040F"
+					title: "Annonce"
+					type: "command"
+				}
+				{
+					count: 8
+					id: "440100000000040C"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "440100000000040D"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "440100000000040E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "4401000000000410"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Les Maîtres des Cieux"
+			tasks: [
+				{
+					entity: "aether:slider"
+					id: "4401000000000208"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "aether:valkyrie_queen"
+					id: "4401000000000209"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "L'Ascension Finale"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "Chapitre I — L'Ascension"
+}

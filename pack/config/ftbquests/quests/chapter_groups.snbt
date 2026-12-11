@@ -1,0 +1,11 @@
+{
+	chapter_groups: [
+		{ id: "688F4E133C06C31B", title: "Prologue — Bienvenue sur Moroland" }
+		{ id: "7D40CCA85F0F54F3", title: "Acte I — Les Fondations" }
+		{ id: "2A17C33E5B0149F2", title: "Acte II — Les Arcanes" }
+		{ id: "3100000000000010", title: "Acte III — L'Appel du Vide" }
+		{ id: "4400000000000010", title: "Acte IV — L'Apothéose" }
+		{ id: "5500000000000010", title: "Acte V — Le Terroir de Moroland" }
+		{ id: "6600000000000010", title: "Acte VI — L'Ère des Titans" }
+	]
+}

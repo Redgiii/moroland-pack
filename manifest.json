@@ -1,0 +1,4488 @@
+{
+  "version": "1.0.0",
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "news": "Bienvenue sur Moroland S2 !",
+  "server": {
+    "host": "play.moroland.fr",
+    "port": 25565
+  },
+  "files": [
+    {
+      "path": "config/advancementplaques-common.toml",
+      "sha1": "a8e3e2fd8d86879c8a88aae5adf0fb0e143bbd0c",
+      "size": 3024,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/advancementplaques-common.toml"
+    },
+    {
+      "path": "config/aether-client.toml",
+      "sha1": "2ad41ef08b1eb6deccb05cb25c41ab75d5a2132d",
+      "size": 4636,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/aether-client.toml"
+    },
+    {
+      "path": "config/aether-common.toml",
+      "sha1": "e3a247d45d6e5b4521c2ec4424c97569632128d7",
+      "size": 1351,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/aether-common.toml"
+    },
+    {
+      "path": "config/aether/aether_customizations.txt",
+      "sha1": "b9f71c03578eef752fe3c401112845574529aef1",
+      "size": 84,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/aether/aether_customizations.txt"
+    },
+    {
+      "path": "config/aether/sun_altar_whitelist.json",
+      "sha1": "97d170e1550eee4afc0af065b78cda302a97674c",
+      "size": 2,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/aether/sun_altar_whitelist.json"
+    },
+    {
+      "path": "config/afkstatus-server.toml",
+      "sha1": "5b5d16800cc9395f11b19f5a21297a42cd074359",
+      "size": 1385,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/afkstatus-server.toml"
+    },
+    {
+      "path": "config/alexsmobs.toml",
+      "sha1": "36ca9d04900eb44d382360308d6ca622901da82c",
+      "size": 36192,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs.toml"
+    },
+    {
+      "path": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+      "sha1": "2fecd47dfe3901bf041cdbfd7762775aed8ff02b",
+      "size": 754,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/alligator_snapping_turtle_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/anaconda_spawns.json",
+      "sha1": "5276886bf74157b158f4a554b7674bcc3b25817c",
+      "size": 1036,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/anaconda_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/anteater_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d",
+      "size": 1166,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/anteater_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/bald_eagle_spawns.json",
+      "sha1": "75bd4a673a5c6788f42a6bd6d2091127333efbcc",
+      "size": 2723,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/bald_eagle_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/banana_slug_spawns.json",
+      "sha1": "09614cac8bc432f04d9c00fc36ca5c19ee671957",
+      "size": 1697,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/banana_slug_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/bison_spawns.json",
+      "sha1": "43af4f66f883adee9ae16a3e373eae6056e212c1",
+      "size": 1761,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/bison_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/blobfish_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556",
+      "size": 146,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/blobfish_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/blue_jay_spawns.json",
+      "sha1": "4a704c533746078e7338f88c29f181166a092606",
+      "size": 4020,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/blue_jay_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/bone_serpent_spawns.json",
+      "sha1": "a8f86f76bd08d4edf938eabb604cbb31c4b6ca48",
+      "size": 257,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/bone_serpent_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/bunfungus_spawns.json",
+      "sha1": "984700d0723c99153ae6fe1ea99d960f9a9c2ee1",
+      "size": 486,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/bunfungus_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+      "sha1": "c428aeede9825f740c73a8e600785aa8b2c2d009",
+      "size": 642,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cachalot_whale_beached_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cachalot_whale_spawns.json",
+      "sha1": "725b91593440bd553a8a1aee2cc3d2fc11455519",
+      "size": 893,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cachalot_whale_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/caiman_spawns.json",
+      "sha1": "2dc9908d8f42e786d38bbdaba6a4ea5249dfb13e",
+      "size": 291,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/caiman_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/capuchin_monkey_spawns.json",
+      "sha1": "aba297cc13e94b9bc3111e2918d0dcb4a9495cca",
+      "size": 1184,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/capuchin_monkey_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/catfish_spawns.json",
+      "sha1": "97c6120785c5e8c11bc2a3f8aee9dafaaf4aeddb",
+      "size": 1097,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/catfish_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cave_centipede_spawns.json",
+      "sha1": "5d660cef1ae0a0b876657cfc05714f149e5b5c90",
+      "size": 2200,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cave_centipede_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cockroach_spawns.json",
+      "sha1": "82e37fd704a5a10f7fa31b7b1107d2c1635887fe",
+      "size": 2085,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cockroach_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/comb_jelly_spawns.json",
+      "sha1": "ced1e6a35f9debfda11e579fdd8d45a340c05630",
+      "size": 414,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/comb_jelly_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cosmaw_spawns.json",
+      "sha1": "59349c0f99f2b4f452326602e27ca30a56094c22",
+      "size": 371,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cosmaw_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/cosmic_cod_spawns.json",
+      "sha1": "6d2ab311e1f341a4874c15ae97e420562b035c3a",
+      "size": 139,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/cosmic_cod_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/crimson_mosquito_spawns.json",
+      "sha1": "630cc53b571699dfa586a266d4f1e140add4569f",
+      "size": 785,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/crimson_mosquito_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/crocodile_spawns.json",
+      "sha1": "f22c0286d65b7d5a181fe43c144f4ef689e14cde",
+      "size": 1007,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/crocodile_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/crow_spawns.json",
+      "sha1": "c0dc5411da87174f0039b79b6eef90d3d9b570cf",
+      "size": 5146,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/crow_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+      "sha1": "72c87498fe92bbaedac0dd8f17fe45cd39f10175",
+      "size": 145,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/devils_hole_pupfish_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/dropbear_spawns.json",
+      "sha1": "ee7447520b865a4a312e3ff51c7f562f15a95c1e",
+      "size": 403,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/dropbear_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/elephant_spawns.json",
+      "sha1": "174b8af7c5357d42f6c3d7cf46000abf001026c9",
+      "size": 1163,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/elephant_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/emu_spawns.json",
+      "sha1": "1350a531f941af07b0c590c6b03eed79569df58b",
+      "size": 1661,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/emu_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/endergrade_spawns.json",
+      "sha1": "876c128ed4fc894d61aab0eb2c735e64fa6dc417",
+      "size": 250,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/endergrade_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/enderiophage_spawns.json",
+      "sha1": "b343e2bd88950cc0f5db7041b1a7708ffb51c5fb",
+      "size": 603,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/enderiophage_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/farseer.json",
+      "sha1": "c5b5e8f7e9abfe66d5afc97649eba09c4cfc1139",
+      "size": 266,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/farseer.json"
+    },
+    {
+      "path": "config/alexsmobs/flutter_spawns.json",
+      "sha1": "c7d78e61a3ded23ae0af88640b4f6e3788d91462",
+      "size": 147,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/flutter_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/fly_spawns.json",
+      "sha1": "72c87498fe92bbaedac0dd8f17fe45cd39f10175",
+      "size": 145,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/fly_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/flying_fish_spawns.json",
+      "sha1": "a2d8bb4c6f9b649b71187bbabd4ea33c0426bfa8",
+      "size": 716,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/flying_fish_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/frilled_shark_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556",
+      "size": 146,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/frilled_shark_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/froststalker_spawns.json",
+      "sha1": "707c1d78e16032957b1b047a3559006883a66aa6",
+      "size": 934,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/froststalker_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/gazelle_spawns.json",
+      "sha1": "f7ef705fb7988c423de961ecf5b6b50207e7508c",
+      "size": 1050,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/gazelle_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/gelada_monkey_spawns.json",
+      "sha1": "c44a53e041c9ae8e3902fa56954db39ce3d5a45b",
+      "size": 1001,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/gelada_monkey_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/giant_squid_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556",
+      "size": 146,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/giant_squid_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/gorilla_spawns.json",
+      "sha1": "dbdc0203d5147edd4d7b9483b05778b381839ee2",
+      "size": 1053,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/gorilla_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/grizzly_bear_spawns.json",
+      "sha1": "4a704c533746078e7338f88c29f181166a092606",
+      "size": 4020,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/grizzly_bear_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/guster_spawns.json",
+      "sha1": "53d844c2dd6d3115cfe9a080261001f8decea616",
+      "size": 1132,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/guster_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/hammerhead_shark_spawns.json",
+      "sha1": "771d7ce1bcd62741842c859ac372703137baf3e5",
+      "size": 254,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/hammerhead_shark_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/hummingbird_spawns.json",
+      "sha1": "87a5239ac83733283bda909fd7247cc8bdb7f68a",
+      "size": 3029,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/hummingbird_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/jerboa_spawns.json",
+      "sha1": "cfbc84bd92bb5e0bbc48c76264684b571c02b03a",
+      "size": 1252,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/jerboa_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/kangaroo_spawns.json",
+      "sha1": "1350a531f941af07b0c590c6b03eed79569df58b",
+      "size": 1661,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/kangaroo_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/komodo_dragon_spawns.json",
+      "sha1": "878fc300de29d16d3bdbb5ec7f02cc2c1cce77ef",
+      "size": 775,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/komodo_dragon_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/laviathan_spawns.json",
+      "sha1": "b35947925d599eb04ee7075af6810dbe7b515052",
+      "size": 142,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/laviathan_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/leafcutter_anthill_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d",
+      "size": 1166,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/leafcutter_anthill_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/lobster_spawns.json",
+      "sha1": "bfa5934e707e1a5fac743d40eede8a78dae13ff1",
+      "size": 398,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/lobster_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/maned_wolf_spawns.json",
+      "sha1": "e7262e3a8d7dea88c22540ac36efd9b82524384e",
+      "size": 1037,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/maned_wolf_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/mantis_shrimp_spawns.json",
+      "sha1": "72ad572808fccf9db8b712f10c183d2a4b7553f1",
+      "size": 385,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/mantis_shrimp_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/mimic_octopus_spawns.json",
+      "sha1": "5862e4f48b9ff0a91ae853b372ff39c1fdc1d811",
+      "size": 373,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/mimic_octopus_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/mimicube_spawns.json",
+      "sha1": "cd826a993f60f9e7d48610c8d2ee7fe5f9742759",
+      "size": 365,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/mimicube_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/moose_spawns.json",
+      "sha1": "0338509e62946b67dab42a836e3f7173816d7e60",
+      "size": 2291,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/moose_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/mudskipper_spawns.json",
+      "sha1": "2dc9908d8f42e786d38bbdaba6a4ea5249dfb13e",
+      "size": 291,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/mudskipper_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/mungus_spawns.json",
+      "sha1": "984700d0723c99153ae6fe1ea99d960f9a9c2ee1",
+      "size": 486,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/mungus_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/murmur.json",
+      "sha1": "5d660cef1ae0a0b876657cfc05714f149e5b5c90",
+      "size": 2200,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/murmur.json"
+    },
+    {
+      "path": "config/alexsmobs/orca_spawns.json",
+      "sha1": "146e692c90be265b1613fd9b1408f8ade11664e4",
+      "size": 255,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/orca_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/platypus_spawns.json",
+      "sha1": "9eab8f02129434149d2987a9cc819e9ca7e5b7fe",
+      "size": 625,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/platypus_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/potoo_spawns.json",
+      "sha1": "426052ea6d093fe878779db6e1951a8accec897f",
+      "size": 148,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/potoo_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/raccoon_spawns.json",
+      "sha1": "aed625d8aa3416b513dc42f69c63804bbd5f4844",
+      "size": 3712,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/raccoon_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/rain_frog_spawns.json",
+      "sha1": "cfbc84bd92bb5e0bbc48c76264684b571c02b03a",
+      "size": 1252,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/rain_frog_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/rattlesnake_spawns.json",
+      "sha1": "19d14f488a5838da1ce23d99c992daf473b85b71",
+      "size": 1646,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/rattlesnake_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/rhinoceros_spawns.json",
+      "sha1": "f7ef705fb7988c423de961ecf5b6b50207e7508c",
+      "size": 1050,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/rhinoceros_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/roadrunner_spawns.json",
+      "sha1": "19d14f488a5838da1ce23d99c992daf473b85b71",
+      "size": 1646,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/roadrunner_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/rocky_roller_spawns.json",
+      "sha1": "f31c14bed619ed97480a4aedc5aa194f4c1370ca",
+      "size": 673,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/rocky_roller_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/seagull_spawns.json",
+      "sha1": "c4e332410fcd6b13ec92c7a15f142e5155cb5274",
+      "size": 1296,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/seagull_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/seal_spawns.json",
+      "sha1": "5ba26fd7341af3fde7f8d10e5f02610e50019c7e",
+      "size": 877,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/seal_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/shoebill_spawns.json",
+      "sha1": "8f030f0a1139b65cb6e92e4984c48cdd10ffcbaa",
+      "size": 623,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/shoebill_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/skelewag_spawns.json",
+      "sha1": "75a57df134990d2a97421412ee78f9111c38d41b",
+      "size": 374,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/skelewag_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/skreecher.json",
+      "sha1": "740c686d3f6779fd3489b45d7b2efd266d61a448",
+      "size": 276,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/skreecher.json"
+    },
+    {
+      "path": "config/alexsmobs/skunk_spawns.json",
+      "sha1": "0076cc9f728c452cf22a59943a7fae1db2c71f26",
+      "size": 2037,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/skunk_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/snow_leopard_spawns.json",
+      "sha1": "969c78799fd70bc5ad20ce46a157b14ac4b7d6df",
+      "size": 1808,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/snow_leopard_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/soul_vulture_spawns.json",
+      "sha1": "d5308c6dc90f1a0d12707301407de4ff104b09d5",
+      "size": 523,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/soul_vulture_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/spectre_spawns.json",
+      "sha1": "876c128ed4fc894d61aab0eb2c735e64fa6dc417",
+      "size": 250,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/spectre_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/straddler_spawns.json",
+      "sha1": "e4c76844b021e21b41fb5c9576bf09312c77b845",
+      "size": 664,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/straddler_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/stradpole_spawns.json",
+      "sha1": "e4c76844b021e21b41fb5c9576bf09312c77b845",
+      "size": 664,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/stradpole_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/sugar_glider_spawns.json",
+      "sha1": "62d2952af8a99284a2072613584475532fa3976d",
+      "size": 418,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/sugar_glider_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/sunbird_spawns.json",
+      "sha1": "d00d854a7a859be448d448854a489fb4bf5b3754",
+      "size": 3925,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/sunbird_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/tarantula_hawk_spawns.json",
+      "sha1": "cfbc84bd92bb5e0bbc48c76264684b571c02b03a",
+      "size": 1252,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/tarantula_hawk_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/tasmanian_devil_spawns.json",
+      "sha1": "167c8f350e93cdfe00e85956dfa7fe40363cda1d",
+      "size": 1908,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/tasmanian_devil_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/terrapin_spawns.json",
+      "sha1": "9eab8f02129434149d2987a9cc819e9ca7e5b7fe",
+      "size": 625,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/terrapin_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/tiger_spawns.json",
+      "sha1": "50c690955ef10c27602d6cc9a146721998408c20",
+      "size": 1209,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/tiger_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/toucan_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d",
+      "size": 1166,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/toucan_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/triops_spawns.json",
+      "sha1": "cfbc84bd92bb5e0bbc48c76264684b571c02b03a",
+      "size": 1252,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/triops_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/tusklin_spawns.json",
+      "sha1": "34c622e3e5c3839d628085fc1cf0fdc4d93d0e5a",
+      "size": 882,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/tusklin_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/underminer.json",
+      "sha1": "82e37fd704a5a10f7fa31b7b1107d2c1635887fe",
+      "size": 2085,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/underminer.json"
+    },
+    {
+      "path": "config/alexsmobs/void_worm_spawns.json",
+      "sha1": "1ae814f47278ae5e83f93b711cb1b22df42fa5c4",
+      "size": 18,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/void_worm_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/warped_mosco_spawns.json",
+      "sha1": "1ae814f47278ae5e83f93b711cb1b22df42fa5c4",
+      "size": 18,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/warped_mosco_spawns.json"
+    },
+    {
+      "path": "config/alexsmobs/warped_toad_spawns.json",
+      "sha1": "5cd292af241f4ee8699dc810bccdcfe29135fcc9",
+      "size": 661,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/alexsmobs/warped_toad_spawns.json"
+    },
+    {
+      "path": "config/ambientsounds-client.json",
+      "sha1": "e29bba5ead5073bd4f0149c3c6738084d8d8e307",
+      "size": 4198,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ambientsounds-client.json"
+    },
+    {
+      "path": "config/amendments-client.toml",
+      "sha1": "eae21a8bab7b8396335c0018948d34c8c5c04f8b",
+      "size": 4363,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/amendments-client.toml"
+    },
+    {
+      "path": "config/amendments-common.toml",
+      "sha1": "4b23021089f830dacf965526794177ff441335ea",
+      "size": 5008,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/amendments-common.toml"
+    },
+    {
+      "path": "config/appleskin-client.toml",
+      "sha1": "01ddb88e420140c33e4cfc0c105edd6e40a5f2c7",
+      "size": 1361,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/appleskin-client.toml"
+    },
+    {
+      "path": "config/areaeffectcloud3d.toml",
+      "sha1": "85fa5a1d6b11074b8af6e43f0c4e24a50b4b3769",
+      "size": 204,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/areaeffectcloud3d.toml"
+    },
+    {
+      "path": "config/ars_creo-common.toml",
+      "sha1": "a992fd50f8b08e011f18a93c867fb6d99645ae88",
+      "size": 240,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_creo-common.toml"
+    },
+    {
+      "path": "config/ars_elemental-client.toml",
+      "sha1": "af09689e26c4ea76598378038c0982076bf9b34a",
+      "size": 215,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_elemental-client.toml"
+    },
+    {
+      "path": "config/ars_elemental-common.toml",
+      "sha1": "dd3b76fbcbc328eea9072d07f643e495f9273d40",
+      "size": 3145,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_elemental-common.toml"
+    },
+    {
+      "path": "config/ars_nouveau-client.toml",
+      "sha1": "1a6688ca0c35a44de89e07a2ef52e29ed82a607c",
+      "size": 2333,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau-client.toml"
+    },
+    {
+      "path": "config/ars_nouveau-common.toml",
+      "sha1": "1b07a9d12410301a15f1120377ad1b94463ce56a",
+      "size": 2363,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau-common.toml"
+    },
+    {
+      "path": "config/ars_nouveau-server.toml",
+      "sha1": "ee8fe79d923b0b5c904988a0138142d80e45ef0a",
+      "size": 1564,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau-server.toml"
+    },
+    {
+      "path": "config/ars_nouveau/burst.toml",
+      "sha1": "781b7a85799fb0471b7ac0676ed7ee2c818409c6",
+      "size": 833,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/burst.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_accelerate.toml",
+      "sha1": "b2becc26ce178d0bd47dd60c63479a84f8ac4f9e",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_accelerate.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_amplify.toml",
+      "sha1": "d0b37faf145d37b1beaf887f9fdee3e2b1aca2ca",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_amplify.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_animate_block.toml",
+      "sha1": "a598734d163f2a238a193296856f5179cc3f7f4d",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_animate_block.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_aoe.toml",
+      "sha1": "3ac10e08089d6a532e8b63ac3573b90896f54f24",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_aoe.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_blink.toml",
+      "sha1": "67fe4b975de5d3c902865c9eb23b6c8765b928db",
+      "size": 888,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_blink.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_bounce.toml",
+      "sha1": "54a1f0c8bc1dff4043b564a3154cf6dfc34c5fb2",
+      "size": 919,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_bounce.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_break.toml",
+      "sha1": "a0516cf13152b547511bfd1b7b7e771b161e9539",
+      "size": 815,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_break.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_cold_snap.toml",
+      "sha1": "0c8ead56afeea87d12858dfc4347003b1b530f14",
+      "size": 1065,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_cold_snap.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_conjure_water.toml",
+      "sha1": "aa377edfe9bb330d8a7faa3ae2e14d3386ee8366",
+      "size": 920,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_conjure_water.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_craft.toml",
+      "sha1": "2cd7b33207d100f2eddcec07cf054870698f959b",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_craft.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_crush.toml",
+      "sha1": "11d8dec9cd941807144a0fec6fa15f886a0edf80",
+      "size": 907,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_crush.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_cut.toml",
+      "sha1": "a09ddf9dd2d1ecd5867999414a93d0f43635fa7b",
+      "size": 906,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_cut.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_dampen.toml",
+      "sha1": "58f299b05bfef06cdbc4a258e2450f231b71525f",
+      "size": 323,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_dampen.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_decelerate.toml",
+      "sha1": "ac29e1e05bbacc5686004d8bc26783c8a6cd0552",
+      "size": 323,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_decelerate.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_delay.toml",
+      "sha1": "9f48d7dc0d4f6a145c7789715e15030180c55035",
+      "size": 976,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_delay.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_dispel.toml",
+      "sha1": "ee61263339855713e4f8bd829c3fe5baf872b457",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_dispel.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_duration_down.toml",
+      "sha1": "7d0121f978faa8d6889cdb80002e8e4f0332e4e0",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_duration_down.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_ender_inventory.toml",
+      "sha1": "3d85bc4f02f32d2d24ce4e85678ba4a41b0fa2b3",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_ender_inventory.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_evaporate.toml",
+      "sha1": "2cd7b33207d100f2eddcec07cf054870698f959b",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_evaporate.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_exchange.toml",
+      "sha1": "3d85bc4f02f32d2d24ce4e85678ba4a41b0fa2b3",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_exchange.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_explosion.toml",
+      "sha1": "24590288ee4c2ea26f1f4f194be27e72431e520a",
+      "size": 1117,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_explosion.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_extend_time.toml",
+      "sha1": "b2becc26ce178d0bd47dd60c63479a84f8ac4f9e",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_extend_time.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_extract.toml",
+      "sha1": "a71a2518696b20c8a40ee66891b520bd5d0b94d8",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_extract.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_fangs.toml",
+      "sha1": "d93ae7b6453df8d82fbd9cf3a89c3980b74ae5a2",
+      "size": 907,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_fangs.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_fell.toml",
+      "sha1": "51439d75b3c543507cac82a101fe99c815300820",
+      "size": 921,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_fell.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_firework.toml",
+      "sha1": "d6bc201463ddab601163e81e7dd1475cb807125f",
+      "size": 816,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_firework.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_flare.toml",
+      "sha1": "543ab5d8c72a6beb108e9ea6ca86dee14e426331",
+      "size": 975,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_flare.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_fortune.toml",
+      "sha1": "0dd3e2231c53cc9bc643f710b96ad660ff9dad93",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_fortune.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_freeze.toml",
+      "sha1": "7abe4d9a57fd215db35c5c5b67c19485f6c12899",
+      "size": 950,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_freeze.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_glide.toml",
+      "sha1": "15148f58b971d8d17b796e44a353d0059ab55098",
+      "size": 923,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_glide.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_gravity.toml",
+      "sha1": "f3bae53134f09cc5c1e2bdab95145addcafdf7de",
+      "size": 919,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_gravity.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_grow.toml",
+      "sha1": "6afe944b6f697d538274f3279cec973c43c48655",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_grow.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_gust.toml",
+      "sha1": "5164115544d9739c3d8b052495bc802862cfea6e",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_gust.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_harm.toml",
+      "sha1": "12b3ee2de187fbeb7606966224563dc255586a61",
+      "size": 1037,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_harm.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_harvest.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_harvest.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_heal.toml",
+      "sha1": "c1475bec78b14d5f13d44fcc12b7704002e92d87",
+      "size": 910,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_heal.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_hex.toml",
+      "sha1": "03bdd334c0723203b2224e4ea276968afc0b2c94",
+      "size": 949,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_hex.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_ignite.toml",
+      "sha1": "ec4f10f894aea95638b124a1dd8a1f2ba1c5d7fb",
+      "size": 918,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_ignite.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_infuse.toml",
+      "sha1": "185b72f3e29ac3e3fe5cf76ff0864a098bea7e5d",
+      "size": 847,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_infuse.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_intangible.toml",
+      "sha1": "fd301936c8e9584a2dd19a2686df4128b76e7c57",
+      "size": 909,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_intangible.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_interact.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_interact.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_invisibility.toml",
+      "sha1": "e016b529ff5b1168199e522575af812b6cb91bce",
+      "size": 919,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_invisibility.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_launch.toml",
+      "sha1": "2365b215380aee46315f730e665f485cd56e253f",
+      "size": 912,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_launch.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_leap.toml",
+      "sha1": "7b284c7e9e649fee065a55029f7124db6deda558",
+      "size": 1005,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_leap.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_light.toml",
+      "sha1": "d6728aeb7bacbc4cfa08e877ca9ef649da87134d",
+      "size": 948,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_light.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_lightning.toml",
+      "sha1": "724cea451f44e6d15fd9698d37a6b453ffa98b53",
+      "size": 998,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_lightning.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_linger.toml",
+      "sha1": "96fdaa70883d1ee3bde6def99d68ba4bc36cda55",
+      "size": 781,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_linger.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_name.toml",
+      "sha1": "3b8d9e25452224db19c160fd003c3aa36483d263",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_name.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_orbit.toml",
+      "sha1": "3d1ef2eeff9345b9e26db4b275229718235ea14e",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_orbit.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_phantom_block.toml",
+      "sha1": "4b336688004f8bf1b98432a6328fab08dfbc7161",
+      "size": 815,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_phantom_block.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_pickup.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_pickup.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_pierce.toml",
+      "sha1": "d8aec40921197fb0c225a51766395c52537acbcd",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_pierce.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_place_block.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_place_block.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_projectile.toml",
+      "sha1": "491c3a7744b540351a557683ae1d36220fe5638a",
+      "size": 732,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_projectile.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_pull.toml",
+      "sha1": "3e22cf5c531459eb85ea5308aa920cc164be6362",
+      "size": 917,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_pull.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_randomize.toml",
+      "sha1": "9c54109873d44a0649933ac91e942ae7d9cd941d",
+      "size": 323,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_randomize.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_redstone_signal.toml",
+      "sha1": "29ec71e9622b5c80cb4c47cebf32a18894f70ad8",
+      "size": 906,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_redstone_signal.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_rotate.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_rotate.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_rune.toml",
+      "sha1": "ee61263339855713e4f8bd829c3fe5baf872b457",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_rune.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_self.toml",
+      "sha1": "b60930cffc78a3c56377d8574e21c3aa4787399d",
+      "size": 651,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_self.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_sense_magic.toml",
+      "sha1": "a1f2009e897b322b12550084d78be269fc12bff7",
+      "size": 920,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_sense_magic.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_sensitive.toml",
+      "sha1": "d070fcabfd84e2030bf26779ab81f8332599518f",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_sensitive.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_slowfall.toml",
+      "sha1": "e016b529ff5b1168199e522575af812b6cb91bce",
+      "size": 919,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_slowfall.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_smelt.toml",
+      "sha1": "69c3ccc0ca8ea308dafcc271849ff51ee28bd7ad",
+      "size": 788,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_smelt.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_snare.toml",
+      "sha1": "994b84448af30fb4339068312743d18cf74bdb21",
+      "size": 919,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_snare.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_split.toml",
+      "sha1": "05de607825583f0c12577b9cd8c8af05412ef328",
+      "size": 324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_split.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_summon_decoy.toml",
+      "sha1": "e451ecd54095df19e549df1a4707233fb531db24",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_summon_decoy.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_summon_steed.toml",
+      "sha1": "c3802f7499f8828a0d2864fb6e9db542a1f5f320",
+      "size": 917,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_summon_steed.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_summon_undead.toml",
+      "sha1": "9927611fa0f7a396b101e0821ab41cc40e700e6d",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_summon_undead.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_summon_vex.toml",
+      "sha1": "9927611fa0f7a396b101e0821ab41cc40e700e6d",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_summon_vex.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_summon_wolves.toml",
+      "sha1": "a0a344a544b56d29645ff30c7027549a7db69837",
+      "size": 915,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_summon_wolves.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_toss.toml",
+      "sha1": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_toss.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_touch.toml",
+      "sha1": "34700f4f951dc1d7bcb5e92cdae4c2eb5f066e2a",
+      "size": 650,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_touch.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_underfoot.toml",
+      "sha1": "b93493baa5f4e5ed681e9c8c4faac27674c078eb",
+      "size": 651,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_underfoot.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_wall.toml",
+      "sha1": "4025a2e4e1fea7663df1204312abdbbc5254f28c",
+      "size": 807,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_wall.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_wind_shear.toml",
+      "sha1": "6293dd72b0c43e421ef77076431ccab8f185d1e7",
+      "size": 996,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_wind_shear.toml"
+    },
+    {
+      "path": "config/ars_nouveau/glyph_wither.toml",
+      "sha1": "03bdd334c0723203b2224e4ea276968afc0b2c94",
+      "size": 949,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/glyph_wither.toml"
+    },
+    {
+      "path": "config/ars_nouveau/reset.toml",
+      "sha1": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+      "size": 786,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/reset.toml"
+    },
+    {
+      "path": "config/ars_nouveau/rewind.toml",
+      "sha1": "b9024d4c5ecb49e35caaf13a3b042fed5cca256d",
+      "size": 1237,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/rewind.toml"
+    },
+    {
+      "path": "config/ars_nouveau/wololo.toml",
+      "sha1": "ee61263339855713e4f8bd829c3fe5baf872b457",
+      "size": 787,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ars_nouveau/wololo.toml"
+    },
+    {
+      "path": "config/bakery.toml",
+      "sha1": "35e4c7752e130bac56536eb4d975cae805de41c4",
+      "size": 5617,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bakery.toml"
+    },
+    {
+      "path": "config/bclib/biomes.json",
+      "sha1": "d3ea183ab99e4a17772af52954c8f2a06c91cef6",
+      "size": 188,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/biomes.json"
+    },
+    {
+      "path": "config/bclib/cache.json",
+      "sha1": "0e82a0d9ef8c801f7a913e42e901757251ac1b07",
+      "size": 89,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/cache.json"
+    },
+    {
+      "path": "config/bclib/client.json",
+      "sha1": "101eac2a2b2baff41495475c4bc0c1bbc22a2a28",
+      "size": 853,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/client.json"
+    },
+    {
+      "path": "config/bclib/generator.json",
+      "sha1": "f12c5c3b52983d0a2e75510e6f2003e09997b17d",
+      "size": 149,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/generator.json"
+    },
+    {
+      "path": "config/bclib/main.json",
+      "sha1": "9fe35ace10e56bf3b1d6150bdbfc632cbb3cd7a0",
+      "size": 349,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/main.json"
+    },
+    {
+      "path": "config/bclib/server.json",
+      "sha1": "0bcc751d5223ddb960c01e3dc02af1b9b34d778b",
+      "size": 368,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bclib/server.json"
+    },
+    {
+      "path": "config/betteradvancements-client.toml",
+      "sha1": "3d761be6a0eacedf76c0f715674ef7614e0ec2ac",
+      "size": 999,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betteradvancements-client.toml"
+    },
+    {
+      "path": "config/betteranimationscollection-client.toml",
+      "sha1": "ec79ec6bca34667698170beed40cf762696ac9fa",
+      "size": 9814,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betteranimationscollection-client.toml"
+    },
+    {
+      "path": "config/betterdeserttemples-forge-1_20.toml",
+      "sha1": "cc443df38afa1ac81089dcf97513d6e72ada8f53",
+      "size": 618,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdeserttemples-forge-1_20.toml"
+    },
+    {
+      "path": "config/betterdeserttemples/forge-1_20/armorstands.json",
+      "sha1": "7d717f97e36479a2e16593b95d6ead7808b3b583",
+      "size": 1104,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdeserttemples/forge-1_20/armorstands.json"
+    },
+    {
+      "path": "config/betterdeserttemples/forge-1_20/itemframes.json",
+      "sha1": "cde46b0a5ffa416b200f0db0c46f89a7c2aba9ee",
+      "size": 614,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdeserttemples/forge-1_20/itemframes.json"
+    },
+    {
+      "path": "config/betterdeserttemples/forge-1_20/README.txt",
+      "sha1": "80a9d927f4978590ec21d5ae2e2a8e68b16f3277",
+      "size": 1683,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdeserttemples/forge-1_20/README.txt"
+    },
+    {
+      "path": "config/betterdeserttemples/README.txt",
+      "sha1": "e9aa15b807f311961f737cd9c19fcf1028a69de3",
+      "size": 722,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdeserttemples/README.txt"
+    },
+    {
+      "path": "config/betterdungeons-forge-1_20.toml",
+      "sha1": "84c0684cbd0745015f8a3e743d49e7b153ef555f",
+      "size": 3486,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterdungeons-forge-1_20.toml"
+    },
+    {
+      "path": "config/betterend/biomes.json",
+      "sha1": "1263fe5192134653e174e3136d70792f52bd3eab",
+      "size": 1901,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/biomes.json"
+    },
+    {
+      "path": "config/betterend/blocks.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+      "size": 2,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/blocks.json"
+    },
+    {
+      "path": "config/betterend/client.json",
+      "sha1": "4b7fd8c17ed28d8d285b8870a55f266d7ef3a800",
+      "size": 126,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/client.json"
+    },
+    {
+      "path": "config/betterend/enchantments.json",
+      "sha1": "d8c8c3f5a73b58400697e6f1d7c6c9ff7aadc673",
+      "size": 75,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/enchantments.json"
+    },
+    {
+      "path": "config/betterend/entities.json",
+      "sha1": "49f24acceb23fb5cf8e8dbce8f8d9f3318eeaceb",
+      "size": 225,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/entities.json"
+    },
+    {
+      "path": "config/betterend/features.json",
+      "sha1": "63ced8c8a55594dc7203f5af4c1789b85fcec811",
+      "size": 5189,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/features.json"
+    },
+    {
+      "path": "config/betterend/generator.json",
+      "sha1": "79f831441dfeaf453536d0135f5239fe0e4b898f",
+      "size": 1927,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/generator.json"
+    },
+    {
+      "path": "config/betterend/items.json",
+      "sha1": "925d627546e06a828510b6c4c11d1f695a65a0c3",
+      "size": 7663,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/items.json"
+    },
+    {
+      "path": "config/betterend/portals.json",
+      "sha1": "155613aade66441f1485e53ef459e1bba158b797",
+      "size": 190,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/portals.json"
+    },
+    {
+      "path": "config/betterend/structures.json",
+      "sha1": "03ae825d94988f76ff47268e23fdb81aab38a329",
+      "size": 411,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterend/structures.json"
+    },
+    {
+      "path": "config/betterendisland-forge-1_20.toml",
+      "sha1": "fb3f32b91838fc1a59cd872e197b73030c1b618a",
+      "size": 329,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/betterendisland-forge-1_20.toml"
+    },
+    {
+      "path": "config/bettermineshafts-forge-1_20.toml",
+      "sha1": "b517fe33dcb6043247b3c6cf5116b1e8cc28e953",
+      "size": 3773,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/bettermineshafts-forge-1_20.toml"
+    },
+    {
+      "path": "config/biggerendcities-config.toml",
+      "sha1": "50f26fc1561f8f10dacafd81049e9ba5e5d6f6a8",
+      "size": 587,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/biggerendcities-config.toml"
+    },
+    {
+      "path": "config/biomesoplenty/biome_toggles.json",
+      "sha1": "9bb1818da5a78ffd167fadf30d118e96af378e0b",
+      "size": 1999,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/biomesoplenty/biome_toggles.json"
+    },
+    {
+      "path": "config/biomesoplenty/generation.toml",
+      "sha1": "eb379261d57303e2e9601063eabba7ae19efea10",
+      "size": 619,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/biomesoplenty/generation.toml"
+    },
+    {
+      "path": "config/blueprint-client.toml",
+      "sha1": "3844aef7880c151b80d6db7800136e98890e4370",
+      "size": 903,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/blueprint-client.toml"
+    },
+    {
+      "path": "config/blueprint-common.toml",
+      "sha1": "e4e9cab17f131aabf63de7c7e1b747bbff83a827",
+      "size": 614,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/blueprint-common.toml"
+    },
+    {
+      "path": "config/borderlesswindow-client.toml",
+      "sha1": "22e60af2a5ea0213e94674be21e4def4ffa94823",
+      "size": 989,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/borderlesswindow-client.toml"
+    },
+    {
+      "path": "config/boss_checklist/boss_checklist-client.json",
+      "sha1": "ac1970a3424bbe0cf6c91fd1225c466680e37c7f",
+      "size": 474,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/boss_checklist/boss_checklist-client.json"
+    },
+    {
+      "path": "config/boss_checklist/boss_checklist-server.json",
+      "sha1": "53d6ff86fdebc47b8495a938df6175cc779b9006",
+      "size": 83,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/boss_checklist/boss_checklist-server.json"
+    },
+    {
+      "path": "config/botania-client.toml",
+      "sha1": "4e3898e5ecf347e74eac0ddda2062818bce801ab",
+      "size": 2403,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/botania-client.toml"
+    },
+    {
+      "path": "config/botania-common.toml",
+      "sha1": "5150a32cda7bf5ee02fc9d65239c7d4b983a9d71",
+      "size": 2917,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/botania-common.toml"
+    },
+    {
+      "path": "config/brewinandchewin-client.toml",
+      "sha1": "687797f77bf567a50bc92877161db3c85f16517f",
+      "size": 695,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/brewinandchewin-client.toml"
+    },
+    {
+      "path": "config/brewinandchewin-common.toml",
+      "sha1": "85d6c9ed8fce203c98baa7b38af003f02658161c",
+      "size": 1184,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/brewinandchewin-common.toml"
+    },
+    {
+      "path": "config/buildinggadgets2-common.toml",
+      "sha1": "79246b0f32fcba9e255c4b0a683a962d89922022",
+      "size": 1232,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/buildinggadgets2-common.toml"
+    },
+    {
+      "path": "config/Butchery.toml",
+      "sha1": "abf556b343595e74e745ff59da165dbb47e44b87",
+      "size": 5265,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/Butchery.toml"
+    },
+    {
+      "path": "config/camera-client.toml",
+      "sha1": "7fd9a28417fc41069ce740236711778bb902af36",
+      "size": 283,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/camera-client.toml"
+    },
+    {
+      "path": "config/canary.properties",
+      "sha1": "da21a52310e2d5c6b393a06b58d15a38ae3bf863",
+      "size": 422,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/canary.properties"
+    },
+    {
+      "path": "config/cataclysm-client.toml",
+      "sha1": "02c5a9e5a54ea8d17fc611812e72ff8acd292602",
+      "size": 527,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cataclysm-client.toml"
+    },
+    {
+      "path": "config/cataclysm-common.toml",
+      "sha1": "2b4d1a90bffdb7fe8414f9cc7c69d8fa0143a4ee",
+      "size": 26343,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cataclysm-common.toml"
+    },
+    {
+      "path": "config/ccl.cfg",
+      "sha1": "e5ca72398c410b38b2f9cedf73c2a1bbd7d48a35",
+      "size": 446,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ccl.cfg"
+    },
+    {
+      "path": "config/chat_heads.json5",
+      "sha1": "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f",
+      "size": 229,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/chat_heads.json5"
+    },
+    {
+      "path": "config/citadel-common.toml",
+      "sha1": "f3aad9442cc4ae95760ceb68f75d5735e9247f6a",
+      "size": 648,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/citadel-common.toml"
+    },
+    {
+      "path": "config/colorwheel-client.toml",
+      "sha1": "b639b457261c2a074d59a9eaff14a28a0ce6f36a",
+      "size": 185,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/colorwheel-client.toml"
+    },
+    {
+      "path": "config/comforts-server.toml",
+      "sha1": "cd6ccfbefbebe7261153aec8e0b042c1947f5872",
+      "size": 1854,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/comforts-server.toml"
+    },
+    {
+      "path": "config/compasstomapxaeros-common.toml",
+      "sha1": "0b0c7de8053311caa49011c50d389fc0a73dae9b",
+      "size": 415,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/compasstomapxaeros-common.toml"
+    },
+    {
+      "path": "config/cookingforblockheads-common.toml",
+      "sha1": "38020b2810a17f6b576d279cb128e6d33a194ccd",
+      "size": 1413,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cookingforblockheads-common.toml"
+    },
+    {
+      "path": "config/copycats-client.toml",
+      "sha1": "e113d0d36c8005058d3458f3127172958922f26c",
+      "size": 342,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/copycats-client.toml"
+    },
+    {
+      "path": "config/copycats-common.toml",
+      "sha1": "ae937ec10a37aa60cd5e5013ee23fd7957ea0548",
+      "size": 2167,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/copycats-common.toml"
+    },
+    {
+      "path": "config/create_central_kitchen-common.toml",
+      "sha1": "237aa60267e9c752cd4e39a20af3d66a9b2d83b5",
+      "size": 1343,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create_central_kitchen-common.toml"
+    },
+    {
+      "path": "config/create_connected-common.toml",
+      "sha1": "2af0a69c2a9be0e7fc3b54563b40e3830780beb1",
+      "size": 1755,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create_connected-common.toml"
+    },
+    {
+      "path": "config/create_dragons_plus-client.toml",
+      "sha1": "a516736243c7e0fd8073faebce89de705f549369",
+      "size": 270,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create_dragons_plus-client.toml"
+    },
+    {
+      "path": "config/create_dragons_plus-common.toml",
+      "sha1": "cffdd83bdbdc362dda496fe5e3336e7aaa4c4eb2",
+      "size": 1602,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create_dragons_plus-common.toml"
+    },
+    {
+      "path": "config/create-client.toml",
+      "sha1": "f0e3b28d365068349fb5c06215da6f76dfd4497c",
+      "size": 4397,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create-client.toml"
+    },
+    {
+      "path": "config/create-common.toml",
+      "sha1": "41cda6916fe6ee82d14411d094f884862ef2b3de",
+      "size": 157,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/create-common.toml"
+    },
+    {
+      "path": "config/createaddition-common.toml",
+      "sha1": "0d56e3d118eef998d420e0ee11d784442f3595a9",
+      "size": 4446,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/createaddition-common.toml"
+    },
+    {
+      "path": "config/createoreexcavation-common.toml",
+      "sha1": "34bbeb20bd0b3c2fff47b5d8a63d42ece37ee3d5",
+      "size": 692,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/createoreexcavation-common.toml"
+    },
+    {
+      "path": "config/createrailwaysnavigator-client.toml",
+      "sha1": "0a9d8453fc2a6c5d79ce49444d03d57f24d4c868",
+      "size": 1739,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/createrailwaysnavigator-client.toml"
+    },
+    {
+      "path": "config/createrailwaysnavigator-common.toml",
+      "sha1": "a48411adbdfeff36301b5c9a451054692fb0e0ae",
+      "size": 2390,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/createrailwaysnavigator-common.toml"
+    },
+    {
+      "path": "config/cristellib/minecraftED.json5",
+      "sha1": "ad903b25383fecd3031d215cf420d4eca8423185",
+      "size": 1476,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cristellib/minecraftED.json5"
+    },
+    {
+      "path": "config/cristellib/minecraftP.json5",
+      "sha1": "dfa2d954a36b6dc938e63c8a3a0ecefd9d468033",
+      "size": 1752,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cristellib/minecraftP.json5"
+    },
+    {
+      "path": "config/croptopia/croptopia_v3.conf",
+      "sha1": "a3a169e965e930718205218cfec556a996d76d80",
+      "size": 13630,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/croptopia/croptopia_v3.conf"
+    },
+    {
+      "path": "config/cumulus_menus-client.toml",
+      "sha1": "c7b1516f468603c3c8b9fd4e630e2e7ee25a6b43",
+      "size": 313,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cumulus_menus-client.toml"
+    },
+    {
+      "path": "config/curios-client.toml",
+      "sha1": "3034250c05362494c9f366e5cca449dcea88885d",
+      "size": 706,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/curios-client.toml"
+    },
+    {
+      "path": "config/curios-common.toml",
+      "sha1": "71b3af0db517d1651174a40732633899cbabc927",
+      "size": 161,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/curios-common.toml"
+    },
+    {
+      "path": "config/cutthrough-client.toml",
+      "sha1": "7ddc5743925ef7642dcae96eb08bf7fe24e0682e",
+      "size": 227,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/cutthrough-client.toml"
+    },
+    {
+      "path": "config/deeperdarker-common.toml",
+      "sha1": "7de0eddb9bf82f5373a75748fb91eba337615d1b",
+      "size": 756,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/deeperdarker-common.toml"
+    },
+    {
+      "path": "config/deltaboxlib.common.conf",
+      "sha1": "889efd0074ee4323295b4f98f106a17dc98d2ddb",
+      "size": 370,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/deltaboxlib.common.conf"
+    },
+    {
+      "path": "config/dragonlib-client.toml",
+      "sha1": "65e9e9d614d540a63f96dedd9d9a12945b500f53",
+      "size": 431,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/dragonlib-client.toml"
+    },
+    {
+      "path": "config/dragonlib-common.toml",
+      "sha1": "86a84fb24f1fea7ab9f260626db711002219d6a7",
+      "size": 4201,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/dragonlib-common.toml"
+    },
+    {
+      "path": "config/dynmus/generalConfig.json",
+      "sha1": "2e92cffe2e52beb922dc721a1f4977d89d009cf5",
+      "size": 427,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/dynmus/generalConfig.json"
+    },
+    {
+      "path": "config/dynmus/musicSelector.json",
+      "sha1": "1c234b4d1949decb40bba28d279c66cd334c576c",
+      "size": 8170,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/dynmus/musicSelector.json"
+    },
+    {
+      "path": "config/easy_npc/custom_skin.cfg",
+      "sha1": "27fce357c2cff735c80f07b53cfe8a508243edb3",
+      "size": 610,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/custom_skin.cfg"
+    },
+    {
+      "path": "config/easy_npc/dialog_client.cfg",
+      "sha1": "0a8348f7de39eb709789d6a2f6ea228cb7567b34",
+      "size": 279,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/dialog_client.cfg"
+    },
+    {
+      "path": "config/easy_npc/dialog_options.cfg",
+      "sha1": "fd49a64746f2182ae4efa5b958a55b633e6b1b8d",
+      "size": 475,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/dialog_options.cfg"
+    },
+    {
+      "path": "config/easy_npc/highlight_client.cfg",
+      "sha1": "f041207fa5faa3291d7d88f7eb99ca9e0912846f",
+      "size": 192,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/highlight_client.cfg"
+    },
+    {
+      "path": "config/easy_npc/name_tag_client.cfg",
+      "sha1": "879a955565c200a7b2e3c426ff4880be619b1bd4",
+      "size": 465,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/name_tag_client.cfg"
+    },
+    {
+      "path": "config/easy_npc/npc_base.cfg",
+      "sha1": "5c3c2d589d9a7861563502650fa7aef326a5f7a8",
+      "size": 571,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/npc_base.cfg"
+    },
+    {
+      "path": "config/easy_npc/remote_texture.cfg",
+      "sha1": "a205c1e56436635e0a68817af46bb04108eb9903",
+      "size": 247,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/remote_texture.cfg"
+    },
+    {
+      "path": "config/easy_npc/render_entity_type_support.cfg",
+      "sha1": "5b36ebfd1c4c8f500f1e9d2739be6d4e71ab9b5b",
+      "size": 31656,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/render_entity_type_support.cfg"
+    },
+    {
+      "path": "config/easy_npc/security.cfg",
+      "sha1": "3ad2ddd8d7e973cf277177c4f2bef999a6b1f462",
+      "size": 4431,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/security.cfg"
+    },
+    {
+      "path": "config/easy_npc/skin/allay/allay_template.png",
+      "sha1": "1151704465feb6c1a7bd61f0ff8494e704df3926",
+      "size": 246,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/allay/allay_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/cat/cat_template.png",
+      "sha1": "f981ae83c4147058677a8cf18e108c6d9a55b157",
+      "size": 283,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/cat/cat_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/chicken/chicken_template.png",
+      "sha1": "de1a6a0b5a157df1d58d00f8ce4ba5306272631b",
+      "size": 287,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/chicken/chicken_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/creeper/creeper_template.png",
+      "sha1": "1bd7ae2462edc3b96764f0790162f87961ee6d2e",
+      "size": 255,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/creeper/creeper_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
+      "sha1": "624941707c02dc7b46282c2a411cbded82b77dd1",
+      "size": 276,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/ender_man/ender_man_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/fairy/fairy_template.png",
+      "sha1": "dedd04b716203978bcdbcebfb901f0b753f912e7",
+      "size": 434,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/fairy/fairy_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/fox/fox_template.png",
+      "sha1": "6d042f9a9b7969386b634f9aa9320abf389f8f13",
+      "size": 335,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/fox/fox_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+      "sha1": "0cffa4769a12c1f8e83a40e0216572e2320e8b12",
+      "size": 384,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+      "sha1": "87c4ab5f89cbefc8680e76aabf68582c66b5698b",
+      "size": 360,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/humanoid/humanoid_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/husk/husk_template.png",
+      "sha1": "fa8b868467e44763e80eadad2b40532ccd333119",
+      "size": 531,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/husk/husk_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/illager/illager_template.png",
+      "sha1": "9c5cf8d7b514c33e6c4d1ae99a0223b2733aff2e",
+      "size": 300,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/illager/illager_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
+      "sha1": "5fbc0225ac05828ab84aca26548e872be296e186",
+      "size": 451,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/iron_golem/iron_golem_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/orc/orc_template.png",
+      "sha1": "b494c4efeff9a3e6f3118dbb2e5780975f40b986",
+      "size": 521,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/orc/orc_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/pig/pig_template.png",
+      "sha1": "5c3a096c8cad3612f63cdf2f8875a785970de9cb",
+      "size": 270,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/pig/pig_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/piglin/piglin_template.png",
+      "sha1": "4d412fe70936217cf0c212dcf165c47290a12bc9",
+      "size": 361,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/piglin/piglin_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
+      "sha1": "7046abde4ca1fec60b6825974ba1cff520586c26",
+      "size": 259,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/skeleton/skeleton_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/spider/spider_template.png",
+      "sha1": "885cba971843e569bbeced599d59f2c67e8af629",
+      "size": 308,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/spider/spider_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/stray/stray_template.png",
+      "sha1": "fa8b868467e44763e80eadad2b40532ccd333119",
+      "size": 531,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/stray/stray_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/vex/vex_template.png",
+      "sha1": "c2b16be9372168b1e9687b0a3f70ce576787f571",
+      "size": 247,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/vex/vex_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/villager/villager_template.png",
+      "sha1": "15dba09fac0d202181e73bb319b423498da8abff",
+      "size": 357,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/villager/villager_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
+      "sha1": "0a2bb149580640d4f38e56ba665862a550abc6a7",
+      "size": 331,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/villager/villager_without_hat_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/witch/witch_template.png",
+      "sha1": "e73ef43416ca972aa3438cb2f29128ce86c65d55",
+      "size": 431,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/witch/witch_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/wolf/wolf_template.png",
+      "sha1": "06f7e51f5c125d869f6fe85b626b9ec14d1039b1",
+      "size": 321,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/wolf/wolf_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+      "sha1": "423c2f3c668b7aff01b292fc7939cdaa61966e35",
+      "size": 356,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/zombie/zombie_template.png",
+      "sha1": "77daf16b4c1284869ab5d7bb3d1e0afb369f7937",
+      "size": 292,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/skin/zombie/zombie_template.png"
+    },
+    {
+      "path": "config/easy_npc/spawner_type.cfg",
+      "sha1": "ad8e1c2e76e1653b81278e137624498bc3867693",
+      "size": 1186,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/spawner_type.cfg"
+    },
+    {
+      "path": "config/easy_npc/speech_bubble_client.cfg",
+      "sha1": "13f5cbd9ba5a3e9339e7b386b6c3c688fe4c91a6",
+      "size": 874,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/speech_bubble_client.cfg"
+    },
+    {
+      "path": "config/easy_npc/storage.cfg",
+      "sha1": "c54f96d9f2331b122a9ac71ca915cc897c65c0a5",
+      "size": 1146,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/easy_npc/storage.cfg"
+    },
+    {
+      "path": "config/effortlessbuilding-client.toml",
+      "sha1": "0f4db352da4e05b224dbdccabeb1e97346ec5f97",
+      "size": 617,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/effortlessbuilding-client.toml"
+    },
+    {
+      "path": "config/effortlessbuilding-common.toml",
+      "sha1": "51e6b689c5c9ac18f05a9f6c7f8a0053e584f2b1",
+      "size": 1833,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/effortlessbuilding-common.toml"
+    },
+    {
+      "path": "config/embeddium-fingerprint.json",
+      "sha1": "f69039560558a2c96e35a14e474a16e51b996849",
+      "size": 427,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/embeddium-fingerprint.json"
+    },
+    {
+      "path": "config/embeddium-mixins.properties",
+      "sha1": "a729ee50d18cf2204ff9fc33bc21641d55185c88",
+      "size": 269,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/embeddium-mixins.properties"
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "sha1": "de8add0f213fe49e16011076be4efa52e5f4b570",
+      "size": 851,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/embeddium-options.json"
+    },
+    {
+      "path": "config/emotecraft_emote_map.json",
+      "sha1": "be63473ca7f8286a8827f2e151fff6ce4016ff4d",
+      "size": 117,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/emotecraft_emote_map.json"
+    },
+    {
+      "path": "config/emotecraft.json",
+      "sha1": "5147046f768d90df1714d6198a500f8f0f4260e6",
+      "size": 768,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/emotecraft.json"
+    },
+    {
+      "path": "config/endergetic-common.toml",
+      "sha1": "78cdc4dfd74c0a6174be683e2929a1680dfa702e",
+      "size": 114,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/endergetic-common.toml"
+    },
+    {
+      "path": "config/endermanoverhaul-client.jsonc",
+      "sha1": "48bce33baf967eefbd1aac8cdd7761d668c54f56",
+      "size": 39,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/endermanoverhaul-client.jsonc"
+    },
+    {
+      "path": "config/endermanoverhaul.jsonc",
+      "sha1": "a8a9709d7edfb0bc8dc99d3d0c83654ee13eb35a",
+      "size": 930,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/endermanoverhaul.jsonc"
+    },
+    {
+      "path": "config/EnderStorage.cfg",
+      "sha1": "0b9ec8a0167ba65749876157fafd404bb492f870",
+      "size": 536,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/EnderStorage.cfg"
+    },
+    {
+      "path": "config/endrem.toml",
+      "sha1": "44eb18f666f201bcf29409275884833707b3fafc",
+      "size": 723,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/endrem.toml"
+    },
+    {
+      "path": "config/ends_delight-common.toml",
+      "sha1": "bc66c282aa6d3bf378186b296d048662e07b48bc",
+      "size": 675,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ends_delight-common.toml"
+    },
+    {
+      "path": "config/entity_model_features.json",
+      "sha1": "7fefe690037952896b8f0d2cdf1f27f6ac53a58d",
+      "size": 1242,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/entity_model_features.json"
+    },
+    {
+      "path": "config/entity_texture_features.json",
+      "sha1": "0c6f24de039524572d381135891103ff4f3c4930",
+      "size": 1421,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/entity_texture_features.json"
+    },
+    {
+      "path": "config/entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
+      "size": 2248,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/entityculling.json"
+    },
+    {
+      "path": "config/etf_warnings.json",
+      "sha1": "1573fc320a363b30a1a5e4cae1d4596ec177085d",
+      "size": 28,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/etf_warnings.json"
+    },
+    {
+      "path": "config/exposure-client.toml",
+      "sha1": "538592959b1dfa6ca1a2f3c5279b75c802239dff",
+      "size": 7541,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/exposure-client.toml"
+    },
+    {
+      "path": "config/exposure-common.toml",
+      "sha1": "f66d4a5b98fe865912630ad254a860861e798576",
+      "size": 564,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/exposure-common.toml"
+    },
+    {
+      "path": "config/extremesoundmuffler-client.toml",
+      "sha1": "338a425464b51c5dc7b0de1cbd07441a667ad90b",
+      "size": 2296,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/extremesoundmuffler-client.toml"
+    },
+    {
+      "path": "config/fairylights-client.toml",
+      "sha1": "01bddeee544d7b98c8f68b278d14af7d6cff8ee1",
+      "size": 263,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/fairylights-client.toml"
+    },
+    {
+      "path": "config/fairylights-common.toml",
+      "sha1": "96e5f7b49a78e74c0343c7adaccc90906af86b10",
+      "size": 181,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/fairylights-common.toml"
+    },
+    {
+      "path": "config/farmandcharm.toml",
+      "sha1": "24e1d87666674e5f9d641ac5cba11db019e9d5e1",
+      "size": 4416,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/farmandcharm.toml"
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "sha1": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55",
+      "size": 478,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/farmersdelight-client.toml"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "sha1": "5f3a0af48b61c6b2935284df7282d6a32fad7414",
+      "size": 3930,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/farmersdelight-common.toml"
+    },
+    {
+      "path": "config/farmersrespite-common.toml",
+      "sha1": "ca4ed7818f8eaa815fa8afcf56a862a35940acdd",
+      "size": 166,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/farmersrespite-common.toml"
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "sha1": "bada32b53873ce4121ffefb82ca804c94aef2e0b",
+      "size": 1516,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ferritecore-mixin.toml"
+    },
+    {
+      "path": "config/firstperson.json",
+      "sha1": "55267bb6ab68f555c50522997ff88d3dae99df15",
+      "size": 593,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/firstperson.json"
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "sha1": "6a1c1bb09d012a671d1bae2103d308180efd20c1",
+      "size": 637,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/flywheel-client.toml"
+    },
+    {
+      "path": "config/fml.toml",
+      "sha1": "726869383a0dd9368201319b75b902b2e5c8207f",
+      "size": 1148,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/fml.toml"
+    },
+    {
+      "path": "config/forge-client.toml",
+      "sha1": "55e80f51f0c9cf66de1f95c4d775b24dc59627a1",
+      "size": 1628,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forge-client.toml"
+    },
+    {
+      "path": "config/forgematica.json",
+      "sha1": "12aea9475363695da0ea92e45e7bbbe1169638af",
+      "size": 9471,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_moroland.one-mc.com_dim_minecraft_overworld.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_moroland.one-mc.com_dim_minecraft_overworld.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_moroland.one-mc.com.json",
+      "sha1": "af8ee9713b815975fe500bc58d13cd6424fb4895",
+      "size": 95,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_moroland.one-mc.com.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_nouveau_monde_dim_minecraft_overworld.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde_dim_minecraft_overworld.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_nouveau_monde_dim_minecraft_the_end.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde_dim_minecraft_the_end.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_nouveau_monde.json",
+      "sha1": "af8ee9713b815975fe500bc58d13cd6424fb4895",
+      "size": 95,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr_dim_deeperdarker_otherside.json",
+      "sha1": "6ce81dad7c32f838e8abffc1449c52e2dd7aaf32",
+      "size": 730,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_deeperdarker_otherside.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_overworld.json",
+      "sha1": "6ce81dad7c32f838e8abffc1449c52e2dd7aaf32",
+      "size": 730,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_overworld.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_end.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_end.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_nether.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_nether.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr_dim_twilightforest_twilight_forest.json",
+      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
+      "size": 734,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_twilightforest_twilight_forest.json"
+    },
+    {
+      "path": "config/forgematica/forgematica_play.moroland.fr.json",
+      "sha1": "040143e11c6eef0f77f06961d936f6033ccbc9bb",
+      "size": 95,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr.json"
+    },
+    {
+      "path": "config/friendsandfoes.json",
+      "sha1": "42ef53c3c156986065aa08ccf4bd714cde6706b1",
+      "size": 3209,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/friendsandfoes.json"
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha1": "29ac4d6b51deb3bbb0cf9d8b99eb7a07ad6111f9",
+      "size": 503,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapter_groups.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte0_prologue.snbt",
+      "sha1": "8335f030d0a3e7ffa4387b95ef98837a26251d4d",
+      "size": 7675,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte0_prologue.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte1_c1_forge.snbt",
+      "sha1": "192c02d4168692f5c7f949e64188a40299d67cdc",
+      "size": 8752,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte1_c1_forge.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte1_c2_create.snbt",
+      "sha1": "1dfb60b7086c40501f83a0aed73940dc470d80c8",
+      "size": 6673,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte1_c2_create.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte1_c3_twilight.snbt",
+      "sha1": "ef733ce93cdadcd42ba140387847026ad50a1913",
+      "size": 6049,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte1_c3_twilight.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte2_c1_ars.snbt",
+      "sha1": "cd77bd0280406d3a9c34326ecdb14c017bcde026",
+      "size": 8211,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte2_c1_ars.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte2_c2_botania.snbt",
+      "sha1": "5fcf1d04d80ad8189f15be75ee000c94b263ab3f",
+      "size": 8498,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte2_c2_botania.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte2_c3_iron.snbt",
+      "sha1": "34ce7d2a3173c453a6db27b74545932882d03a71",
+      "size": 8835,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte2_c3_iron.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte3_c1_dragon.snbt",
+      "sha1": "652e4dfaad94220b96295bbc5bab7b8bb5f08229",
+      "size": 4994,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte3_c1_dragon.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte3_c2_confins.snbt",
+      "sha1": "11d5453868d5abd328bb96ff52870eccc0a7e7e7",
+      "size": 5722,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte3_c2_confins.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte3_c3_maitrise.snbt",
+      "sha1": "60953aee5886822ddaa4ad27f343ce0542195727",
+      "size": 5833,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte3_c3_maitrise.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte4_c1_ascension.snbt",
+      "sha1": "5a9bad39d2a9ae170e69bdd574348a16bdaed1ad",
+      "size": 4988,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte4_c1_ascension.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte4_c2_table.snbt",
+      "sha1": "7ed17ca755aca8c91a69c0ba526729ca2d1dba80",
+      "size": 5324,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte4_c2_table.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte4_c3_chasse.snbt",
+      "sha1": "2a579fc85df31aa8cf76c53934bb988b8f11da80",
+      "size": 4450,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte4_c3_chasse.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte5_c1_croptopia.snbt",
+      "sha1": "56cc37a5b46a7440567f712145916179c2d3f7bc",
+      "size": 12943,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte5_c1_croptopia.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte5_c2_vinery.snbt",
+      "sha1": "970c915b5bd05740daca50006918747115b4faf3",
+      "size": 7884,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte5_c2_vinery.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte5_c3_brewery.snbt",
+      "sha1": "6fb33d8af3f47a204614accc686ac8b329fefc89",
+      "size": 8370,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte5_c3_brewery.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte6_c1_fonderie.snbt",
+      "sha1": "142f78630b0534804edabf84576d26aaff2ef83b",
+      "size": 15506,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte6_c1_fonderie.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte6_c2_grandes_lignes.snbt",
+      "sha1": "67a53e3873bc53de081662d62627d527c66612bf",
+      "size": 15217,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte6_c2_grandes_lignes.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte6_c3_titans.snbt",
+      "sha1": "b37ab0ac5c6ef71cbfa8257e85c7620ef682b807",
+      "size": 14363,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte6_c3_titans.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte7_c1_bestiaire.snbt",
+      "sha1": "41fe54340e4df0e6cf8497c9c0e5b235c37a8e14",
+      "size": 20017,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte7_c1_bestiaire.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte7_c2_terres_oubliees.snbt",
+      "sha1": "d47f6f1269d570ef886e85b768aad323bbee8424",
+      "size": 19053,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte7_c2_terres_oubliees.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/acte7_c3_maitres_du_vide.snbt",
+      "sha1": "2802e2d1eb08424756764ec265f4321808101157",
+      "size": 19305,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/chapters/acte7_c3_maitres_du_vide.snbt"
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "sha1": "aeb88cd4d78678d28de3db67edb71b9650cb80de",
+      "size": 518,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ftbquests/quests/data.snbt"
+    },
+    {
+      "path": "config/functionalstorage/functionalstorage-client.toml",
+      "sha1": "c468ad8baf6e965b6517ab65c854bed8b8729dd8",
+      "size": 218,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/functionalstorage/functionalstorage-client.toml"
+    },
+    {
+      "path": "config/functionalstorage/functionalstorage-common.toml",
+      "sha1": "e7b3a87d946c9b75f0c682d0e3a4a1cdfa7be27b",
+      "size": 658,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/functionalstorage/functionalstorage-common.toml"
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "sha1": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1",
+      "size": 1060,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/immediatelyfast.json"
+    },
+    {
+      "path": "config/immersive_furniture.json",
+      "sha1": "2be14702657f6a2944cc1e347f848f2dd1bc9903",
+      "size": 451,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/immersive_furniture.json"
+    },
+    {
+      "path": "config/immersiveengineering-client.toml",
+      "sha1": "7fe9ea870c8b2fdbe509e82b7d7b59ee5f0ae912",
+      "size": 2387,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/immersiveengineering-client.toml"
+    },
+    {
+      "path": "config/immersiveengineering-common.toml",
+      "sha1": "4b228c00c27ca269f0a96600c47200054a1ceebf",
+      "size": 1707,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/immersiveengineering-common.toml"
+    },
+    {
+      "path": "config/insanelib.toml",
+      "sha1": "c62d361736f8b31af577d0e224f70d27342527fb",
+      "size": 2413,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/insanelib.toml"
+    },
+    {
+      "path": "config/inventorysorter-client.toml",
+      "sha1": "f3ffd68d98db9842af126b1e7bb7cb9dfb214448",
+      "size": 129,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/inventorysorter-client.toml"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/global_config.json",
+      "sha1": "3fd1649e33039ce955191888a01c0742aa31a0f9",
+      "size": 257,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/irons_spellbooks_spell_config/global_config.json"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt",
+      "sha1": "5c3bc30c31047c4cafa5b093ac53ccda48a198c2",
+      "size": 683,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
+    },
+    {
+      "path": "config/irons_spellbooks-client.toml",
+      "sha1": "fbc4025b01acdd3bf4fd31d0844cb9bb8bbb4991",
+      "size": 3575,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/irons_spellbooks-client.toml"
+    },
+    {
+      "path": "config/itemzoom-client.toml",
+      "sha1": "1863b8e8975b906e759baca968816cb283ba6981",
+      "size": 627,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/itemzoom-client.toml"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "sha1": "8b3297cc5db5ed84dd48d2905fb21ee3063e0e25",
+      "size": 191,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jade/hide-blocks.json"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "sha1": "548656ff89ad489730a4b5fdf071a6e98fcd5033",
+      "size": 325,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jade/hide-entities.json"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "sha1": "d2b8a38fb54aaf960868be06fa16efb07422cb8b",
+      "size": 976,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jade/jade.json"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "sha1": "4c3bdd47b0d89a29ba43b1a1d64ea8193a72b421",
+      "size": 2494,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jade/plugins.json"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "sha1": "f5d697941add703020d2dc6127ad199bd3b1116a",
+      "size": 2531,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jade/sort-order.json"
+    },
+    {
+      "path": "config/jamlib/known_suspicious_jars.txt",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jamlib/known_suspicious_jars.txt"
+    },
+    {
+      "path": "config/jei/blacklist.cfg",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/blacklist.cfg"
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "sha1": "7a9c83de081216d9061bffda2d30114104ef6ee3",
+      "size": 19,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/blacklist.json"
+    },
+    {
+      "path": "config/jei/client/default/jei-client.ini",
+      "sha1": "4920613ec2328b4b11b2fc10427c6ad4ae302d17",
+      "size": 16999,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/default/jei-client.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-colors.ini",
+      "sha1": "1044f6310eb4e62253c9d9e1ba3a9313599b310e",
+      "size": 1655,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/default/jei-colors.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-debug.ini",
+      "sha1": "d02dc7d7cf1c8ced3ef1f9253a0bbadb6580d56d",
+      "size": 1174,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/default/jei-debug.ini"
+    },
+    {
+      "path": "config/jei/client/default/jei-mod-id-format.ini",
+      "sha1": "6106cc9c99906ea9da4854730887379ec1e8b256",
+      "size": 863,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/default/jei-mod-id-format.ini"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
+      "sha1": "92c398f511846b41fa04c6fdb29db46cf97d3733",
+      "size": 1962,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/ingredient-list-mod-sort-order.ini"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-type-sort-order.ini",
+      "sha1": "7240967813d815255097084f270a2ced87177a35",
+      "size": 224,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/ingredient-list-type-sort-order.ini"
+    },
+    {
+      "path": "config/jei/client/jei-client.ini",
+      "sha1": "ba0d0dcd5ae6e7f55d49ec3d01052152cd2c8164",
+      "size": 17000,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/jei-client.ini"
+    },
+    {
+      "path": "config/jei/client/jei-colors.ini",
+      "sha1": "1044f6310eb4e62253c9d9e1ba3a9313599b310e",
+      "size": 1655,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/jei-colors.ini"
+    },
+    {
+      "path": "config/jei/client/jei-debug.ini",
+      "sha1": "d02dc7d7cf1c8ced3ef1f9253a0bbadb6580d56d",
+      "size": 1174,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/jei-debug.ini"
+    },
+    {
+      "path": "config/jei/client/jei-mod-id-format.ini",
+      "sha1": "6106cc9c99906ea9da4854730887379ec1e8b256",
+      "size": 863,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/jei-mod-id-format.ini"
+    },
+    {
+      "path": "config/jei/client/recipe-category-sort-order.ini",
+      "sha1": "12b51a0bdd44dccf97a4db82dc3b78634d2875ce",
+      "size": 4441,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/client/recipe-category-sort-order.ini"
+    },
+    {
+      "path": "config/jei/ingredient-list-mod-sort-order.ini",
+      "sha1": "2dd93b3734ff4828bb3c9a18c1674c7b24a82077",
+      "size": 1541,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/ingredient-list-mod-sort-order.ini"
+    },
+    {
+      "path": "config/jei/ingredient-list-mod-sort-order.ini.bak.1",
+      "sha1": "2dd93b3734ff4828bb3c9a18c1674c7b24a82077",
+      "size": 1541,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/ingredient-list-mod-sort-order.ini.bak.1"
+    },
+    {
+      "path": "config/jei/ingredient-list-type-sort-order.ini",
+      "sha1": "42079be286ae8bc3745e32636c2687b0844f2e2a",
+      "size": 193,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/ingredient-list-type-sort-order.ini"
+    },
+    {
+      "path": "config/jei/ingredient-list-type-sort-order.ini.bak.1",
+      "sha1": "42079be286ae8bc3745e32636c2687b0844f2e2a",
+      "size": 193,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/ingredient-list-type-sort-order.ini.bak.1"
+    },
+    {
+      "path": "config/jei/jei-client.ini",
+      "sha1": "92f90f3e4a56582a1d57b76075df6a6da9e82fa2",
+      "size": 12615,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-client.ini"
+    },
+    {
+      "path": "config/jei/jei-client.ini.bak.1",
+      "sha1": "92f90f3e4a56582a1d57b76075df6a6da9e82fa2",
+      "size": 12615,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-client.ini.bak.1"
+    },
+    {
+      "path": "config/jei/jei-colors.ini",
+      "sha1": "46f80e4857aa8f8d9b0928e107c4391d54b3b313",
+      "size": 1362,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-colors.ini"
+    },
+    {
+      "path": "config/jei/jei-colors.ini.bak.1",
+      "sha1": "46f80e4857aa8f8d9b0928e107c4391d54b3b313",
+      "size": 1362,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-colors.ini.bak.1"
+    },
+    {
+      "path": "config/jei/jei-debug.ini",
+      "sha1": "e76a74cd66991a5a40b0a3cd7f1dfad000ff726c",
+      "size": 939,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-debug.ini"
+    },
+    {
+      "path": "config/jei/jei-debug.ini.bak.1",
+      "sha1": "e76a74cd66991a5a40b0a3cd7f1dfad000ff726c",
+      "size": 939,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-debug.ini.bak.1"
+    },
+    {
+      "path": "config/jei/jei-mod-id-format.ini",
+      "sha1": "225120d4f0d3b48481899bc3593ff1b339066fde",
+      "size": 529,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-mod-id-format.ini"
+    },
+    {
+      "path": "config/jei/jei-mod-id-format.ini.bak.1",
+      "sha1": "225120d4f0d3b48481899bc3593ff1b339066fde",
+      "size": 529,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/jei-mod-id-format.ini.bak.1"
+    },
+    {
+      "path": "config/jei/recipe-category-sort-order.ini",
+      "sha1": "5d4b8744519657e09d8b86a4c38fb51c8ef64bb0",
+      "size": 3901,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/recipe-category-sort-order.ini"
+    },
+    {
+      "path": "config/jei/recipe-category-sort-order.ini.bak.1",
+      "sha1": "5d4b8744519657e09d8b86a4c38fb51c8ef64bb0",
+      "size": 3901,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/recipe-category-sort-order.ini.bak.1"
+    },
+    {
+      "path": "config/jei/world/server/Minecraft Server (play_moroland_fr)/lookupHistory.ini",
+      "sha1": "c7204a4b35616fc411d6f4c74ec4088545a96c2d",
+      "size": 2753,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/world/server/Minecraft%20Server%20(play_moroland_fr)/lookupHistory.ini"
+    },
+    {
+      "path": "config/jeresources-common.toml",
+      "sha1": "6aa78dcf4043839e101c0b116a05d6e936272585",
+      "size": 236,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jeresources-common.toml"
+    },
+    {
+      "path": "config/jeresources.toml",
+      "sha1": "5488c358d2c0aa830e73bc9795a1a18c36256407",
+      "size": 236,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jeresources.toml"
+    },
+    {
+      "path": "config/libtooltips-client.toml",
+      "sha1": "01865990911676361c02bd97bc1721ef0b16d712",
+      "size": 158,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/libtooltips-client.toml"
+    },
+    {
+      "path": "config/lootr-client.toml",
+      "sha1": "ff7253d7fc45796726ffaca7ee41af83e2227b8f",
+      "size": 243,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/lootr-client.toml"
+    },
+    {
+      "path": "config/lootr-common.toml",
+      "sha1": "51de7a1af778b23f307e2d6969b670cef349f8d7",
+      "size": 6610,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/lootr-common.toml"
+    },
+    {
+      "path": "config/mafglib.json",
+      "sha1": "38d9e77318ca57d5161d2aa76f26e0263dfa7f0e",
+      "size": 149,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/mafglib.json"
+    },
+    {
+      "path": "config/magnumtorch-server.toml",
+      "sha1": "246be3491a30de2436f8f0f7728c614f837f7780",
+      "size": 11521,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/magnumtorch-server.toml"
+    },
+    {
+      "path": "config/mezz_config/client/default/settings.ini",
+      "sha1": "37c6c10d605efbf78119e1fea0d6d0b06ba9ca77",
+      "size": 1452,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/mezz_config/client/default/settings.ini"
+    },
+    {
+      "path": "config/midnightlib.json",
+      "sha1": "9a5bd042eb352a8d2fb2f946bba8d31d463abd37",
+      "size": 34,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/midnightlib.json"
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "sha1": "046452d3af87f5c1fd5de5650e3d1b73c930fd92",
+      "size": 107,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/modernfix-common.toml"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "sha1": "ed98cc676ea9a10c0901c94c6d97dd4df6275c71",
+      "size": 6910,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/modernfix-mixins.properties"
+    },
+    {
+      "path": "config/moderntrainparts-client.toml",
+      "sha1": "694ed0554e5d534da4661f4e79c1d9d3a5f01b9d",
+      "size": 310,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/moderntrainparts-client.toml"
+    },
+    {
+      "path": "config/moogs_structures.json",
+      "sha1": "26b82b685f5ef33daf2c1fe497b96a9949e25e10",
+      "size": 466,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/moogs_structures.json"
+    },
+    {
+      "path": "config/moonlight-client.toml",
+      "sha1": "2b7b74e7a52aa0863a6d8d92ceca1e7e5dc247be",
+      "size": 1027,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/moonlight-client.toml"
+    },
+    {
+      "path": "config/moonlight-common.toml",
+      "sha1": "ad306d35d661dfff2a752674eb4b8e05f05f1c8e",
+      "size": 1023,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/moonlight-common.toml"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794",
+      "size": 135,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/MouseTweaks.cfg"
+    },
+    {
+      "path": "config/mowziesmobs-client.toml",
+      "sha1": "6bc3309d4a30764cc565aecf872c61bc074db30a",
+      "size": 984,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/mowziesmobs-client.toml"
+    },
+    {
+      "path": "config/mowziesmobs-common.toml",
+      "sha1": "c9f7e897131f5a7af75b24032f3607cdef058b9e",
+      "size": 35974,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/mowziesmobs-common.toml"
+    },
+    {
+      "path": "config/naturalist.json",
+      "sha1": "e59fb24d560e46418c7de392f42ea2aff1c7452f",
+      "size": 3703,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/naturalist.json"
+    },
+    {
+      "path": "config/naturescompass-client.toml",
+      "sha1": "9572a3ae9de126cf0eceb382cf3ceb11c0cbc6e4",
+      "size": 432,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/naturescompass-client.toml"
+    },
+    {
+      "path": "config/naturescompass-common.toml",
+      "sha1": "2baeb625b0d428b073cd256ef1600a7389e293e4",
+      "size": 2126,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/naturescompass-common.toml"
+    },
+    {
+      "path": "config/notenoughanimations.json",
+      "sha1": "b4fda602e4c6b0ee19aa1970394efb678387b571",
+      "size": 3302,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/notenoughanimations.json"
+    },
+    {
+      "path": "config/oculus.properties",
+      "sha1": "7bc6f5e586b2679b9e44799806dc4cb61fec22a5",
+      "size": 285,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/oculus.properties"
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "sha1": "753bd698611e57525a7f038be39b1e9b912fbf88",
+      "size": 488,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/packetfixer.properties"
+    },
+    {
+      "path": "config/palegardenbackport.common.conf",
+      "sha1": "cb7eec1b4e49e45f0c86283b9514dfed3e6dd606",
+      "size": 575,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/palegardenbackport.common.conf"
+    },
+    {
+      "path": "config/patchouli-client.toml",
+      "sha1": "e4987ed22204ca092b2d62a5fa1a065fe88fd9b2",
+      "size": 1091,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/patchouli-client.toml"
+    },
+    {
+      "path": "config/pingwheel.json",
+      "sha1": "9c06fd2feab1b45dbc8e1fc09d0bf9a032691512",
+      "size": 410,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/pingwheel.json"
+    },
+    {
+      "path": "config/pingwheel.server.json",
+      "sha1": "4af89204103333c0e1ea81db64821db56fe7c8d0",
+      "size": 111,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/pingwheel.server.json"
+    },
+    {
+      "path": "config/polymorph-integrations.toml",
+      "sha1": "d55bad6049b27267217efb2e12c1f4ac0058f35b",
+      "size": 333,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/polymorph-integrations.toml"
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "sha1": "0b19ea00344a54de06114aa1a0f1d4bec95782d1",
+      "size": 619,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/ponder-client.toml"
+    },
+    {
+      "path": "config/productivebees-client.toml",
+      "sha1": "b98623000ab832c6fa5a2e7652755dcb9e65e717",
+      "size": 351,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/productivebees-client.toml"
+    },
+    {
+      "path": "config/progressivebosses-common.toml",
+      "sha1": "4002525f87225a4bbf1a0768a90b79ef397bcfe9",
+      "size": 1713,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/progressivebosses-common.toml"
+    },
+    {
+      "path": "config/railways-client.toml",
+      "sha1": "8e7df3e49f02470443e3afed058ebbd4cd128035",
+      "size": 2070,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/railways-client.toml"
+    },
+    {
+      "path": "config/railways-common.toml",
+      "sha1": "84c59bd1047708357987030f4b89caf0bb5dc030",
+      "size": 337,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/railways-common.toml"
+    },
+    {
+      "path": "config/resourceful-config-web.json",
+      "sha1": "44ecacc95af43f3cc4eaa12985ff933d09d0bd25",
+      "size": 196,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/resourceful-config-web.json"
+    },
+    {
+      "path": "config/rightclickharvest.json5",
+      "sha1": "803dc786a30a123759cd83d2e8f38d74f947c674",
+      "size": 609,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/rightclickharvest.json5"
+    },
+    {
+      "path": "config/selling_bin-client.toml",
+      "sha1": "a5416057c40537ef2669b491dc824546e7d3f4e9",
+      "size": 1041,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/selling_bin-client.toml"
+    },
+    {
+      "path": "config/sereneseasons/fertility.toml",
+      "sha1": "14b9e3be4a982461c991df82f8abf7da46a3ceef",
+      "size": 485,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sereneseasons/fertility.toml"
+    },
+    {
+      "path": "config/sereneseasons/seasons.toml",
+      "sha1": "e145422487fa2ce9d533f394321a416b802bb052",
+      "size": 6778,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sereneseasons/seasons.toml"
+    },
+    {
+      "path": "config/sidebar_buttons.json",
+      "sha1": "68a40d9c5fc1c39cc027d8adb0099a0c4f0dc063",
+      "size": 253,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sidebar_buttons.json"
+    },
+    {
+      "path": "config/sliceanddice-client.toml",
+      "sha1": "cbd94aa431569f1d11c03b6b1749f717a544e43a",
+      "size": 33,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sliceanddice-client.toml"
+    },
+    {
+      "path": "config/sliceanddice-common.toml",
+      "sha1": "96c6033468c0864d2b2d71fd513d3ffa14720594",
+      "size": 427,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sliceanddice-common.toml"
+    },
+    {
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "sha1": "300cb0348cbb41fb48bab6849802495881fc9b93",
+      "size": 122,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sophisticatedbackpacks-common.toml"
+    },
+    {
+      "path": "config/sophisticatedcore-client.toml",
+      "sha1": "235f9d3d77f6fa349bd2381f78e231103e8a54c6",
+      "size": 478,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sophisticatedcore-client.toml"
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "sha1": "b139bee49e663298125a0bf8220fc4d83c647e52",
+      "size": 12095,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sophisticatedcore-common.toml"
+    },
+    {
+      "path": "config/sophisticatedstorage-client.toml",
+      "sha1": "dfd297eced523cfe305a0a4baf2a7eec46db4f1f",
+      "size": 652,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sophisticatedstorage-client.toml"
+    },
+    {
+      "path": "config/sophisticatedstorage-common.toml",
+      "sha1": "f20edf6c3a304be75b67c3062073458f40712f9a",
+      "size": 334,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sophisticatedstorage-common.toml"
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "sha1": "63e8843f243c38bc7aa44d99ce4f562991890350",
+      "size": 4831,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sound_physics_remastered/occlusion.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "sha1": "95feb43eb67757038518212b08739cb39bb9763e",
+      "size": 4713,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sound_physics_remastered/reflectivity.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "sha1": "68cbf4e8a34ade7308ed79a4260f821bce43a74c",
+      "size": 138161,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sound_physics_remastered/sound_rates.properties"
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8",
+      "size": 5104,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/sound_physics_remastered/soundphysics.properties"
+    },
+    {
+      "path": "config/starcatcher-client.toml",
+      "sha1": "8092784d3fe6dbe220bf586d4cc722ebd0ab1108",
+      "size": 1664,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/starcatcher-client.toml"
+    },
+    {
+      "path": "config/supplementaries-client.toml",
+      "sha1": "f5c9945da056f8aba6fd89a4f9a4b3a6f08e47bb",
+      "size": 9371,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/supplementaries-client.toml"
+    },
+    {
+      "path": "config/supplementaries-common.toml",
+      "sha1": "9bf4e043e3e525a748b4736cb01be3339e98fedd",
+      "size": 24952,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/supplementaries-common.toml"
+    },
+    {
+      "path": "config/terrablender.toml",
+      "sha1": "9170b19e75cded7b1d6229f44f1abb43a256d863",
+      "size": 552,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/terrablender.toml"
+    },
+    {
+      "path": "config/tinymultiblocklib-client.toml",
+      "sha1": "cabeaeff28021e6712e60e68ba6727f9e5d1da7c",
+      "size": 330,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tinymultiblocklib-client.toml"
+    },
+    {
+      "path": "config/titanium/titanium-tags.toml",
+      "sha1": "3b2f5a06c0d404a19e77fce6f9095c549b0b8a1a",
+      "size": 348,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/titanium/titanium-tags.toml"
+    },
+    {
+      "path": "config/titanium/titanium.toml",
+      "sha1": "d87daa2590fc5fe1cf0814dd48adc50044ba7516",
+      "size": 259,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/titanium/titanium.toml"
+    },
+    {
+      "path": "config/tombstone-client.toml",
+      "sha1": "92eb2019b4ef37381c2261a338c2c3ad30025462",
+      "size": 4199,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone-client.toml"
+    },
+    {
+      "path": "config/tombstone-common.toml",
+      "sha1": "4001885e93eadc6b1204c50bc30265662a8638a6",
+      "size": 9204,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone-common.toml"
+    },
+    {
+      "path": "config/tombstone-server.toml",
+      "sha1": "3dd9bfe3522eb7ccb503abd2807121e953326454",
+      "size": 8127,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone-server.toml"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-abandoned_grave.json",
+      "sha1": "7c5cb0bee208d041c24c99d967853c41e6ece748",
+      "size": 2392,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-abandoned_grave.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-archaeology.json",
+      "sha1": "d99fd44d20181b72ca64ceb850e65261929beb6d",
+      "size": 1768,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-archaeology.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-cat_morning.json",
+      "sha1": "f7a90d8efab2a9b2bc06a89cc3cfc9518732e8b7",
+      "size": 1345,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-cat_morning.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-chest_treasure.json",
+      "sha1": "fb25f775aba0cf19c07771ef295c4b3278f7bc1e",
+      "size": 2132,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-chest_treasure.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-lost_treasure.json",
+      "sha1": "4aa83ebf174b7baa9f75a634f3104f82324dcb4d",
+      "size": 3122,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-lost_treasure.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-seeker_rod.json",
+      "sha1": "f854d68d8d1ee3bdf36b8215b0f1db13c51f6a7b",
+      "size": 1403,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-seeker_rod.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-sniffer_digging.json",
+      "sha1": "475a71791922d0fbf80e2441cbe04b9eca8cd3ac",
+      "size": 362,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-sniffer_digging.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-undead_boss.json",
+      "sha1": "0036c44016d6dfa911d9a43a9e22871ba1efbd90",
+      "size": 1950,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-undead_boss.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-pool-undead_mob.json",
+      "sha1": "ccac7710eba587f4b6cb04b22ecaf38d0a01c730",
+      "size": 1484,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-pool-undead_mob.json"
+    },
+    {
+      "path": "config/tombstone/loottables/tombstone-table-chest_treasure.json",
+      "sha1": "1de0e8617b80cb1e735df9cd7145070b7e1c015e",
+      "size": 959,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/loottables/tombstone-table-chest_treasure.json"
+    },
+    {
+      "path": "config/tombstone/version.info",
+      "sha1": "5f0c754f4b89e8b4c936d6e763baf5d8054deca7",
+      "size": 5,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/tombstone/version.info"
+    },
+    {
+      "path": "config/toms_storage-common.toml",
+      "sha1": "5a049c03ee3b4126efb9937c0f86c8e74baed8f0",
+      "size": 910,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/toms_storage-common.toml"
+    },
+    {
+      "path": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+      "sha1": "69fded703016a69d9451990d422682cdd3267eeb",
+      "size": 3088,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/towns_and_towers/structure_enable_or_disable_new.json5"
+    },
+    {
+      "path": "config/towns_and_towers/structure_rarity_new.json5",
+      "sha1": "9e1c0a0a380d2256a79ea6b2a6af45842e02e16e",
+      "size": 1581,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/towns_and_towers/structure_rarity_new.json5"
+    },
+    {
+      "path": "config/trade_cycling-client.toml",
+      "sha1": "1bcbf2f6596ba0d04e3d03fa5ed617d00585bc32",
+      "size": 131,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/trade_cycling-client.toml"
+    },
+    {
+      "path": "config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "size": 97,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/transition.json"
+    },
+    {
+      "path": "config/trashcans-common.toml",
+      "sha1": "b88f76ce317ffbd4b250bee5acbc990770547ed4",
+      "size": 300,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/trashcans-common.toml"
+    },
+    {
+      "path": "config/trashslot-common.toml",
+      "sha1": "91ff5f5508cbe930d5a3a6ee40f5e97f7d38bbd4",
+      "size": 754,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/trashslot-common.toml"
+    },
+    {
+      "path": "config/treechop-client.toml",
+      "sha1": "8f2a3ff93e018e49dae1556699c0b01e222cec35",
+      "size": 1625,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/treechop-client.toml"
+    },
+    {
+      "path": "config/treechop-common.toml",
+      "sha1": "475c9f563cd98479d3e403e22357a13db3710b5f",
+      "size": 8869,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/treechop-common.toml"
+    },
+    {
+      "path": "config/trender.json",
+      "sha1": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76",
+      "size": 44,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/trender.json"
+    },
+    {
+      "path": "config/twilightforest-client.toml",
+      "sha1": "43579b88a96a84233b272c4b12fef6bb12a40553",
+      "size": 1565,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/twilightforest-client.toml"
+    },
+    {
+      "path": "config/twilightforest-common.toml",
+      "sha1": "2174480bb29235c7cd09df264266baf2386afca5",
+      "size": 7758,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/twilightforest-common.toml"
+    },
+    {
+      "path": "config/vinery.toml",
+      "sha1": "8317aa1c5dced88d7aea87c7c9beee098b768350",
+      "size": 2933,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/vinery.toml"
+    },
+    {
+      "path": "config/voicechat-client.toml",
+      "sha1": "6a87c562a167f9b5faf95bf1f446422f887ff96a",
+      "size": 94,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat-client.toml"
+    },
+    {
+      "path": "config/voicechat/category-volumes.properties",
+      "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
+      "size": 46,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/category-volumes.properties"
+    },
+    {
+      "path": "config/voicechat/player-volumes.properties",
+      "sha1": "f084ee54167d860300c16fa9d46221d09f05ea80",
+      "size": 264,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/player-volumes.properties"
+    },
+    {
+      "path": "config/voicechat/translations.properties",
+      "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
+      "size": 1182,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/translations.properties"
+    },
+    {
+      "path": "config/voicechat/username-cache.json",
+      "sha1": "fa3008a2aa2982d6c76e18a3f2967334617e937b",
+      "size": 267,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/username-cache.json"
+    },
+    {
+      "path": "config/voicechat/voicechat-client.properties",
+      "sha1": "0d992852231b051849a957694259d39b6d882048",
+      "size": 5123,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/voicechat-client.properties"
+    },
+    {
+      "path": "config/voicechat/voicechat-server.properties",
+      "sha1": "4d24b1dea6c3fe109ce7282637d3dc7e73ae4c49",
+      "size": 3072,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/voicechat-server.properties"
+    },
+    {
+      "path": "config/votifier/config.json",
+      "sha1": "edef5e1a9d77e79f90f6e4083275ef21703a410a",
+      "size": 183,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/votifier/config.json"
+    },
+    {
+      "path": "config/votifier/private.pem",
+      "sha1": "548156a6627faa40cbc73820894fb62379e436f0",
+      "size": 1700,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/votifier/private.pem"
+    },
+    {
+      "path": "config/votifier/public.pem",
+      "sha1": "2f31fc648bb8f67593e004b43870865d0fd08d6e",
+      "size": 450,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/votifier/public.pem"
+    },
+    {
+      "path": "config/waterframes-client.toml",
+      "sha1": "458da7e950195b2b6d1c04d57a6c433caf482d94",
+      "size": 1034,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/waterframes-client.toml"
+    },
+    {
+      "path": "config/watermedia/custom_vlc_path.txt",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/watermedia/custom_vlc_path.txt"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "sha1": "a815a7a44b15f6d5dd4ecb6fe3919d80423a1463",
+      "size": 6956,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/waystones-common.toml"
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
+      "size": 26,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/lib/client.cfg"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b",
+      "size": 236,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/lib/common.cfg"
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf",
+      "size": 121,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/lib/profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/lib/server_profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "sha1": "a18a4a75d6f033c35ecde56c14306760715a3a19",
+      "size": 235,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/client.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "sha1": "de09f45b29b264432b80d34bb0c336bd552fb9ee",
+      "size": 147,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/common.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "sha1": "3883f4b50d5c56d0ad5034b4405050f28d9b40de",
+      "size": 5531,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/default_radar_categories_client.json"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_server.json",
+      "sha1": "c247867b018103357eb4015059fe209cc562de51",
+      "size": 4597,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/default_radar_categories_server.json"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "sha1": "cbd2a728ad7a39eff3cb321cdee3ff80f92c8389",
+      "size": 3922,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+      "sha1": "f53212e7f4a92618720786df4470715657238df3",
+      "size": 5531,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha1": "2b8d12369471b57bfa6426254b2170bc8e6b3b88",
+      "size": 684,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+    },
+    {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/minimap/server_profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "sha1": "27b70648a1bccd0561ae94c0a1a978f283893dea",
+      "size": 521,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/world-map/client.cfg"
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "sha1": "c3c64f24c8d33940264147473e4a1c8ba5c219ff",
+      "size": 141,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/world-map/common.cfg"
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "sha1": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e",
+      "size": 1619,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/world-map/profiles/default.cfg"
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaero/world-map/server_profiles/default.cfg"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "sha1": "9b2b47ea69e26908152d7ed1c6f90222745dced0",
+      "size": 123,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaerohud.txt"
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/config/xaeropatreon.txt"
+    },
+    {
+      "path": "defaultconfigs/ftbchunks/client-config.snbt",
+      "sha1": "3fd4a46d41732edd1bae7192b8265a52c1be85ef",
+      "size": 163,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/defaultconfigs/ftbchunks/client-config.snbt"
+    },
+    {
+      "path": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+      "sha1": "991fe2ed7f037250d4de9696cbccb4e6facb4753",
+      "size": 157,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/defaultconfigs/ftblibrary/ftblibrary-client.snbt"
+    },
+    {
+      "path": "defaultconfigs/ftbquests/client-config.snbt",
+      "sha1": "22257982f6e6895b2844e42574414ff2e36840c0",
+      "size": 163,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/defaultconfigs/ftbquests/client-config.snbt"
+    },
+    {
+      "path": "mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+      "sha1": "6e7b01db61f9646977bd06e9d85492a667d4a8bd",
+      "size": 208850,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar"
+    },
+    {
+      "path": "mods/aether-1.20.1-1.5.2-neoforge.jar",
+      "sha1": "fb6af601028e399016271bc166fd1de888680de7",
+      "size": 39746319,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/aether-1.20.1-1.5.2-neoforge.jar"
+    },
+    {
+      "path": "mods/alexsmobs-1.22.9.jar",
+      "sha1": "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f",
+      "size": 26350793,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/alexsmobs-1.22.9.jar"
+    },
+    {
+      "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+      "sha1": "61f0bcbfd404de4aeb0627b5b83a72d069fb1825",
+      "size": 53432741,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/amendments-1.20-2.2.6.jar",
+      "sha1": "dc79f8c5326b059c8f136765b4bca826147cf2d7",
+      "size": 1315525,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/amendments-1.20-2.2.6.jar"
+    },
+    {
+      "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+      "size": 47428,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/appleskin-forge-mc1.20.1-2.5.1.jar"
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+      "size": 580602,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/architectury-9.2.14-forge.jar"
+    },
+    {
+      "path": "mods/areaeffectcloud3d-1.0.4.jar",
+      "sha1": "e4ec3bf548f4fd67e798fa805e3bfe787f5fa373",
+      "size": 15315,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/areaeffectcloud3d-1.0.4.jar"
+    },
+    {
+      "path": "mods/armorstandshiftswap-forge-1.20.1-1.0.0.jar",
+      "sha1": "4dc1875a4f6ca118f17a86531d314e095f7c2f1f",
+      "size": 83802,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/armorstandshiftswap-forge-1.20.1-1.0.0.jar"
+    },
+    {
+      "path": "mods/ars_creo-1.20.1-4.3.0.jar",
+      "sha1": "f622f585fb6421897b0f7c5859731188f7239a01",
+      "size": 71944,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ars_creo-1.20.1-4.3.0.jar"
+    },
+    {
+      "path": "mods/ars_elemental-1.20.1-0.6.8.0.jar",
+      "sha1": "50b630b6d5ea259c83d736989605ceba32e10f4c",
+      "size": 1459126,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ars_elemental-1.20.1-0.6.8.0.jar"
+    },
+    {
+      "path": "mods/ars_nouveau-1.20.1-4.12.7-all.jar",
+      "sha1": "6c23a97d771ea7ad43bee9bd71d2f2a1f2084170",
+      "size": 12430237,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ars_nouveau-1.20.1-4.12.7-all.jar"
+    },
+    {
+      "path": "mods/athena-forge-1.20.1-3.1.2.jar",
+      "sha1": "2acee24454af859988a691f0506271a465f68f7b",
+      "size": 91808,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/athena-forge-1.20.1-3.1.2.jar"
+    },
+    {
+      "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+      "sha1": "b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443",
+      "size": 561741,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/balm-forge-1.20.1-7.3.44.jar"
+    },
+    {
+      "path": "mods/BCLib-20.0.19.jar",
+      "sha1": "8586a7a784f845e547228502bdd424c43f8cad80",
+      "size": 2240677,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BCLib-20.0.19.jar"
+    },
+    {
+      "path": "mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+      "sha1": "a62ed641fe95d9fea041dea8689f5a037aece597",
+      "size": 100436,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar"
+    },
+    {
+      "path": "mods/BetterAnimationsCollection-v8.0.1-1.20.1-Forge.jar",
+      "sha1": "015971d9ebfda64bc11ebc9e251704469fb467c0",
+      "size": 198755,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BetterAnimationsCollection-v8.0.1-1.20.1-Forge.jar"
+    },
+    {
+      "path": "mods/BetterEnd-20.0.17.jar",
+      "sha1": "3f8c972a522e3f26d8c0efd0e5b568a5867e9512",
+      "size": 97554921,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BetterEnd-20.0.17.jar"
+    },
+    {
+      "path": "mods/biggerendcities-1.20.1-1.0.0.jar",
+      "sha1": "6cf14e6e75172c1e1d10e7d5dcddc3278e4fd44f",
+      "size": 14192,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/biggerendcities-1.20.1-1.0.0.jar"
+    },
+    {
+      "path": "mods/BiomesOPlenty-1.20.1-18.0.0.592.jar",
+      "sha1": "15072eb39c35a3f845d4bb04690d4b7f1808a980",
+      "size": 21800460,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BiomesOPlenty-1.20.1-18.0.0.592.jar"
+    },
+    {
+      "path": "mods/blueprint-1.20.1-7.1.5.jar",
+      "sha1": "78d5ce605ee1c19396fa59c45f541b99e1086768",
+      "size": 1160817,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/blueprint-1.20.1-7.1.5.jar"
+    },
+    {
+      "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "sha1": "9df4908f606c6dc62a358b3e04e3fdedba59a12c",
+      "size": 343925,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Bookshelf-Forge-1.20.1-20.2.15.jar"
+    },
+    {
+      "path": "mods/BorderlessWindow-1.20-1.6.0.jar",
+      "sha1": "2dc2dca0371065bf384b6486827451da441b5471",
+      "size": 44027,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BorderlessWindow-1.20-1.6.0.jar"
+    },
+    {
+      "path": "mods/boss_checklist-forge-5.2.0.jar",
+      "sha1": "5f225a6a59f31b02a3c279c9b70b04320445653a",
+      "size": 877492,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/boss_checklist-forge-5.2.0.jar"
+    },
+    {
+      "path": "mods/Botania-1.20.1-456-FORGE.jar",
+      "sha1": "17e0cab4160e86f434cd137a60faeb2594ae4e15",
+      "size": 12226445,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Botania-1.20.1-456-FORGE.jar"
+    },
+    {
+      "path": "mods/BotanyPots-Forge-1.20.1-13.0.43.jar",
+      "sha1": "36d5c12071293df90a3599df6076b974e94b26d3",
+      "size": 1050211,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BotanyPots-Forge-1.20.1-13.0.43.jar"
+    },
+    {
+      "path": "mods/BotanyTrees-Forge-1.20.1-9.0.20.jar",
+      "sha1": "de22565d05cfb2b9995ae622055e592b5c8f0a9a",
+      "size": 261756,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/BotanyTrees-Forge-1.20.1-9.0.20.jar"
+    },
+    {
+      "path": "mods/buildinggadgets2-1.0.8.jar",
+      "sha1": "d06a806e8ca84a9e96a69c32da4b43226a51e0c9",
+      "size": 3833683,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/buildinggadgets2-1.0.8.jar"
+    },
+    {
+      "path": "mods/butchery-5.3.1-forge-1.20.1.jar",
+      "sha1": "6d13f93b8ca637c8c7c1132b95836f4fedea6b4f",
+      "size": 18734666,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/butchery-5.3.1-forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/camera-forge-1.20.1-1.0.20.jar",
+      "sha1": "299cc4fa41a12a247cc73024259247574bfa5d0e",
+      "size": 299726,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/camera-forge-1.20.1-1.0.20.jar"
+    },
+    {
+      "path": "mods/canary-mc1.20.1-0.3.3.jar",
+      "sha1": "898abd9e337ef1c677ce93f5589497a09c7e9850",
+      "size": 594191,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/canary-mc1.20.1-0.3.3.jar"
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
+      "sha1": "80582e413216eb014d83252b05c731a4a151fe9b",
+      "size": 724902,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/chat_heads-0.15.7-forge-1.20.jar"
+    },
+    {
+      "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
+      "sha1": "25ee2a0846059d8f21d28b94b7e0229b60cb5499",
+      "size": 15060263,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/chipped-forge-1.20.1-3.0.7.jar"
+    },
+    {
+      "path": "mods/citadel-2.6.3-1.20.1.jar",
+      "sha1": "fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316",
+      "size": 3185275,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/citadel-2.6.3-1.20.1.jar"
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+      "size": 1181413,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/cloth-config-11.1.136-forge.jar"
+    },
+    {
+      "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "sha1": "97cc669f68dbe812cb77cc3631339334fc28b877",
+      "size": 20299,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Clumps-forge-1.20.1-12.0.0.4.jar"
+    },
+    {
+      "path": "mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+      "sha1": "66c614b047414e3cfcd69ff7f001b7033c5813c6",
+      "size": 1473536,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar"
+    },
+    {
+      "path": "mods/colorwheel-forge-1.3.3-mc1.20.1.jar",
+      "sha1": "193a56b83ae4b8edb06443018d9f8c8fabc90f39",
+      "size": 1143108,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/colorwheel-forge-1.3.3-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/comforts-forge-6.4.0+1.20.1.jar",
+      "sha1": "e7b9fe89566bb1ee013e33745f22f309f679536e",
+      "size": 382083,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/comforts-forge-6.4.0.1.20.1.jar"
+    },
+    {
+      "path": "mods/compass-to-map-xaero-0.1.3-forge-1.20.1.jar",
+      "sha1": "fbd778c03c8454e588dcc724de1fed7516225082",
+      "size": 37684,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/compass-to-map-xaero-0.1.3-forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/connectedglass-1.1.14-forge-mc1.20.1.jar",
+      "sha1": "2f65edcf4faed33979d5dec81597b472abf17325",
+      "size": 873714,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/connectedglass-1.1.14-forge-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
+      "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd",
+      "size": 115280,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Controlling-forge-1.20.1-12.0.2.jar"
+    },
+    {
+      "path": "mods/cookingforblockheads-forge-1.20.1-16.0.17.jar",
+      "sha1": "5f218f5fff413936e54dcb4a48d892be9c5b3615",
+      "size": 842405,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/cookingforblockheads-forge-1.20.1-16.0.17.jar"
+    },
+    {
+      "path": "mods/copycats-3.0.10+mc.1.20.1-forge.jar",
+      "sha1": "939d4ca4ac42b93c05a5fb92e629fb8cff060dc9",
+      "size": 2003713,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/copycats-3.0.10.mc.1.20.1-forge.jar"
+    },
+    {
+      "path": "mods/create_bb-1.0.8-1.20.1.jar",
+      "sha1": "27c37c423a257cf0f59924b6a5562e5f6b0ddba7",
+      "size": 2640193,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create_bb-1.0.8-1.20.1.jar"
+    },
+    {
+      "path": "mods/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
+      "sha1": "0b086193c1df819730ca6c06d5de3c7a8ed3b4f3",
+      "size": 1499795,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar"
+    },
+    {
+      "path": "mods/create_connected-1.2.4-mc1.20.1-all.jar",
+      "sha1": "063c79dae9a12be3e6f1b5abee6e8b625b8b0f0d",
+      "size": 6791083,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create_connected-1.2.4-mc1.20.1-all.jar"
+    },
+    {
+      "path": "mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+      "sha1": "253b76be7c97bd658d709c0a7418b8bca43c1221",
+      "size": 503399,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+    },
+    {
+      "path": "mods/create_power_loader-2.0.3-mc1.20.1.jar",
+      "sha1": "6b638fb67730d8429ec64fb43e20ad651f2e49b6",
+      "size": 227962,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create_power_loader-2.0.3-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/create-1.20.1-6.0.8.jar",
+      "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9",
+      "size": 19170905,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/create-1.20.1-6.0.8.jar"
+    },
+    {
+      "path": "mods/createaddition-1.20.1-1.3.3.jar",
+      "sha1": "c7d464c451fdc2979bc29a67d7eec2a30858af12",
+      "size": 1577313,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/createaddition-1.20.1-1.3.3.jar"
+    },
+    {
+      "path": "mods/CreateDragonsPlus-1.11.9.jar",
+      "sha1": "cb249347ad15914619a81371b4cfa35f74f575ed",
+      "size": 988334,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/CreateDragonsPlus-1.11.9.jar"
+    },
+    {
+      "path": "mods/createoreexcavation-1.20-1.6.6.jar",
+      "sha1": "d9a7a2298bfe79ce9cdbaebf22e58454414105eb",
+      "size": 431227,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/createoreexcavation-1.20-1.6.6.jar"
+    },
+    {
+      "path": "mods/createrailwaysnavigator-0.10.1-beta-mc1.20.1-C6-forge.jar",
+      "sha1": "9cd0e226857d3bc7ea5ac164d49223b9c969e9a3",
+      "size": 4674179,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/createrailwaysnavigator-0.10.1-beta-mc1.20.1-C6-forge.jar"
+    },
+    {
+      "path": "mods/createthreadedtrains-forge-1.20.1-1.0.0.jar",
+      "sha1": "83e84cc50c85c94c187f9e2019ab43f2478fd4e0",
+      "size": 77230,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/createthreadedtrains-forge-1.20.1-1.0.0.jar"
+    },
+    {
+      "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+      "sha1": "1df289c0ac3ffb4b924eb73dc3d673af961479a8",
+      "size": 1144767,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/cristellib-1.1.6-forge.jar",
+      "sha1": "524ecf0f93f28be2f5db21d87dd81bdbc1a450e1",
+      "size": 431318,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/cristellib-1.1.6-forge.jar"
+    },
+    {
+      "path": "mods/Croptopia-1.20.1-FORGE-4.0.1.jar",
+      "sha1": "ddec955cea11a6d65b8bdc50951d11e0896353d6",
+      "size": 2155802,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Croptopia-1.20.1-FORGE-4.0.1.jar"
+    },
+    {
+      "path": "mods/culturaldelights-0.16.7.jar",
+      "sha1": "20288317274a146267a0cc8c19dcc8898cb71c0a",
+      "size": 267386,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/culturaldelights-0.16.7.jar"
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+      "size": 398066,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/curios-forge-5.14.1.1.20.1.jar"
+    },
+    {
+      "path": "mods/CutThrough-v8.0.2-1.20.1-Forge.jar",
+      "sha1": "47b151e9a38fa6052671cc74bb21ffd7a8494d41",
+      "size": 57764,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/CutThrough-v8.0.2-1.20.1-Forge.jar"
+    },
+    {
+      "path": "mods/decorative_blocks-forge-1.20.1-4.1.3.jar",
+      "sha1": "10263d3e99807662ff065edce0e470fe62e84b30",
+      "size": 573928,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/decorative_blocks-forge-1.20.1-4.1.3.jar"
+    },
+    {
+      "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
+      "sha1": "12f95fa85c62123140d1962702a97a3bb746bbf5",
+      "size": 17844266,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/deeperdarker-forge-1.20.1-1.3.3.jar"
+    },
+    {
+      "path": "mods/deltaboxlib-forge-2.2.0+1.20.1.jar",
+      "sha1": "8f5cd619b02eaccd936cc6a3e1e47fe558a728b7",
+      "size": 804529,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/deltaboxlib-forge-2.2.0.1.20.1.jar"
+    },
+    {
+      "path": "mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar",
+      "sha1": "3c3266729f531939a9aba47e28fe910875a78755",
+      "size": 182476,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/DiagonalFences-v8.1.5-1.20.1-Forge.jar"
+    },
+    {
+      "path": "mods/dragonlib-3.1.0-beta.2-mc1.20.1-forge.jar",
+      "sha1": "c0479c4e7a69414283387493b64bf5771949d2f1",
+      "size": 3454573,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/dragonlib-3.1.0-beta.2-mc1.20.1-forge.jar"
+    },
+    {
+      "path": "mods/DungeonsArise-1.20.x-2.1.58-release.jar",
+      "sha1": "30b4520e4fab40a6bb6153a2c72e34bcb721f0a5",
+      "size": 8762342,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/DungeonsArise-1.20.x-2.1.58-release.jar"
+    },
+    {
+      "path": "mods/easy_model_entities-forge-1.20.1-2.6.0.jar",
+      "sha1": "4c2af1cc2b0a91138b23592723eea47465dd3fdb",
+      "size": 756630,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/easy_model_entities-forge-1.20.1-2.6.0.jar"
+    },
+    {
+      "path": "mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar",
+      "sha1": "b18ca9d6c73b6cb8919fb6eda0dbf99a3184059b",
+      "size": 25441,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/easy_npc_bundle-forge-1.20.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/easy_npc_config_ui-forge-1.20.1-7.22.2.jar",
+      "sha1": "09de9143933cd9f9f6890081071560c4bad9411c",
+      "size": 993639,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/easy_npc_config_ui-forge-1.20.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/easy_npc-forge-1.20.1-7.22.2.jar",
+      "sha1": "39efe9e598d2df8e638dbf7f10cc5ea3e36e5bb1",
+      "size": 3106651,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/easy_npc-forge-1.20.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/eeriemusic-1.18.2-1.20.1-1.6.jar",
+      "sha1": "3be6fbd71163363725039d8b8059234bbd2711e4",
+      "size": 209014747,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/eeriemusic-1.18.2-1.20.1-1.6.jar"
+    },
+    {
+      "path": "mods/effortlessbuilding-1.20.1-3.11.jar",
+      "sha1": "8009529f3c3baf1db92049dfffd81ba5813bf829",
+      "size": 2326090,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/effortlessbuilding-1.20.1-3.11.jar"
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+      "size": 1320675,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/embeddium-0.3.31.mc1.20.1.jar"
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "sha1": "fcff067375cfe917cbf235218f49ceb58e598a5c",
+      "size": 680255,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar"
+    },
+    {
+      "path": "mods/endergetic-1.20.1-5.0.1.jar",
+      "sha1": "6b555cbb2582c2580a9ac646abd5da2b4449837c",
+      "size": 15611923,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/endergetic-1.20.1-5.0.1.jar"
+    },
+    {
+      "path": "mods/endermanoverhaul-forge-1.20.1-1.0.4.jar",
+      "sha1": "636a2b20a5973fcb80016370865cb4251e029b6a",
+      "size": 1208062,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/endermanoverhaul-forge-1.20.1-1.0.4.jar"
+    },
+    {
+      "path": "mods/EnderStorage-1.20.1-2.11.0.188-universal.jar",
+      "sha1": "19a4935881634bdb98aad4aba6e548b13ffaded7",
+      "size": 246017,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/EnderStorage-1.20.1-2.11.0.188-universal.jar"
+    },
+    {
+      "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
+      "sha1": "b4df41de8439e834a493fe59842709ef33ecfa82",
+      "size": 889634,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/endrem_forge-5.3.3-R-1.20.1.jar"
+    },
+    {
+      "path": "mods/ends_delight-2.6.1+forge.1.20.1.jar",
+      "sha1": "92158881934f91b125a8d4699eb9e33317fc485b",
+      "size": 264014,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ends_delight-2.6.1.forge.1.20.1.jar"
+    },
+    {
+      "path": "mods/enhanced_boss_bars-1.1.3-1.20.1-forge.jar",
+      "sha1": "a25717a059a57198095a967b7c690226602899d4",
+      "size": 252069,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/enhanced_boss_bars-1.1.3-1.20.1-forge.jar"
+    },
+    {
+      "path": "mods/entityculling-forge-1.12.3-mc1.20.1.jar",
+      "sha1": "07642eb0a0ad168c1299bf33ca41a8f044d9f42e",
+      "size": 1532642,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/entityculling-forge-1.12.3-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/EpheroLib-1.20.1-FORGE-1.2.0.jar",
+      "sha1": "1eca21b906d38321bf60919dd3b12d160e5e6935",
+      "size": 756864,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/EpheroLib-1.20.1-FORGE-1.2.0.jar"
+    },
+    {
+      "path": "mods/escalated-1.2.1-create.6.0.8-mc.1.20.1-forge.jar",
+      "sha1": "0e371200b2c77d21aec10f646ce6533a7d94c221",
+      "size": 701829,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/escalated-1.2.1-create.6.0.8-mc.1.20.1-forge.jar"
+    },
+    {
+      "path": "mods/exposure-forge-1.20.1-1.9.24.jar",
+      "sha1": "5af123b2ac6e553d7fbd13491487b8e35a9b621d",
+      "size": 2249680,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/exposure-forge-1.20.1-1.9.24.jar"
+    },
+    {
+      "path": "mods/ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
+      "sha1": "025499c74e1e9305fa931b44c3832f43b1925ec7",
+      "size": 270331,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ExtremeSoundMuffler-3.51-forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/fairylights-7.0.0-1.20.1.jar",
+      "sha1": "7b392b908492be1dbfc84b72ae6445db8bb891dd",
+      "size": 821317,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/fairylights-7.0.0-1.20.1.jar"
+    },
+    {
+      "path": "mods/fancytabsections-6.3-FORGE-1.20.1.jar",
+      "sha1": "ba57a228b4dc4b0cb1d52d801dd9092de9bfc96d",
+      "size": 92087,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/fancytabsections-6.3-FORGE-1.20.1.jar"
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+      "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+      "size": 3311051,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/FarmersDelight-1.20.1-1.3.4.jar"
+    },
+    {
+      "path": "mods/farmersrespite-1.20.1-2.1.2.jar",
+      "sha1": "9ae5bc246cb1a8f3573ab685a4e9ddfaf869e2de",
+      "size": 537307,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/farmersrespite-1.20.1-2.1.2.jar"
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+      "size": 123034,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ferritecore-6.0.1-forge.jar"
+    },
+    {
+      "path": "mods/firstperson-forge-2.7.3-mc1.20.1.jar",
+      "sha1": "229a85332b026a027e960919a263742f1eafbbc2",
+      "size": 1726107,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/firstperson-forge-2.7.3-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/Forgematica-0.1.13-mc1.20.1.jar",
+      "sha1": "d235d2ac0ce0143425d4d1e3d9a32d32fc994a93",
+      "size": 997501,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Forgematica-0.1.13-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/ForgematicaPrinter-0.1.0+mc1.20.1.jar",
+      "sha1": "068765fc2bad038ff306e955c61f145d7cc6681b",
+      "size": 111373,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ForgematicaPrinter-0.1.0.mc1.20.1.jar"
+    },
+    {
+      "path": "mods/friendsandfoes-forge-5.0.7-mc1.20.1.jar",
+      "sha1": "52a8a908fd73e37a3e998d3a7c5653cef40e41ee",
+      "size": 5492859,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/friendsandfoes-forge-5.0.7-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/ftb-chunks-forge-2001.3.8.jar",
+      "sha1": "ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687",
+      "size": 1159043,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ftb-chunks-forge-2001.3.8.jar"
+    },
+    {
+      "path": "mods/ftb-library-forge-2001.2.13.jar",
+      "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+      "size": 780558,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ftb-library-forge-2001.2.13.jar"
+    },
+    {
+      "path": "mods/ftb-quests-forge-2001.4.22.jar",
+      "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+      "size": 1255469,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ftb-quests-forge-2001.4.22.jar"
+    },
+    {
+      "path": "mods/ftb-ranks-forge-2001.1.7.jar",
+      "sha1": "1ef101b4c5991cc239d9b56a95500e3b404228f7",
+      "size": 87362,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ftb-ranks-forge-2001.1.7.jar"
+    },
+    {
+      "path": "mods/ftb-teams-forge-2001.3.2.jar",
+      "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+      "size": 252579,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ftb-teams-forge-2001.3.2.jar"
+    },
+    {
+      "path": "mods/functionalstorage-1.20.1-1.2.10.jar",
+      "sha1": "0356c36144adccf2fb33fae12135ce65f9ba52ee",
+      "size": 653393,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/functionalstorage-1.20.1-1.2.10.jar"
+    },
+    {
+      "path": "mods/fusion-1.3.17-forge-mc1.20.1.jar",
+      "sha1": "b39e99583d30acf9fabf72b74915c052094ff3ad",
+      "size": 1158543,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/fusion-1.3.17-forge-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+      "size": 1045192,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/geckolib-forge-1.20.1-4.8.6.jar"
+    },
+    {
+      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "sha1": "1a0aaf7c33b9acb26bf75899a43e8941cac1f6e7",
+      "size": 87550,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/GlitchCore-forge-1.20.1-0.0.1.1.jar"
+    },
+    {
+      "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+      "sha1": "f1b9a009529134c736c59d6d192d53a4a25e5e5f",
+      "size": 7111059,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/handcrafted-forge-1.20.1-3.0.6.jar"
+    },
+    {
+      "path": "mods/hearth_and_home-forge-1.20.1-2.0.1.jar",
+      "sha1": "3e00794b64f7bc49efa36f903d55fa685429070d",
+      "size": 1184224,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/hearth_and_home-forge-1.20.1-2.0.1.jar"
+    },
+    {
+      "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
+      "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b",
+      "size": 134551,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Iceberg-1.20.1-forge-1.1.25.jar"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2",
+      "size": 532063,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ImmediatelyFast-Forge-1.5.5.1.20.4.jar"
+    },
+    {
+      "path": "mods/immersive_furniture-forge-0.5.0-1.20.1.jar",
+      "sha1": "c4755a74bac4fe75d500a0a265cc6365e2c5399a",
+      "size": 1069985,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/immersive_furniture-forge-0.5.0-1.20.1.jar"
+    },
+    {
+      "path": "mods/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+      "sha1": "b6e403e0e5be1802268be366ad1a7791f07fb793",
+      "size": 12129396,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/ImmersiveEngineering-1.20.1-10.2.0-183.jar"
+    },
+    {
+      "path": "mods/insanelib-1.23.4.6.jar",
+      "sha1": "cca086a7ff34c4ffadb3caf3e825acb87f7e7322",
+      "size": 369931,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/insanelib-1.23.4.6.jar"
+    },
+    {
+      "path": "mods/inventorysorter-1.20.1-23.0.11.jar",
+      "sha1": "fe77bda0f98df034f00ecdcb9537b31bf3800477",
+      "size": 54267,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/inventorysorter-1.20.1-23.0.11.jar"
+    },
+    {
+      "path": "mods/irons_lib-1.20.1-2.4.0.jar",
+      "sha1": "30f90c83ac5a2c0f1ccc9a11666a1d5469b524c0",
+      "size": 1152936,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/irons_lib-1.20.1-2.4.0.jar"
+    },
+    {
+      "path": "mods/irons_spellbooks-1.20.1-3.16.4.jar",
+      "sha1": "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed",
+      "size": 15553271,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/irons_spellbooks-1.20.1-3.16.4.jar"
+    },
+    {
+      "path": "mods/item-filters-forge-2001.1.0-build.59.jar",
+      "sha1": "55a7f032c59489eca96069a7841601de2ff97590",
+      "size": 110191,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/item-filters-forge-2001.1.0-build.59.jar"
+    },
+    {
+      "path": "mods/itemzoom-1.20.1-2.9.0.jar",
+      "sha1": "9e10fd943727c916329b9c6e35998b72eeddcb15",
+      "size": 26272,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/itemzoom-1.20.1-2.9.0.jar"
+    },
+    {
+      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384",
+      "size": 553487,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Jade-1.20.1-Forge-11.13.3.jar"
+    },
+    {
+      "path": "mods/jamlib-forge-1.3.6+1.20.1-patch.1.jar",
+      "sha1": "1d376bf7e9e516869fac7f58ec5ac1dd48830f0c",
+      "size": 191607,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/jamlib-forge-1.3.6.1.20.1-patch.1.jar"
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+      "size": 6629966,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/jei-1.20.1-forge-15.75.0.244.jar"
+    },
+    {
+      "path": "mods/JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "sha1": "2747c58f439c37a01139d35cab59ca1a54114009",
+      "size": 276231,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/JustEnoughResources-1.20.1-1.4.0.247.jar"
+    },
+    {
+      "path": "mods/kotlinforforge-4.13.0-all.jar",
+      "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+      "size": 8131545,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/kotlinforforge-4.13.0-all.jar"
+    },
+    {
+      "path": "mods/L_Enders_Cataclysm-3.31.jar",
+      "sha1": "4f1165cb39521292e826b471b4808bb89f0f4f3f",
+      "size": 73916104,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/L_Enders_Cataclysm-3.31.jar"
+    },
+    {
+      "path": "mods/lava_n_stones-0.1.1-1.20.1.jar",
+      "sha1": "d8d84e713b14a2fa8894b382b0dddf0ee84d49c2",
+      "size": 14194,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/lava_n_stones-0.1.1-1.20.1.jar"
+    },
+    {
+      "path": "mods/letsdo-API-forge-1.2.15-forge.jar",
+      "sha1": "a261043a45097d861a13a63ebdbb0ca350e06a63",
+      "size": 1440591,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-API-forge-1.2.15-forge.jar"
+    },
+    {
+      "path": "mods/letsdo-bakery-forge-1.1.15.jar",
+      "sha1": "c5cd44088089fca03f3291b851dcb0d00018fecb",
+      "size": 1539376,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-bakery-forge-1.1.15.jar"
+    },
+    {
+      "path": "mods/letsdo-bakery-forge-2.0.6.jar",
+      "sha1": "75f35ba47c07d4af5b8b4e05fcffb74fc1583685",
+      "size": 1222186,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-bakery-forge-2.0.6.jar"
+    },
+    {
+      "path": "mods/letsdo-brewery-forge-1.1.9.jar",
+      "sha1": "50e5181e734dcfc599aa0eaac376ff4e312f63c2",
+      "size": 2228646,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-brewery-forge-1.1.9.jar"
+    },
+    {
+      "path": "mods/letsdo-farm_and_charm-forge-1.0.14.jar",
+      "sha1": "4db017c18fff8356e1aa5f0e9c683f1af30bec2b",
+      "size": 2328624,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-farm_and_charm-forge-1.0.14.jar"
+    },
+    {
+      "path": "mods/letsdo-vinery-forge-1.4.41.jar",
+      "sha1": "68ed3fa9524bef601064f49f60a30423db2f8fdc",
+      "size": 2041283,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/letsdo-vinery-forge-1.4.41.jar"
+    },
+    {
+      "path": "mods/libtooltips-2.3.2-FORGE-1.20.1.jar",
+      "sha1": "446c8e26b37c6d6151bf5f21dd2bca7bf53a216b",
+      "size": 82621,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/libtooltips-2.3.2-FORGE-1.20.1.jar"
+    },
+    {
+      "path": "mods/lionfishapi-3.0.jar",
+      "sha1": "79d0404f87fa066480b18c844c1e0b1c5f5475f9",
+      "size": 101931,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/lionfishapi-3.0.jar"
+    },
+    {
+      "path": "mods/lootr-forge-1.20-0.7.35.94.jar",
+      "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+      "size": 463485,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/lootr-forge-1.20-0.7.35.94.jar"
+    },
+    {
+      "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
+      "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244",
+      "size": 521709,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/MaFgLib-0.1.14-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/MagnumTorch-v8.0.2-1.20.1-Forge.jar",
+      "sha1": "bc5bf29c5a27ad90619a0ae6f67d9004765d4c25",
+      "size": 90965,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/MagnumTorch-v8.0.2-1.20.1-Forge.jar"
+    },
+    {
+      "path": "mods/matowos_invisible_armor-1.7.1+1.20-1.20.1-forge.jar",
+      "sha1": "b1b3753ddc1f68c9c67807974953bf52e21b30cb",
+      "size": 364565,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/matowos_invisible_armor-1.7.1.1.20-1.20.1-forge.jar"
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.20.1forge.jar",
+      "sha1": "d24bc6e1ba7f04e058db019ae5ca3d10edd9510a",
+      "size": 708634,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/mcw-mcwfences-1.2.1-mc1.20.1forge.jar"
+    },
+    {
+      "path": "mods/mezz_config-1.20.1-forge-0.7.3.jar",
+      "sha1": "343f826f385ba3b2cddf77a4ecff964dc142fc9b",
+      "size": 387068,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/mezz_config-1.20.1-forge-0.7.3.jar"
+    },
+    {
+      "path": "mods/miners_delight-1.20.1-1.4.5-backport.jar",
+      "sha1": "638438679800711939e7a8029ae3d5340f8c17bd",
+      "size": 548776,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/miners_delight-1.20.1-1.4.5-backport.jar"
+    },
+    {
+      "path": "mods/modded-votifier-forge-mc1.20.1-1.0.3.jar",
+      "sha1": "644d93298c489c8ca2b9a57d0670f90526993896",
+      "size": 16586,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/modded-votifier-forge-mc1.20.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/modernfix-forge-5.28.9-mc1.20.1.jar",
+      "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
+      "size": 1045690,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/modernfix-forge-5.28.9-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/moderntrainparts-0.2.5-forge-mc1.20.1-cr6.0.8.jar",
+      "sha1": "cd0325c22c6e54e1c35f5f638fe77ab6d8f05a3b",
+      "size": 1716327,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/moderntrainparts-0.2.5-forge-mc1.20.1-cr6.0.8.jar"
+    },
+    {
+      "path": "mods/MoogsEndStructures-universal-1.20-2.2.0.jar",
+      "sha1": "f34f71768bf7fa8ab48904f1d7710d643e73e635",
+      "size": 2326634,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/MoogsEndStructures-universal-1.20-2.2.0.jar"
+    },
+    {
+      "path": "mods/MoogsStructureLib-forge-1.20-4.1.0.jar",
+      "sha1": "c121ee7fcb34d072bdd021f0534a15c17269b882",
+      "size": 1189836,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/MoogsStructureLib-forge-1.20-4.1.0.jar"
+    },
+    {
+      "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+      "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc",
+      "size": 1423451,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/moonlight-1.20-2.16.39-forge.jar"
+    },
+    {
+      "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+      "size": 76237,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+    },
+    {
+      "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
+      "sha1": "e0ddee72643c92f2b4754fa4d24c16d79eba343a",
+      "size": 3793857,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/naturalist-5.0pre2.forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+      "size": 227495,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/NaturesCompass-1.20.1-1.12.0-forge.jar"
+    },
+    {
+      "path": "mods/nethersdelight-1.20.1-4.0.jar",
+      "sha1": "c6da9c681bf2ec1d7b3e96db739c2b1113f6b838",
+      "size": 366047,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/nethersdelight-1.20.1-4.0.jar"
+    },
+    {
+      "path": "mods/not_enough_glyphs-1.20.1-3.2.1.1.jar",
+      "sha1": "208bac55822f07c348c7848c57c867ec54aa02e5",
+      "size": 284404,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/not_enough_glyphs-1.20.1-3.2.1.1.jar"
+    },
+    {
+      "path": "mods/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+      "sha1": "2fbb5816449fa3762d9e0f47801f6e147201d257",
+      "size": 1877968,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/notenoughanimations-forge-1.12.8-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "size": 2851119,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/oculus-mc1.20.1-1.8.0.jar"
+    },
+    {
+      "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+      "size": 188661,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+    },
+    {
+      "path": "mods/palegardenbackport-forge-2.0.3+1.20.1.jar",
+      "sha1": "bb216158fb0a671f2e6eb2ddf71818407ff2b732",
+      "size": 2367640,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/palegardenbackport-forge-2.0.3.1.20.1.jar"
+    },
+    {
+      "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+      "sha1": "d4614507d6e4c7cb464bba5eca891978272062ef",
+      "size": 642732,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Patchouli-1.20.1-85-FORGE.jar"
+    },
+    {
+      "path": "mods/Ping-Wheel-1.12.1-forge-1.20.1.jar",
+      "sha1": "54a5964c89ed073a2856d22799ceb174febd9329",
+      "size": 157314,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Ping-Wheel-1.12.1-forge-1.20.1.jar"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+      "size": 181437,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/player-animation-lib-forge-1.0.2-rc1.1.20.jar"
+    },
+    {
+      "path": "mods/polymorph-forge-0.49.11+1.20.1.jar",
+      "sha1": "4f464a183a2df82978c3f6cf55e714bde694af68",
+      "size": 301935,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/polymorph-forge-0.49.11.1.20.1.jar"
+    },
+    {
+      "path": "mods/progressivebosses-4.3.12.jar",
+      "sha1": "5ec938a9e975ec49ae461d6ca1dd6e798a1d0dbc",
+      "size": 1023364,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/progressivebosses-4.3.12.jar"
+    },
+    {
+      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+      "size": 1790007,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+    },
+    {
+      "path": "mods/pylons-1.20.1-4.3.0.jar",
+      "sha1": "395374a58a223cdcca0bfc83cc0d84230614eb06",
+      "size": 145274,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/pylons-1.20.1-4.3.0.jar"
+    },
+    {
+      "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "sha1": "597d40920dcc935f963842c817dcc4901862ab14",
+      "size": 136923,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/resourcefulconfig-forge-1.20.1-2.1.3.jar"
+    },
+    {
+      "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+      "size": 432753,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/resourcefullib-forge-1.20.1-2.1.29.jar"
+    },
+    {
+      "path": "mods/rightclickharvest-forge-4.7.2-1.20.1.jar",
+      "sha1": "df3a22916b37a8c641f39cc1d778d67f18ea8359",
+      "size": 288846,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/rightclickharvest-forge-4.7.2-1.20.1.jar"
+    },
+    {
+      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+      "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
+      "size": 77732,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Searchables-forge-1.20.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/selling_bin-2.0-FORGE-1.20.1.jar",
+      "sha1": "ad31031ea3b4570207e1f74a6c00a5779fa48bf8",
+      "size": 3655840,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/selling_bin-2.0-FORGE-1.20.1.jar"
+    },
+    {
+      "path": "mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
+      "sha1": "e553c2a50dc08d7b8b2aee6da1db0dc156fe961a",
+      "size": 160885,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/SereneSeasons-forge-1.20.1-9.1.0.3.jar"
+    },
+    {
+      "path": "mods/sliceanddice-forge-3.6.0.jar",
+      "sha1": "a4e47dbf4382ebe092b6c2cb71919e412b456d84",
+      "size": 588268,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/sliceanddice-forge-3.6.0.jar"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
+      "sha1": "8ad83514cd77e5b7531adbef8882df172ed3e19b",
+      "size": 1350454,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/sophisticatedbackpacks-1.20.1-3.26.26.2283.jar"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.20.1-1.5.47.2523.jar",
+      "sha1": "2c3febca1b152c49f842c4ee4a4be33f9afd3e83",
+      "size": 1811716,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/sophisticatedcore-1.20.1-1.5.47.2523.jar"
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.20.1-1.5.28.2262.jar",
+      "sha1": "fdbe9ed16963d62185aec44ad76389a4295eb200",
+      "size": 2124594,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/sophisticatedstorage-1.20.1-1.5.28.2262.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha1": "aef2c02392624f0a12475ada809366b12ac9ec52",
+      "size": 206984,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+    },
+    {
+      "path": "mods/starcatcher-3.3.10-FORGE-1.20.1.jar",
+      "sha1": "bbb9a7154bcdf65d57d52ed17e9c44e2fdd9f105",
+      "size": 6896692,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/starcatcher-3.3.10-FORGE-1.20.1.jar"
+    },
+    {
+      "path": "mods/Steam_Rails-1.7.4-forge-mc1.20.1.jar",
+      "sha1": "7852606824f98e35c4d2466aac09c8b7a13a4947",
+      "size": 17058058,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Steam_Rails-1.7.4-forge-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/streamstatus-1.0.0.jar",
+      "sha1": "cac95d167865337f0b2bbdeb5366aae582ab822a",
+      "size": 4021,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/streamstatus-1.0.0.jar"
+    },
+    {
+      "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+      "sha1": "f80f9eed728966adcfbcc848633e789645057281",
+      "size": 206584,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+      "sha1": "e2218c2f3381f395149f40a72aa8598a3c6f70e6",
+      "size": 783485,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
+      "sha1": "cca362c149570e3926aac82be199d66aaf94928a",
+      "size": 13687393,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/supplementaries-1.20-3.1.45-forge.jar"
+    },
+    {
+      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "sha1": "3bd99fb59e8b06b04e78b5153790c1e08b2be5dc",
+      "size": 107532,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
+    },
+    {
+      "path": "mods/TheOuterEnd-1.0.13.jar",
+      "sha1": "dfcc5902c0003c97b88467ab45263f1cacd18e0e",
+      "size": 14375300,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/TheOuterEnd-1.0.13.jar"
+    },
+    {
+      "path": "mods/titanium-1.20.1-3.8.37.jar",
+      "sha1": "eaf9d82e05d42c507b60e68e6d4622b5afeef392",
+      "size": 622121,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/titanium-1.20.1-3.8.37.jar"
+    },
+    {
+      "path": "mods/tombstone-1.20.1-9.1.5.jar",
+      "sha1": "0d9cb76b6162c672a7aca40771e5749a97ebb451",
+      "size": 2560746,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/tombstone-1.20.1-9.1.5.jar"
+    },
+    {
+      "path": "mods/toms_storage-1.20-1.7.1.jar",
+      "sha1": "8b70aed9e35ad78fdc2f9fcb94a29dc64ba8d757",
+      "size": 520148,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/toms_storage-1.20-1.7.1.jar"
+    },
+    {
+      "path": "mods/Towns-and-Towers-1.12-Fabric+Forge.jar",
+      "sha1": "5a28ec56457cf1bf154e993cf73dba0428a7921b",
+      "size": 2864275,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/Towns-and-Towers-1.12-Fabric.Forge.jar"
+    },
+    {
+      "path": "mods/trade-cycling-forge-1.20.1-1.0.18.jar",
+      "sha1": "fbe3dfba11bd9e1c73b673f252c7d4f5cececa06",
+      "size": 84453,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/trade-cycling-forge-1.20.1-1.0.18.jar"
+    },
+    {
+      "path": "mods/trashcans-1.1.2-forge-mc1.20.4.jar",
+      "sha1": "a190dea5b210b57ee86aed487c20e83c27a0717e",
+      "size": 169011,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/trashcans-1.1.2-forge-mc1.20.4.jar"
+    },
+    {
+      "path": "mods/trashslot-forge-1.20.1-15.1.5.jar",
+      "sha1": "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e",
+      "size": 117983,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/trashslot-forge-1.20.1-15.1.5.jar"
+    },
+    {
+      "path": "mods/TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+      "sha1": "ac5a20b5a2fd9ed7d6e9a0c033f53307947e5f3f",
+      "size": 517225,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/TreeChop-1.20.1-forge-0.19.0-fixed.jar"
+    },
+    {
+      "path": "mods/turbospawncommand-0.3-1.20.1.jar",
+      "sha1": "07e16020e3c7d7906baea1941bef6f1d24d0685a",
+      "size": 8001,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/turbospawncommand-0.3-1.20.1.jar"
+    },
+    {
+      "path": "mods/twilight_spellbooks-1.2.0.jar",
+      "sha1": "a0a63721069027f4cc84239c43009c48f961f4cd",
+      "size": 139754,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/twilight_spellbooks-1.2.0.jar"
+    },
+    {
+      "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+      "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+      "size": 23332091,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/twilightforest-1.20.1-4.3.2508-universal.jar"
+    },
+    {
+      "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+      "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+      "size": 4923439,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/voicechat-forge-1.20.1-2.6.22.jar"
+    },
+    {
+      "path": "mods/watermedia-2.1.37.jar",
+      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
+      "size": 37046674,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/watermedia-2.1.37.jar"
+    },
+    {
+      "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+      "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
+      "size": 536782,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/waystones-forge-1.20.1-14.1.21.jar"
+    },
+    {
+      "path": "mods/WunderLib-20.0.1.jar",
+      "sha1": "6a46259eb5cbf8d37697a20dfe7238ed180e4602",
+      "size": 227846,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/WunderLib-20.0.1.jar"
+    },
+    {
+      "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+      "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+      "size": 2196194,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/xaerominimap-forge-1.20.1-26.6.0.jar"
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+      "size": 1429424,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+    },
+    {
+      "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+      "sha1": "af584b690f5646c6032002b58abc4591beed3833",
+      "size": 370524,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/YungsApi-1.20-Forge-4.0.6.jar"
+    },
+    {
+      "path": "mods/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "sha1": "31b386b2dbaa4933e0a10ccdfb25f56da16931a6",
+      "size": 918012,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+      "sha1": "67a9e1c2ff126ab54cea8e0709d178915243039e",
+      "size": 792381,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "path": "mods/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+      "sha1": "4e7bf109981593061b8100bc8bf23e1c9bbcbb76",
+      "size": 387111,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/YungsBetterEndIsland-1.20-Forge-2.0.6.jar"
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+      "sha1": "e2cbc574807a994bb9610184eb4bbfe29a6c0774",
+      "size": 492998,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "path": "resourcepacks/Christmas GUI [1.20.1].zip",
+      "sha1": "1207e560345e4ea0345800cdbd4876266f5a90f6",
+      "size": 3869035,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/resourcepacks/Christmas%20GUI%20%5B1.20.1%5D.zip"
+    },
+    {
+      "path": "resourcepacks/Faithful 32x - 1.20.1.zip",
+      "sha1": "7084d82b48844f7c1b625e157463c4d7b87a82d3",
+      "size": 11088963,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/resourcepacks/Faithful%2032x%20-%201.20.1.zip"
+    },
+    {
+      "path": "resourcepacks/Stay_True_1.20.zip",
+      "sha1": "e62cef3d46234f8e2b04d5d01c870a6f41f9ae79",
+      "size": 2139266,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/resourcepacks/Stay_True_1.20.zip"
+    },
+    {
+      "path": "shaderpacks/BSL_v8.4.zip",
+      "sha1": "ee9a262f6f284e581dd946644704d299d1f735d5",
+      "size": 1105442,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/BSL_v8.4.zip"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.8.1.zip",
+      "sha1": "5a021081f0178ed91dd911194071465ab0a4348b",
+      "size": 546925,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/ComplementaryReimagined_r5.8.1.zip"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.8.1.zip",
+      "sha1": "af656a33be2cbd217ea08986ad2cdd76f6bbfe1c",
+      "size": 546928,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/ComplementaryUnbound_r5.8.1.zip"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.5c.zip",
+      "sha1": "57dfa2eb8b3f9c2e4963f6b77a3cedb0e846dc5d",
+      "size": 398840,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/MakeUp-UltraFast-9.5c.zip"
+    },
+    {
+      "path": "shaderpacks/photon_v1.3b.zip",
+      "sha1": "d975d25c9686de5f10e8b86c8518613cdf3f040a",
+      "size": 3800987,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/photon_v1.3b.zip"
+    },
+    {
+      "path": "shaderpacks/photon_v1.3b.zip.txt",
+      "sha1": "10d5105cf76aa079875a2bc5aa22657d7fb49ab8",
+      "size": 144,
+      "url": "https://Redgiii.github.io/moroland-pack/pack/shaderpacks/photon_v1.3b.zip.txt"
+    }
+  ]
+}
