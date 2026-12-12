@@ -1,0 +1,67 @@
+{
+  "actus": [
+    {
+      "titre": "Moroland S2 v2.6 est disponible",
+      "date": "2026-12-11",
+      "categorie": "Mise à jour",
+      "resume": "La nouvelle version du modpack a été approuvée par CurseForge : vous pouvez faire la mise à jour et rejoindre le serveur.",
+      "texte": "Bonjour à tous,\n\nLa nouvelle version du modpack a été approuvée par CurseForge. Vous pouvez dès maintenant faire la mise à jour et rejoindre le serveur.\n\nSI VOUS JOUEZ AVEC CURSEFORGE\n1. Avant tout, sauvegardez votre carte : profil Moroland S2, menu ⋮ puis Open Folder, et copiez le dossier « xaero » ailleurs (sur le Bureau par exemple). Il contient votre carte explorée et vos waypoints.\n2. Ouvrez le profil Moroland S2, allez dans la catégorie Versions et installez la version v2.6.\n3. Passez Java en version 21 : menu ⋮, Profile Options, Java Version, Java 21. Sans cela, le jeu ne démarrera pas.\n4. Lancez le jeu et connectez-vous au serveur.\n\nSi votre carte apparaît vide après la mise à jour, fermez le jeu et recollez le dossier « xaero » à sa place.\n\nEn cas de problème au lancement, envoyez votre fichier latest.log (dossier logs du modpack).\n\nMerci pour votre patience et bon jeu à tous.",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "Mise à jour du modpack : nouveaux ajouts",
+      "date": "2026-12-10",
+      "categorie": "Mise à jour",
+      "resume": "Create: Central Kitchen, Farm & Charm, Bakery 2.0, Clumps, Enhanced Boss Bars et 51 mods mis à jour.",
+      "texte": "Bonjour à tous,\n\nLe serveur a été mis à jour. Une sauvegarde complète de la map a été réalisée avant l'intervention.\n\nNOUVEAUX AJOUTS\n• Create: Central Kitchen : automatisation de la cuisine Farmer's Delight et de ses extensions avec Create.\n• Let's Do: Farm & Charm : nouveaux outils et équipements agricoles, silo, engrais et alimentation des animaux.\n• Let's Do: Bakery passe en version 2.0, compatible avec Farm & Charm.\n• Clumps : regroupe les orbes d'expérience pour réduire le lag autour des fermes.\n• Enhanced Boss Bars : barres de vie des boss améliorées.\n\nMODS MIS À JOUR (51)\n\nCreate et extensions : Create Connected, Copycats+, Create Dragons Plus, Create Ore Excavation, Create Railways Navigator, Steam 'n' Rails.\n\nContenu et gameplay : Botania, Iron's Spells 'n Spellbooks, Butchery, Friends & Foes, BetterEnd, Moog's End Structures, End's Delight, Cooking for Blockheads, Supplementaries, Starcatcher, Exposure, Immersive Furniture, Waystones, Corail Tombstone, Trash Cans, RightClickHarvest, Easy NPC (3 modules).\n\nStockage : Sophisticated Backpacks, Sophisticated Storage, Sophisticated Core.\n\nInterface et confort : Just Enough Items, Xaero's Minimap, Xaero's World Map, Compass to Map, Polymorph, Colorwheel, First-person Model, Not Enough Animations, AmbientSounds.\n\nPerformances : ModernFix, Entity Culling.\n\nBibliothèques : Balm, BCLib, Blueprint, CreativeCore, DragonLib, Fusion, GeckoLib, Iron's Lib, Kotlin for Forge, Moog's Structure Lib, Moonlight Lib, Puzzles Lib, SuperMartijn642's Core Lib, Titanium.",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "Saisons raccourcies et End réinitialisé",
+      "date": "2026-11-30",
+      "categorie": "Mise à jour",
+      "resume": "La neige dure désormais 8 jours Minecraft au lieu de 24, et l'End repart sur une génération propre.",
+      "texte": "SAISONS\nBeaucoup d'entre vous trouvaient la neige trop longue : elle recouvrait le sol et empêchait de construire.\n• Avant : la neige durait 24 jours Minecraft, soit environ 8 heures de jeu.\n• Maintenant : elle dure 8 jours Minecraft, soit environ 2 h 40.\nLa neige ne tombe plus qu'au milieu de l'hiver dans les régions tempérées. L'hiver reste affiché aussi longtemps au calendrier, et les biomes froids restent enneigés.\n\nEND\n• Le mod Nullscape a été désactivé : il entrait vraisemblablement en conflit avec BetterEnd et provoquait des superpositions de biomes.\n• L'End a été entièrement réinitialisé afin de repartir sur une génération propre. Les anciennes constructions et les coffres de l'End ne sont plus présents.\n• Une pré-génération de la zone est lancée. Quelques ralentissements sont possibles pendant l'opération.\n\nMerci de nous signaler tout problème.",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "L'Acte VII est là",
+      "date": "2026-11-15",
+      "categorie": "Mise à jour",
+      "resume": "Ajout de l'Acte VII, correction de certaines quêtes et deux mods supplémentaires.",
+      "texte": "La mise à jour du serveur est faite : ajout de l'Acte VII, correction de certaines quêtes et ajout de deux mods supplémentaires.\n\nN'hésitez pas à installer la nouvelle version du modpack.",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "Merci à tous pour le Fallen Kingdom !",
+      "date": "2026-11-14",
+      "categorie": "Événement",
+      "resume": "L'événement est terminé et il s'est super bien passé. Merci à tous les participants !",
+      "texte": "L'event est terminé et il s'est super bien passé ! J'espère que vous vous êtes bien amusés et que vous avez pu découvrir de nouvelles personnes au fil de la partie. C'était vraiment ça, l'idée derrière cet événement.\n\nMerci à tous les participants d'avoir bloqué 1h30 de votre temps pour jouer. Sans vous, il n'y aurait pas d'event !\n\nUn grand merci à JonathanG, qui a configuré une grande partie du plugin et qui a proposé le Fallen Kingdom au serveur. Sans lui, cet event n'aurait pas existé !\n\nMerci aussi à Cala, notre spectatrice, qui a pu suivre les deux équipes et nous donner plein d'informations utiles pour le bon déroulement de la partie et des équipes. Super travail !\n\nCONCERNANT LES BUGS\nIl y en a eu plusieurs sur le plugin, et c'est normal : c'était la première fois qu'on testait un event comme ça, développé par nous à partir de la base de Jonathan. Merci pour votre patience ! Tous les bugs relevés ont été notés. Si on refait un Fallen Kingdom, on les corrigera et on fera davantage de tests avant de lancer.\n\nET LA SUITE ?\nPour le prochain event sur le serveur, on essaiera de proposer quelque chose qui n'est pas du PvP. Certaines idées sont déjà venues de la communauté, merci à vous ! N'hésitez pas à en proposer d'autres, on les lit toutes.\n\nMerci encore à tout le monde, et bonne soirée à tous !",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "Acte VI : L'Ère des Titans",
+      "date": "2026-10-20",
+      "categorie": "Annonce",
+      "resume": "Le serveur Moroland est de retour : la Fonderie, les Grandes Lignes et le Réveil des Titans.",
+      "texte": "Le serveur Moroland est de retour !\n\nCHAPITRE I : LA FONDERIE\nEntrez dans l'ère industrielle avec Immersive Engineering : four à coke, acier, réseaux électriques, biodiesel… jusqu'à bâtir la Cathédrale d'Acier et forger le Railgun.\n\nCHAPITRE II : LES GRANDES LIGNES\nCreate passe à la vitesse supérieure : moteurs à vapeur, trains, gares, logistique automatisée et enchantement industriel. Objectif final : lancer le Grand Express de Moroland sur trois gares !\n\nCHAPITRE III : LE RÉVEIL DES TITANS\nAffrontez les 8 boss de Cataclysm : Ignis, le Léviathan, Maledictus, Scylla…\n\nNOUVEAUX MODS\n• Ars Elemental : les 4 écoles élémentaires pour Ars Nouveau\n• Not Enough Glyphs : de nouveaux glyphes et le SpellBinder\n• Ars Creo : la magie d'Ars Nouveau sur vos machines Create\n• Explorer's Compass : trouvez n'importe quelle structure du monde\n\nPensez à mettre à jour le modpack avant de vous connecter, sinon le serveur refusera la connexion.\n\nBonne chance, aventuriers… !",
+      "image": "",
+      "lien": ""
+    },
+    {
+      "titre": "L'Acte V, Le Terroir de Moroland, est là",
+      "date": "2026-09-30",
+      "categorie": "Annonce",
+      "resume": "3 nouveaux chapitres et 31 quêtes inédites, de nouveaux mods et le site moroland.fr.",
+      "texte": "L'Acte V, Le Terroir de Moroland, vient d'être déployé sur le serveur.\n\nAu programme, 3 nouveaux chapitres de quêtes, soit 31 quêtes inédites :\n• Chapitre I, Croptopia : l'Agriculteur (13 quêtes) : cultures, vergers et épices du monde entier.\n• Chapitre II, Vinery : le Viticulteur (9 quêtes) : de la vigne au grand cru, en passant par le pressoir et la cave.\n• Chapitre III, Brewery : le Brasseur (9 quêtes) : orge, houblon, bières, whiskeys et festins de taverne.\nChaque chapitre se termine par une épreuve de maître et une annonce serveur à la clé.\n\nNOUVEAUX MODS\n• Pale Garden Backport : le biome du Jardin Pâle (et le Creaking) porté en 1.20.1.\n• Trade Cycling : recyclez les métiers et offres des villageois.\n• ItemZoom : zoomez sur l'icône de n'importe quel objet dans l'inventaire.\n• Macaw's Fences & Walls : une large gamme de clôtures et murs décoratifs.\n• Armor Stand Shift Swap : échangez votre équipement avec un porte-armure d'un simple clic.\n• Ender Storage : coffres de l'Ender à code couleur, pour un stockage partagé à distance.\n• Pylons : pylônes de récolte, de culture et de soin automatiques dans une zone.\n• TurboSpawnCommand : nouvelles commandes de spawn.\n\nLE SITE INTERNET DE MOROLAND EST EN LIGNE\nIl sera plus pratique pour vous de voter via le site, et un classement mensuel des top voteurs s'affichera.\n\nLe serveur a subi une période de maintenance imprévue à la suite de fichiers de quêtes corrompus. Tout a été réparé, et aucune progression n'a été perdue. Merci pour votre patience.",
+      "image": "",
+      "lien": "https://www.moroland.fr/"
+    }
+  ]
+}
