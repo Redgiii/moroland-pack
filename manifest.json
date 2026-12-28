@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.20.1",
   "forge": "47.4.28",
   "news": "Bienvenue sur Moroland S2 !",
@@ -4087,6 +4087,12 @@
       "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc",
       "size": 1423451,
       "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/moonlight-1.20-2.16.39-forge.jar"
+    },
+    {
+      "path": "mods/moroland-serializer-fix-1.0.0.jar",
+      "sha1": "0a3ed37089ed8b163a24b4e1127b67a8f0568f49",
+      "size": 5611,
+      "url": "https://github.com/Redgiii/moroland-pack/releases/download/mods/moroland-serializer-fix-1.0.0.jar"
     },
     {
       "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
