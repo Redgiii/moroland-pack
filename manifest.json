@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft": "1.20.1",
   "forge": "47.4.28",
   "news": "Bienvenue sur Moroland S2 !",
@@ -2013,78 +2013,6 @@
       "url": "https://Redgiii.github.io/moroland-pack/pack/config/forge-client.toml"
     },
     {
-      "path": "config/forgematica.json",
-      "sha1": "12aea9475363695da0ea92e45e7bbbe1169638af",
-      "size": 9471,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_moroland.one-mc.com_dim_minecraft_overworld.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_moroland.one-mc.com_dim_minecraft_overworld.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_moroland.one-mc.com.json",
-      "sha1": "af8ee9713b815975fe500bc58d13cd6424fb4895",
-      "size": 95,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_moroland.one-mc.com.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_nouveau_monde_dim_minecraft_overworld.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde_dim_minecraft_overworld.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_nouveau_monde_dim_minecraft_the_end.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde_dim_minecraft_the_end.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_nouveau_monde.json",
-      "sha1": "af8ee9713b815975fe500bc58d13cd6424fb4895",
-      "size": 95,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_nouveau_monde.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr_dim_deeperdarker_otherside.json",
-      "sha1": "6ce81dad7c32f838e8abffc1449c52e2dd7aaf32",
-      "size": 730,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_deeperdarker_otherside.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_overworld.json",
-      "sha1": "6ce81dad7c32f838e8abffc1449c52e2dd7aaf32",
-      "size": 730,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_overworld.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_end.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_end.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_nether.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_minecraft_the_nether.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr_dim_twilightforest_twilight_forest.json",
-      "sha1": "1fb16d44a7ac2273a078a7f02033f8b57845bb98",
-      "size": 734,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr_dim_twilightforest_twilight_forest.json"
-    },
-    {
-      "path": "config/forgematica/forgematica_play.moroland.fr.json",
-      "sha1": "040143e11c6eef0f77f06961d936f6033ccbc9bb",
-      "size": 95,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/forgematica/forgematica_play.moroland.fr.json"
-    },
-    {
       "path": "config/friendsandfoes.json",
       "sha1": "42ef53c3c156986065aa08ccf4bd714cde6706b1",
       "size": 3209,
@@ -2503,12 +2431,6 @@
       "sha1": "5d4b8744519657e09d8b86a4c38fb51c8ef64bb0",
       "size": 3901,
       "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/recipe-category-sort-order.ini.bak.1"
-    },
-    {
-      "path": "config/jei/world/server/Minecraft Server (play_moroland_fr)/lookupHistory.ini",
-      "sha1": "c7204a4b35616fc411d6f4c74ec4088545a96c2d",
-      "size": 2753,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/jei/world/server/Minecraft%20Server%20(play_moroland_fr)/lookupHistory.ini"
     },
     {
       "path": "config/jeresources-common.toml",
@@ -3033,22 +2955,10 @@
       "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/category-volumes.properties"
     },
     {
-      "path": "config/voicechat/player-volumes.properties",
-      "sha1": "f084ee54167d860300c16fa9d46221d09f05ea80",
-      "size": 264,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/player-volumes.properties"
-    },
-    {
       "path": "config/voicechat/translations.properties",
       "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
       "size": 1182,
       "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/translations.properties"
-    },
-    {
-      "path": "config/voicechat/username-cache.json",
-      "sha1": "fa3008a2aa2982d6c76e18a3f2967334617e937b",
-      "size": 267,
-      "url": "https://Redgiii.github.io/moroland-pack/pack/config/voicechat/username-cache.json"
     },
     {
       "path": "config/voicechat/voicechat-client.properties",
